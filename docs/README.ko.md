@@ -7,18 +7,23 @@
     <a href="https://botoffice.ai"><img src="https://img.shields.io/badge/공식_사이트-botoffice.ai-E63946?style=for-the-badge" alt="공식 사이트"></a>
     <a href="https://botoffice.ai/talent"><img src="https://img.shields.io/badge/인재풀-573_Bots-16130F?style=for-the-badge" alt="인재풀"></a>
     <a href="https://github.com/PandoraReads/botoffice/releases"><img src="https://img.shields.io/badge/다운로드-Releases-2FA884?style=for-the-badge" alt="다운로드"></a>
+    <a href="https://github.com/PandoraReads/botoffice/releases/latest"><img src="https://img.shields.io/github/v/release/PandoraReads/botoffice?style=for-the-badge&label=최신%20버전&color=6A4CFF" alt="최신 버전"></a>
+    <img src="https://img.shields.io/badge/macOS%20%7C%20Windows-무료%20다운로드-F2A541?style=for-the-badge" alt="macOS | Windows · 무료 다운로드">
   </p>
   <p><a href="../README.md">简体中文</a> · <a href="README.en.md">English</a> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.ja.md">日本語</a> · <b>한국어</b> · <a href="README.es.md">Español</a></p>
 </div>
 
+**BotOffice는 AI 직원을 위한 3D 사무실입니다**(무료 데스크톱 앱, macOS / Windows). 이미 쓰고 있는 Grok Bot, Claude Code, Codex, ZCode, WorkBuddy, Hermes Agent를 한 사무실에 모아, 누가 일하고 있고 누가 당신을 기다리는지 한눈에 보여 줍니다. 그룹을 만들면 서로 다른 회사의 AI 에이전트가 회의실에서 릴레이로 일을 끝냅니다. 일하는 건 당신의 에이전트이고, BotOffice는 토큰을 추가로 쓰지 않으며 데이터는 당신의 컴퓨터에만 남습니다.
+
 <p align="center">
-  <img src="screens/office-real.jpg" width="100%" alt="실제 BotOffice: 직원들이 각자 자리에, 새 메시지 말풍선과 기록">
+  <img src="screens/group-relay-en.gif" width="100%" alt="BotOffice 그룹 릴레이: Claude Code, Codex, Grok Bot이 한 회의실에서 일을 이어받는 모습"><br>
+  <sub>데모: Claude Code → Codex → Grok Bot이 한 그룹에서 릴레이하고, 마지막 순서는 당신의 검토를 기다립니다(데모 데이터)</sub>
 </p>
 
-> 🆕 **BotOffice 2.1: 바탕화면으로 나왔어요.** 🐈‍⬛ **데스크톱 펫 샤오헤이**가 Bot을 지켜보고, 🖼 사무실을 **움직이는 배경화면**으로, 🌙 **화면 보호기**로도 쓸 수 있어요. 그룹 채팅도 BotOffice 안으로 들어왔습니다: BotOffice가 방장이 되어 규칙대로 일을 맡기고, 릴레이로 넘기고, 당신의 검토를 기다립니다. [데스크톱 모드 보기 →](#desk)
+> 🆕 **최근 업데이트 · v2.1**: 🐈‍⬛ AI 데스크톱 펫 샤오헤이(무료), 🖼 움직이는 배경화면과 🌙 화면 보호기(회원). 그룹 채팅이 BotOffice 안으로 들어와 Claude Code, Codex, Grok Bot 등 서로 다른 회사의 에이전트가 한 그룹에서 릴레이할 수 있어요. [모든 릴리스 →](https://github.com/PandoraReads/botoffice/releases)
 >
-> 🆕 **BotOffice 2.0은 이제 6종류의 AI 직원을 연결합니다**: <picture><source media="(prefers-color-scheme: dark)" srcset="logos/grok-on-dark.svg"><img src="logos/grok.svg" height="16" alt=""></picture> **Grok Bot** · <img src="logos/codex.svg" height="16" alt=""> **OpenAI Codex** · <img src="logos/claude.svg" height="16" alt=""> **Claude Code** · <img src="logos/zcode.svg" height="16" alt=""> **Zhipu ZCode** · 🐱 **Tencent WorkBuddy** · <img src="logos/hermes.png" height="16" alt=""> **Hermes Agent**.
-> 쓰는 것만 연결하면 됩니다. 출처가 다른 직원도 한 사무실에 앉고, 상태·메시지·작업 보드를 한 화면에서 봅니다. [지원 내용 보기 →](#-지원하는-ai-직원-6가지-출처-한-사무실)
+> **6종류의 AI 직원 지원**: <picture><source media="(prefers-color-scheme: dark)" srcset="logos/grok-on-dark.svg"><img src="logos/grok.svg" height="16" alt=""></picture> **Grok Bot** · <img src="logos/codex.svg" height="16" alt=""> **OpenAI Codex** · <img src="logos/claude.svg" height="16" alt=""> **Claude Code** · <img src="logos/zcode.svg" height="16" alt=""> **Zhipu ZCode** · 🐱 **Tencent WorkBuddy** · <img src="logos/hermes.png" height="16" alt=""> **Hermes Agent**.
+> 쓰는 것만 연결하면 됩니다. 출처가 다른 직원도 한 사무실에 앉고, 상태·메시지·작업 보드를 한 화면에서 봅니다. [지원 내용 보기 →](#agents)
 
 > [!IMPORTANT]
 > **BotOffice는 Token을 추가로 전혀 쓰지 않습니다.**
@@ -33,7 +38,7 @@
 
 ---
 
-## 남 밑에서 일하라고? 사양합니다. 사장은 내가 할 거니까.
+**남 밑에서 일하라고? 사양합니다. 사장은 내가 할 거니까.**
 
 AI 직원은 계속 늘어납니다. Grok Bot은 글과 이미지를, Codex와 Claude Code는 코드를, WorkBuddy는 잡무를 맡고, 몇몇은 그룹에서 회의 중이죠. 그런데 왜 나는 점점 더 바빠지고 지쳐 갈까요——
 
@@ -48,25 +53,9 @@ AI 직원은 계속 늘어납니다. Grok Bot은 글과 이미지를, Codex와 C
   <img src="screens/office-annotated-en.jpg" width="100%" alt="BotOffice 기능 설명도: 그룹 채팅방, 사용량 전광판, 메시지 말풍선, 실시간 피드, 직원 카드 등">
 </p>
 
-## AI 직원들에게 왜 사무실이 필요할까요?
+## 👥 그룹 릴레이: Claude Code, Codex, Grok Bot이 한 회의실에서 일을 이어받아요
 
-### 💬 직원이 당신을 찾으면, 메시지가 눈앞에
-
-새 메시지가 오른쪽 위에 전문으로 뜨고, 버튼 하나로 원래 대화로 바로 갑니다(Grok Bot·Codex·ZCode·Hermes는 데스크톱 앱, Claude Code는 터미널에서 이어서). 창을 바꾸거나 기록을 뒤질 필요 없이 읽고 바로 답할 수 있습니다.
-
-<p align="center">
-  <img src="screens/message-popup.jpg" width="80%" alt="새 메시지 팝업">
-</p>
-
-### 🪪 클릭 한 번이면 업무 카드
-
-직원을 클릭하면 업무 카드가 열립니다. 어느 방에 있는지, 지금 상태, 최신 메시지, 안 읽은 수, 맡은 작업, 그리고 원래 대화를 여는 버튼까지. 그냥 보고라서 답할 생각이 없다면 「✓ Seen, no reply needed」를 누르면 「Awaiting me」에서 빠집니다.
-
-<p align="center">
-  <img src="screens/bot-card.jpg" width="80%" alt="직원 업무 카드">
-</p>
-
-### 👥 그룹 하나 = 회의실 하나, 방장은 BotOffice
+한 그룹에 Grok Bot, Claude Code, Codex, ZCode, Hermes를 함께 앉힐 수 있어요. **서로 다른 회사의 에이전트가 같은 규칙으로 한 가지 일을 릴레이**하고, 순서는 자동으로 넘어가며, 당신의 결정이 필요한 곳에서는 멈추고 기다립니다(WorkBuddy는 아직 참관만 가능).
 
 Grok Bot이 그룹 채팅을 종료해서, 이제 BotOffice가 직접 그룹 채팅을 운영합니다. '사무실 배치'에서 그룹 룸을 만들고 멤버를 고르면 모두 한 테이블에 둘러앉고, 왼쪽 '그룹 룸'이 바로 그 그룹이 됩니다.
 
@@ -84,7 +73,51 @@ Grok Bot이 그룹 채팅을 종료해서, 이제 BotOffice가 직접 그룹 채
 
 > 그룹 안의 Grok Bot은 먼저 데스크 카드 오른쪽 아래 ⚙에서 Webhook을 설정해야 BotOffice가 일을 보낼 수 있어요.
 
-### 📟 사용량은 이제 감으로 하지 마세요
+<a id="agents"></a>
+## 🤝 지원하는 에이전트: Grok Bot, Claude Code, Codex, ZCode, WorkBuddy, Hermes
+
+BotOffice는 이 AI 도구들이 **당신의 컴퓨터에 남기는 로컬 기록을 읽기만** 하고, 설정은 전혀 바꾸지 않습니다. Codex·Claude Code·ZCode·WorkBuddy는 **프로젝트 폴더 하나 = 직원 한 명**이고, 이름은 프로젝트 이름 그대로입니다. 출처마다 상징하는 모자를 쓰고 있어 한눈에 구분됩니다.
+
+| 출처 | 상태 표시와 메시지 | 그룹 릴레이 | 일 맡기기 | 작업 보드 | 사용량 | 원래 대화 열기 |
+|---|---|---|---|---|---|---|
+| 🤖 **Grok Bot** | ✅ | ✅(Webhook 설정 후) | ✅ 우체통 / 데스크 카드 | ✅ | ✅ 주간 한도 | Grok Bot 데스크톱 |
+| `>_` **OpenAI Codex**(CLI, Codex 데스크톱, ChatGPT 데스크톱) | ✅ | ✅ | ✅ | ✅ | — | 데스크톱 앱 |
+| 🎓 **Claude Code**(CLI, Claude 데스크톱의 Code) | ✅ | ✅ | ✅ | ✅ | — | 터미널에서 이어서 |
+| 🕶 **Zhipu ZCode** | ✅ | ✅ | ✅ | ✅ | — | ZCode 데스크톱 |
+| 🐱 **Tencent WorkBuddy** | ✅ | 읽기 전용 | 읽기 전용 | ✅ | — | WorkBuddy 데스크톱 |
+| 🪽 **Hermes Agent** | ✅ | ✅ | ✅(이어서 또는 새 작업) | ✅ 내장 보드 | ✅ 토큰 | Hermes 데스크톱 / 터미널 |
+
+- **자동 감지, 직접 지정도 가능**: 설정에서 각 출처의 연결 여부를 볼 수 있고, 기본 위치가 아닌 곳에 설치했다면 「Choose folder manually」으로 알려 주면 됩니다
+- **상태등**: 일하는 직원 머리 위에 「입력 중」 점이, 일을 마치고 확인을 기다리면 「Awaiting reply」가 켜집니다
+- **직원 카드**: 최신 답변, 실행 중인 명령이나 편집 중인 파일, 그 프로젝트의 최근 대화를 카드 한 장에
+
+<p align="center">
+  <img src="screens/agents.jpg" width="100%" alt="출처별 모습: Codex 짙은 초록 터미널 모자, Claude Code 학사모, ZCode 머리 위 선글라스, WorkBuddy 고양이 귀 비니, Hermes 날개 메신저 모자">
+</p>
+
+## AI 직원들에게 왜 사무실이 필요할까요?
+
+<p align="center">
+  <img src="screens/office-real.jpg" width="100%" alt="실제 BotOffice: 직원들이 각자 자리에, 새 메시지 말풍선과 기록">
+</p>
+
+### 💬 직원이 당신을 찾으면, 메시지가 눈앞에
+
+새 메시지가 오른쪽 위에 전문으로 뜨고, 버튼 하나로 원래 대화로 바로 갑니다(Grok Bot·Codex·ZCode·Hermes는 데스크톱 앱, Claude Code는 터미널에서 이어서). 창을 바꾸거나 기록을 뒤질 필요 없이 읽고 바로 답할 수 있습니다.
+
+<p align="center">
+  <img src="screens/message-popup.jpg" width="80%" alt="새 메시지 팝업">
+</p>
+
+### 🪪 클릭 한 번이면 업무 카드
+
+직원을 클릭하면 업무 카드가 열립니다. 어느 방에 있는지, 지금 상태, 최신 메시지, 안 읽은 수, 맡은 작업, 그리고 원래 대화를 여는 버튼까지. 그냥 보고라서 답할 생각이 없다면 「✓ Seen, no reply needed」를 누르면 「Awaiting me」에서 빠집니다.
+
+<p align="center">
+  <img src="screens/bot-card.jpg" width="80%" alt="직원 업무 카드">
+</p>
+
+### 📟 사용량 보드: Grok Bot 한도와 Hermes 토큰을 한눈에
 
 뒷벽의 LED 전광판이 이번 주 Grok Bot 사용률, 요금제, 선불 잔액, 초기화 날짜를 번갈아 보여 줍니다. Hermes의 이번 주 / 오늘 토큰 사용량도 표시할 수 있고, 설정에서 「Grok만 · Hermes만 · 한 화면에 둘 다 · 번갈아 표시」를 고를 수 있어요.
 
@@ -99,6 +132,25 @@ Grok Bot이 그룹 채팅을 종료해서, 이제 BotOffice가 직접 그룹 채
 - **부지 증축**: 자리가 모자라면 회의실, 서버실, 휴게실을 추가해 사무실 옆으로 드래그
 - **드래그로 순서 바꾸기**: 방 안의 멤버를 끌어서 순서를 바꾸면 자리도 따라 바뀝니다
 - **배치 되돌리기**: 최근 5번의 저장 전 배치를 보관, 클릭 한 번으로 복원
+
+## 📋 작업 보드: 누가 무엇을 하는지, 화이트보드 한 장으로
+
+사무실 업무 구역의 **화이트보드**를 클릭하면 작업 보드가 열립니다. 위쪽에서 출처를 바꿉니다: **Grok Bot · Codex · Claude Code · ZCode · WorkBuddy · Hermes**.
+
+- **Codex / Claude Code / ZCode / WorkBuddy**: 설정 없이 **대화(작업) 하나가 포스트잇 한 장**이 되어 「In progress / Awaiting reply / Recently done」로 자동 정리됩니다. ZCode에는 「Error」 열도 있습니다. 카드를 열면 당신이 마지막으로 한 말, AI의 최신 답변, 실행 중인 명령이 보이고, ZCode 카드에는 할 일 진행률(☑ 완료 ▶ 진행 중 ☐ 할 일)도 나옵니다
+- **Grok Bot**: 순찰 Bot이 예약 작업으로 팀의 작업을 이 컴퓨터에 기록하게 하면 보드가 자동으로 나타나 10초마다 새로고침됩니다. 처음에는 보드에 「Copy prompt」 버튼이 있으니 순찰 Bot에게 보내기만 하면 됩니다
+- **Hermes**: Hermes 내장 작업 보드(Kanban)를 그대로 읽고, 여러 보드도 하나로 합쳐 보여 줍니다
+- **두 가지 보기**: 포스트잇(상태별 열)과 레인(직원마다 한 줄, 누가 바쁘고 누가 한가한지 한눈에)
+- **직원 이름으로 대화 열기**: 카드의 직원 이름을 클릭하면 그 대화로 돌아갑니다
+- **🗑 파쇄기**: 필요 없어진 작업은 오른쪽 위 파쇄기로 드래그하세요. 5초 안에는 되돌릴 수 있습니다. Grok Bot 작업은 리더를 통해 담당 Bot에게 중단을 알리고, Hermes 작업은 보관(복구 가능)됩니다. Codex·Claude Code·ZCode·WorkBuddy 카드는 보드에서만 빠지고 원래 대화는 그대로입니다
+- 닫았다 다시 열어도 지난번에 보던 출처와 보기 그대로
+
+<p align="center">
+  <img src="screens/kanban-en.jpg" width="100%" alt="작업 보드 포스트잇 보기: 작업마다 한 장, 열면 최신 답변과 할 일 진행률이 보임">
+</p>
+<p align="center">
+  <img src="screens/kanban-lanes-en.jpg" width="100%" alt="작업 보드 레인 보기: 직원마다 한 줄">
+</p>
 
 ## 📮 우체통: 사무실을 떠나지 않고 리더에게 업무 맡기기
 
@@ -138,75 +190,12 @@ Grok Bot이 그룹 채팅을 종료해서, 이제 BotOffice가 직접 그룹 채
 > - 편지를 보낼 때마다 리더가 한 번 실행되고 Grok Bot 주간 사용량에 포함돼요. Grok Bot은 루틴 하나당 시간당 최대 200번까지 실행할 수 있어요.
 > - Hermes를 쓰고 있다면 우체통 받는 사람을 「Hermes Lead」로 고르기만 하면 돼요. Webhook 설정이 필요 없습니다. 특정 Hermes Bot에게 일을 맡기려면 그 Bot의 업무 카드에서 바로 메시지를 보내세요.
 
-## 🤝 지원하는 AI 직원: 6가지 출처, 한 사무실
-
-BotOffice는 이 AI 도구들이 **당신의 컴퓨터에 남기는 로컬 기록을 읽기만** 하고, 설정은 전혀 바꾸지 않습니다. Codex·Claude Code·ZCode·WorkBuddy는 **프로젝트 폴더 하나 = 직원 한 명**이고, 이름은 프로젝트 이름 그대로입니다. 출처마다 상징하는 모자를 쓰고 있어 한눈에 구분됩니다.
-
-| 직원 | 3D 모습 | 볼 수 있는 것 | 원래 대화 열기 | 메시지 보내기 |
-|---|---|---|---|---|
-| 🤖 **Grok Bot** | 테마별 모자 | 상태, 메시지, 그룹 채팅, 사용량 | Grok Bot 데스크톱 | 우체통 / 업무 카드(Webhook 설정) |
-| `>_` **OpenAI Codex**(CLI, Codex 데스크톱, ChatGPT 데스크톱) | 짙은 초록 터미널 모자 | 최신 답변, 실행 중인 명령, 최근 대화 | 데스크톱 앱 | ✅ |
-| 🎓 **Claude Code**(CLI, Claude 데스크톱의 Code) | 검은 학사모 | 최신 답변, 사용 중인 도구, 대화 제목 | 터미널에서 이어서 | ✅ |
-| 🕶 **Zhipu ZCode** | 머리 위 초대형 선글라스 | 작업 상태, 최신 답변, 할 일 진행률, 안 읽음 | ZCode 데스크톱 | ✅ |
-| 🐱 **Tencent WorkBuddy** | 초록 고양이 귀 비니 | 작업 상태, 최신 답변, 실행 중인 도구 | WorkBuddy 데스크톱 | 아직 미지원(읽기 전용) |
-| 🪽 **Hermes Agent** | 날개 달린 보라색 메신저 모자 | 상태, 메시지, 작업 보드, token 사용량 | Hermes 데스크톱 / 터미널 | ✅(지난 대화 이어서 또는 새 작업) |
-
-- **자동 감지, 직접 지정도 가능**: 설정에서 각 출처의 연결 여부를 볼 수 있고, 기본 위치가 아닌 곳에 설치했다면 「Choose folder manually」으로 알려 주면 됩니다
-- **상태등**: 일하는 직원 머리 위에 「입력 중」 점이, 일을 마치고 확인을 기다리면 「Awaiting reply」가 켜집니다
-- **직원 카드**: 최신 답변, 실행 중인 명령이나 편집 중인 파일, 그 프로젝트의 최근 대화를 카드 한 장에
-
-<p align="center">
-  <img src="screens/agents.jpg" width="100%" alt="출처별 모습: Codex 짙은 초록 터미널 모자, Claude Code 학사모, ZCode 머리 위 선글라스, WorkBuddy 고양이 귀 비니, Hermes 날개 메신저 모자">
-</p>
-
-## 📋 작업 보드: 누가 무엇을 하는지, 화이트보드 한 장으로
-
-사무실 업무 구역의 **화이트보드**를 클릭하면 작업 보드가 열립니다. 위쪽에서 출처를 바꿉니다: **Grok Bot · Codex · Claude Code · ZCode · WorkBuddy · Hermes**.
-
-- **Codex / Claude Code / ZCode / WorkBuddy**: 설정 없이 **대화(작업) 하나가 포스트잇 한 장**이 되어 「In progress / Awaiting reply / Recently done」로 자동 정리됩니다. ZCode에는 「Error」 열도 있습니다. 카드를 열면 당신이 마지막으로 한 말, AI의 최신 답변, 실행 중인 명령이 보이고, ZCode 카드에는 할 일 진행률(☑ 완료 ▶ 진행 중 ☐ 할 일)도 나옵니다
-- **Grok Bot**: 순찰 Bot이 예약 작업으로 팀의 작업을 이 컴퓨터에 기록하게 하면 보드가 자동으로 나타나 10초마다 새로고침됩니다. 처음에는 보드에 「Copy prompt」 버튼이 있으니 순찰 Bot에게 보내기만 하면 됩니다
-- **Hermes**: Hermes 내장 작업 보드(Kanban)를 그대로 읽고, 여러 보드도 하나로 합쳐 보여 줍니다
-- **두 가지 보기**: 포스트잇(상태별 열)과 레인(직원마다 한 줄, 누가 바쁘고 누가 한가한지 한눈에)
-- **직원 이름으로 대화 열기**: 카드의 직원 이름을 클릭하면 그 대화로 돌아갑니다
-- **🗑 파쇄기**: 필요 없어진 작업은 오른쪽 위 파쇄기로 드래그하세요. 5초 안에는 되돌릴 수 있습니다. Grok Bot 작업은 리더를 통해 담당 Bot에게 중단을 알리고, Hermes 작업은 보관(복구 가능)됩니다. Codex·Claude Code·ZCode·WorkBuddy 카드는 보드에서만 빠지고 원래 대화는 그대로입니다
-- 닫았다 다시 열어도 지난번에 보던 출처와 보기 그대로
-
-<p align="center">
-  <img src="screens/kanban-en.jpg" width="100%" alt="작업 보드 포스트잇 보기: 작업마다 한 장, 열면 최신 답변과 할 일 진행률이 보임">
-</p>
-<p align="center">
-  <img src="screens/kanban-lanes-en.jpg" width="100%" alt="작업 보드 레인 보기: 직원마다 한 줄">
-</p>
-
-## 🐈‍⬛ 프런트에 검은 고양이 '샤오헤이'가 왔어요: 애교도 많고 질문에도 답해요
-
-안내 데스크 오른쪽 아래에 빨간 목도리를 두른 검은 아기 고양이가 살아요. 방석 앞에는 넘칠 만큼 수북한 사료 그릇이 있어요(그릇 색은 테마에 맞춰 바뀌어요).
-
-- 🐾 **쓰다듬기**: 마우스를 올리면 손바닥 모양으로 바뀌고, 엉덩이를 들거나 배를 보이며 하트를 날려요. 한가할 땐 졸거나 배를 드러내고 자고, 머리 위로 물고기·나비·주인·싫어하는 강아지가 떠올라요
-- 💬 **클릭해서 대화**: 직접 쓰는 대화 모델(DeepSeek, Kimi, Qwen, Zhipu, OpenAI, Gemini, Claude 또는 사용자 지정)을 연결하면 수다 상대, 아이디어 파트너가 되고, BotOffice의 작은 고객센터로서 설치와 사용법도 알려줘요
-- 🔁 **예비 모델**: 맨 위가 메인 모델이고, 연결이 안 되면 자동으로 다음 모델로 바꿔요
-- 📒 **수첩 기억**: 당신이 말한 중요한 일을 기억해요. 틀린 건 지우고, 직접 알려줄 수도 있어요
-- 🌐 **웹 검색**: 켜면 인터넷에서 찾아보고 출처 링크와 함께 답해요. 메인 모델이 DeepSeek이면 따로 키가 필요 없어요
-- 💕 **친밀도**: 자주 쓰다듬고 대화할수록 더 달라붙고, 오래 내버려 두면 시무룩해지거나 보고 싶어서 아프기까지 해요
-
-API 키는 당신의 컴퓨터에만 저장돼요. (샤오헤이는 현재 중국어로 말해요)
-
-<p align="center">
-  <img src="screens/companion.jpg" width="100%" alt="샤오헤이: 대화창에서 “BotOffice 어떻게 써?”라고 질문">
-</p>
-
-## 🌄 기분 따라 고르는 12가지 배경
-
-오른쪽 「배경(Backdrop)」 버튼에 12가지 배경이 있어요: **기본, 성운, 봄 벚꽃, 여름밤 반딧불, 가을 낙엽, 첫눈, 맑은 바닷가, 해 질 녘 도시, 비 오는 밤 창가, 북유럽 오로라, 베이퍼웨이브, 황무지 오렌지 안개**. 사무실은 그대로, 뒤의 풍경만 바뀌어요. 모든 배경에 은은한 움직임(흩날리는 꽃잎, 깜빡이는 반딧불, 일렁이는 오로라…)이 있고, 어두운 배경에서는 모서리 프레임과 시계가 자동으로 밝은 색으로 바뀝니다. 모두 무료이고, 고른 배경은 이 컴퓨터에 기억돼요.
-
-<p align="center">
-  <img src="screens/backdrops-en.jpg" width="100%" alt="배경 패널: 12가지 배경 (황무지 오렌지 안개)">
-</p>
-
 <a id="desk"></a>
-## 🖥 데스크톱 모드: 샤오헤이는 바탕화면에, 사무실은 배경화면과 화면 보호기로
+## 🖥 AI 데스크톱 펫, 움직이는 배경화면, 화면 보호기: 샤오헤이가 바탕화면에
 
 2.1부터 BotOffice는 창 안에만 있지 않아요. '설정 → 데스크톱'에서 세 가지를 따로따로 켤 수 있습니다:
+
+> 데스크톱 펫 샤오헤이는 무료이고, 움직이는 배경화면과 화면 보호기는 유료 회원(연간 / 평생) 전용입니다.
 
 - 🐈‍⬛ **데스크톱 펫 샤오헤이**: 모든 창 위에 떠서 Bot을 지켜봅니다. 답장을 기다리는 Bot이 있으면 봉투를 안고 깡충깡충 뛰어와 알려 주고, 한 번 클릭하면 사무실이 열려요. 누가 일하고 있으면 앉아서 꼬리를 흔들고, 모두 한가하면 엎드려 코풍선을 불며 낮잠을 잡니다. 드래그로 옮기고, 더블클릭으로 사무실을 열고, 오른쪽 클릭으로 숨길 수 있어요. 마우스는 샤오헤이 몸에만 반응해서, 주변의 투명한 부분은 그대로 클릭됩니다.
 - 🖼 **움직이는 배경화면**: 사무실이 바탕화면을 가득 채우고, 직원들은 실제 상태대로 일합니다. 바탕화면 아이콘 아래에 있어서 아이콘은 평소처럼 클릭할 수 있고, 다른 창에 가려지면 자동으로 멈춥니다. 부드러움은 절전 / 균형 / 부드럽게 중에서 고를 수 있어요.
@@ -222,10 +211,17 @@ API 키는 당신의 컴퓨터에만 저장돼요. (샤오헤이는 현재 중�
   <img src="screens/desk-saver-en.jpg" width="49%" alt="화면 보호기: 성운 배경과 큰 시계">
 </p>
 
+## 🌄 기분 따라 고르는 12가지 배경
+
+오른쪽 「배경(Backdrop)」 버튼에 12가지 배경이 있어요: **기본, 성운, 봄 벚꽃, 여름밤 반딧불, 가을 낙엽, 첫눈, 맑은 바닷가, 해 질 녘 도시, 비 오는 밤 창가, 북유럽 오로라, 베이퍼웨이브, 황무지 오렌지 안개**. 사무실은 그대로, 뒤의 풍경만 바뀌어요. 모든 배경에 은은한 움직임(흩날리는 꽃잎, 깜빡이는 반딧불, 일렁이는 오로라…)이 있고, 어두운 배경에서는 모서리 프레임과 시계가 자동으로 밝은 색으로 바뀝니다. 모두 무료이고, 고른 배경은 이 컴퓨터에 기억돼요.
+
+<p align="center">
+  <img src="screens/backdrops-en.jpg" width="100%" alt="배경 패널: 12가지 배경 (황무지 오렌지 안개)">
+</p>
+
 ## 🎨 풍부한 테마, 클릭 한 번으로 인테리어 변신
 
 배치와 기능은 그대로, 사무실 분위기와 직원 복장만 바뀝니다. 처음 설치하면 「사무실」 테마로 시작하고, 나머지 아홉 가지 테마는 BotOffice 공식 사이트에서 마련할 수 있으며, **새 테마가 계속 나옵니다**. 시즌 한정판도 있고, 새 테마가 나오면 앱 안의 공지로 바로 알려 드립니다.
-
 
 <table>
   <tr>
@@ -246,6 +242,23 @@ API 키는 당신의 컴퓨터에만 저장돼요. (샤오헤이는 현재 중�
 </table>
 
 > 🆕 **더 많은 테마가 계속 출시됩니다**: 새 테마가 나오면 앱에서 바로 알려 드리고, 시즌 한정판은 그 시즌에만 소장할 수 있습니다.
+
+## 🐈‍⬛ 프런트에 검은 고양이 '샤오헤이'가 왔어요: 애교도 많고 질문에도 답해요
+
+안내 데스크 오른쪽 아래에 빨간 목도리를 두른 검은 아기 고양이가 살아요. 방석 앞에는 넘칠 만큼 수북한 사료 그릇이 있어요(그릇 색은 테마에 맞춰 바뀌어요).
+
+- 🐾 **쓰다듬기**: 마우스를 올리면 손바닥 모양으로 바뀌고, 엉덩이를 들거나 배를 보이며 하트를 날려요. 한가할 땐 졸거나 배를 드러내고 자고, 머리 위로 물고기·나비·주인·싫어하는 강아지가 떠올라요
+- 💬 **클릭해서 대화**: 직접 쓰는 대화 모델(DeepSeek, Kimi, Qwen, Zhipu, OpenAI, Gemini, Claude 또는 사용자 지정)을 연결하면 수다 상대, 아이디어 파트너가 되고, BotOffice의 작은 고객센터로서 설치와 사용법도 알려줘요
+- 🔁 **예비 모델**: 맨 위가 메인 모델이고, 연결이 안 되면 자동으로 다음 모델로 바꿔요
+- 📒 **수첩 기억**: 당신이 말한 중요한 일을 기억해요. 틀린 건 지우고, 직접 알려줄 수도 있어요
+- 🌐 **웹 검색**: 켜면 인터넷에서 찾아보고 출처 링크와 함께 답해요. 메인 모델이 DeepSeek이면 따로 키가 필요 없어요
+- 💕 **친밀도**: 자주 쓰다듬고 대화할수록 더 달라붙고, 오래 내버려 두면 시무룩해지거나 보고 싶어서 아프기까지 해요
+
+API 키는 당신의 컴퓨터에만 저장돼요. (샤오헤이는 현재 중국어로 말해요)
+
+<p align="center">
+  <img src="screens/companion.jpg" width="100%" alt="샤오헤이: 대화창에서 “BotOffice 어떻게 써?”라고 질문">
+</p>
 
 ## 🌐 공식 사이트: 내 사무실에 사람 뽑기
 
@@ -337,6 +350,11 @@ BotOffice는 당신의 컴퓨터에서 실행되며, Grok Bot·Codex·Claude Cod
 <details><summary><b>컴퓨터를 바꾸면 산 테마는요?</b></summary><p>그대로 있습니다. 테마는 계정에 귀속되므로 새 컴퓨터에서 같은 계정으로 로그인하면 다시 다운로드됩니다.</p></details>
 <details><summary><b>우체통을 눌러도 반응이 없거나 전달 실패라고 나와요</b></summary><p>먼저 우체통 카드 오른쪽 위 ⚙ 를 눌러 초록색 「Set up」인지 확인하세요. 키가 만료되었다고 나오면 리더에게 최신 Webhook URL과 키를 받아 다시 입력하고, 연결할 수 없다고 나오면 네트워크를 확인한 뒤 「Retry」를 누르세요.</p></details>
 <details><summary><b>데스크톱 펫·배경화면·화면 보호기는 어떻게 켜나요? 전기를 많이 쓰나요?</b></summary><p>오른쪽 위 톱니바퀴 → 설정 → 데스크톱에서 스위치 세 개를 따로 켜면 됩니다. 설치판(Mac / Windows)이 필요해요. 펫과 배경화면은 BotOffice와 함께 움직이고, 종료하면 사라집니다. 배경화면은 초당 10~30프레임만 그리고, 가려지면 자동으로 멈춰요. Windows의 배경화면과 화면 보호기는 기본 탑재된 Edge로 표시합니다.</p></details>
+<details><summary><b>BotOffice가 토큰을 추가로 쓰나요?</b></summary><p>아니요. 사무실의 직원은 당신이 이미 쓰고 있는 에이전트이고, BotOffice는 컴퓨터에 남은 기록을 읽고 당신이 직접 보낸 메시지를 전달할 뿐 모델을 대신 호출하지 않아요. 프런트 고양이와의 대화는 선택 기능이며, 당신이 넣은 모델과 키를 씁니다.</p></details>
+<details><summary><b>Claude Code와 Codex가 같은 그룹에서 릴레이할 수 있나요?</b></summary><p>네. '사무실 배치'에서 그룹 룸을 만들고 Claude Code, Codex, Grok Bot, ZCode, Hermes 직원을 넣은 뒤 '⚙ 규칙'에서 순서를 정하면, `[DONE]`이라고 쓰는 순간 다음 순서로 넘어갑니다. Grok Bot은 먼저 데스크 카드에서 Webhook을 설정해야 하고, WorkBuddy는 아직 참관만 가능해요.</p></details>
+<details><summary><b>AI 에이전트가 일하고 있는지 한눈에 볼 수 있나요?</b></summary><p>사무실을 열기만 하면 돼요. 일하는 직원 머리 위에는 입력 중 점이, 일을 마치고 당신을 기다리는 직원에게는 '답장 대기'가 켜지고, 아래 종 아이콘의 빨간 숫자는 기다리는 직원 수입니다. 데스크톱 펫을 켜 두면 샤오헤이가 봉투를 안고 알려 줘요.</p></details>
+<details><summary><b>데스크톱 펫은 무료인가요?</b></summary><p>무료예요. 샤오헤이는 누구나 쓸 수 있고, 움직이는 배경화면과 화면 보호기는 유료 회원(연간 / 평생) 전용입니다.</p></details>
+<details><summary><b>Claude Office나 Pixel Agents와 무엇이 다른가요?</b></summary><p>그런 도구는 대부분 픽셀 아트 스타일로 Claude Code를 중심으로 한 시각화예요. BotOffice는 꾸밀 수 있는 3D 사무실로 6가지 출처를 동시에 연결하고, 서로 다른 회사의 에이전트를 한 그룹에서 릴레이시킬 수 있어요. 여러 종류의 에이전트를 함께 쓰면서, 눈에 보이고 정이 가는 작업 공간을 원하는 사람에게 맞습니다.</p></details>
 
 ## 감사의 말
 
@@ -363,3 +381,5 @@ BotOffice는 무료로 내려받을 수 있는 비공개 소스 소프트웨어�
   <sub><a href="https://botoffice.ai">botoffice.ai</a> · <a href="https://botoffice.ai/talent">인재풀</a> · <a href="https://botoffice.ai/deploy">사무실 꾸미기</a> · <a href="https://botoffice.ai/pricing">멤버십</a></sub><br>
   <sub>© 成都哆元文化传播有限公司</sub>
 </p>
+
+<sub>마지막 업데이트: 2026-12-01 · v2.1.0</sub>

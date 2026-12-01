@@ -7,18 +7,23 @@
     <a href="https://botoffice.ai"><img src="https://img.shields.io/badge/Website-botoffice.ai-E63946?style=for-the-badge" alt="Website botoffice.ai"></a>
     <a href="https://botoffice.ai/talent"><img src="https://img.shields.io/badge/Talent_Wall-573_Bots-16130F?style=for-the-badge" alt="Talent wall"></a>
     <a href="https://github.com/PandoraReads/botoffice/releases"><img src="https://img.shields.io/badge/Download-Releases-2FA884?style=for-the-badge" alt="Download"></a>
+    <a href="https://github.com/PandoraReads/botoffice/releases/latest"><img src="https://img.shields.io/github/v/release/PandoraReads/botoffice?style=for-the-badge&label=latest&color=6A4CFF" alt="latest"></a>
+    <img src="https://img.shields.io/badge/macOS%20%7C%20Windows-free%20download-F2A541?style=for-the-badge" alt="macOS | Windows · free download">
   </p>
   <p><a href="../README.md">简体中文</a> · <b>English</b> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.es.md">Español</a></p>
 </div>
 
+**BotOffice is a cozy 3D office for your AI agents** — a free desktop app for macOS and Windows. Bring the Grok Bot, Claude Code, Codex, ZCode, WorkBuddy and Hermes agents you already use into one room, see at a glance who is working and who is waiting on you, and start a group chat where agents from different vendors hand off a task to each other. Your agents do the work; BotOffice uses no extra tokens and keeps your data on your machine.
+
 <p align="center">
-  <img src="screens/office-real.jpg" width="100%" alt="A real BotOffice: every Bot at its desk, new-message bubbles and history">
+  <img src="screens/group-relay-en.gif" width="100%" alt="BotOffice group chat relay: Claude Code, Codex and Grok Bot hand off a task in one meeting room"><br>
+  <sub>Demo: Claude Code → Codex → Grok Bot relay in one group chat, and the last leg waits for your review (demo data)</sub>
 </p>
 
-> 🆕 **BotOffice 2.1: the office comes to your desktop.** 🐈‍⬛ A **desk pet cat** keeps an eye on your bots, 🖼 the office can be your **live wallpaper**, 🌙 and your **screensaver**. Group chat now runs inside BotOffice too: BotOffice hosts the group, hands out work by your rules, relays it along and waits for your review. [See desktop modes →](#desk)
+> 🆕 **What's new · v2.1**: 🐈‍⬛ an AI desk pet cat (free), 🖼 live wallpaper and 🌙 screensaver (members); group chat now runs inside BotOffice, so agents from different vendors such as Claude Code, Codex and Grok Bot can hand off work in one group. [All releases →](https://github.com/PandoraReads/botoffice/releases)
 >
-> 🆕 **BotOffice 2.0 now connects 6 kinds of AI employees**: <picture><source media="(prefers-color-scheme: dark)" srcset="logos/grok-on-dark.svg"><img src="logos/grok.svg" height="16" alt=""></picture> **Grok Bot** · <img src="logos/codex.svg" height="16" alt=""> **OpenAI Codex** · <img src="logos/claude.svg" height="16" alt=""> **Claude Code** · <img src="logos/zcode.svg" height="16" alt=""> **Zhipu ZCode** · 🐱 **Tencent WorkBuddy** · <img src="logos/hermes.png" height="16" alt=""> **Hermes Agent**.
-> Connect whichever you use — employees from different sources can share one office, with status, messages, and the task board all on one screen. [See what's supported →](#-supported-ai-employees-6-sources-one-office)
+> **6 kinds of AI employees supported**: <picture><source media="(prefers-color-scheme: dark)" srcset="logos/grok-on-dark.svg"><img src="logos/grok.svg" height="16" alt=""></picture> **Grok Bot** · <img src="logos/codex.svg" height="16" alt=""> **OpenAI Codex** · <img src="logos/claude.svg" height="16" alt=""> **Claude Code** · <img src="logos/zcode.svg" height="16" alt=""> **Zhipu ZCode** · 🐱 **Tencent WorkBuddy** · <img src="logos/hermes.png" height="16" alt=""> **Hermes Agent**.
+> Connect whichever you use — employees from different sources can share one office, with status, messages, and the task board all on one screen. [See what's supported →](#agents)
 
 > [!IMPORTANT]
 > **BotOffice uses no extra tokens.**
@@ -33,7 +38,7 @@
 
 ---
 
-## Work for someone else? Nah. I wanna be the BOSS.
+**Work for someone else? Nah. I wanna be the BOSS.**
 
 Your AI team keeps growing: Grok Bot writes and designs, Codex and Claude Code write code, WorkBuddy runs errands, and a few more are chatting in a group. So why are you getting busier and more worn out —
 
@@ -48,25 +53,9 @@ Your AI team keeps growing: Grok Bot writes and designs, Codex and Claude Code w
   <img src="screens/office-annotated-en.jpg" width="100%" alt="BotOffice feature map: group room, quota board, message bubbles, live feed, bot card and more">
 </p>
 
-## Why give your AI employees an office?
+## 👥 Group chat relay: Claude Code, Codex and Grok Bot hand off work in one meeting room
 
-### 💬 When an employee needs you, the message comes to you
-
-A new message pops up in full at the top right, with a button that jumps straight to the original conversation (the desktop app for Grok Bot, Codex, ZCode, and Hermes; the terminal for Claude Code). No window switching, no digging through history — read it and reply in one click.
-
-<p align="center">
-  <img src="screens/message-popup.jpg" width="80%" alt="New message pop-up with a one-click jump back to the original chat">
-</p>
-
-### 🪪 One click opens its work card
-
-Click any employee to see its card: which room it's in, its status, its latest message, unread count, and current tasks, plus a button to open the original chat. Just a status update you don't plan to answer? Click **✓ Seen, no reply needed** and it drops out of **Awaiting me**.
-
-<p align="center">
-  <img src="screens/bot-card.jpg" width="80%" alt="A bot's work card: status, latest message, tasks">
-</p>
-
-### 👥 One group chat = one meeting room, hosted by BotOffice
+One group can seat Grok Bot, Claude Code, Codex, ZCode and Hermes together: **agents from different vendors follow the same group rules and pass one task along**, each leg handing off automatically, with a stop wherever you need to sign off (WorkBuddy can only listen in for now).
 
 Grok Bot has retired its group chat, so BotOffice now runs group chats itself. Create a group room in the office layout, pick its members, and they sit around one table; the **Group Room** panel on the left is your group.
 
@@ -84,7 +73,51 @@ Grok Bot has retired its group chat, so BotOffice now runs group chats itself. C
 
 > Grok Bots in a group need a Webhook set first (⚙ at the bottom right of their desk card) so BotOffice can send them work.
 
-### 📟 Stop guessing your quota
+<a id="agents"></a>
+## 🤝 Supported agents: Grok Bot, Claude Code, Codex, ZCode, WorkBuddy, Hermes
+
+BotOffice only **reads the local records** these AI tools keep on your computer — it never changes their settings. For Codex, Claude Code, ZCode, and WorkBuddy, **one project folder = one employee**, named after the project. Each source's employees wear their own signature hat, so you can tell them apart at a glance.
+
+| Source | Status & messages | Group relay | Send tasks | Task board | Usage | Open the chat |
+|---|---|---|---|---|---|---|
+| 🤖 **Grok Bot** | ✅ | ✅ (with a Webhook) | ✅ mailbox / desk card | ✅ | ✅ weekly quota | Grok Bot desktop |
+| `>_` **OpenAI Codex** (CLI, Codex desktop, ChatGPT desktop) | ✅ | ✅ | ✅ | ✅ | — | desktop app |
+| 🎓 **Claude Code** (CLI, Code in Claude desktop) | ✅ | ✅ | ✅ | ✅ | — | continue in Terminal |
+| 🕶 **Zhipu ZCode** | ✅ | ✅ | ✅ | ✅ | — | ZCode desktop |
+| 🐱 **Tencent WorkBuddy** | ✅ | read-only | read-only | ✅ | — | WorkBuddy desktop |
+| 🪽 **Hermes Agent** | ✅ | ✅ | ✅ (continue or start new) | ✅ built-in board | ✅ tokens | Hermes desktop / Terminal |
+
+- **Auto-detected, or point to it yourself**: Settings shows whether each source is connected; if one is installed somewhere unusual, click **Choose folder manually**
+- **Status lights**: employees at work get the "typing" dots; finished work waiting for you lights up **Awaiting reply**
+- **Employee card**: latest reply, the command it's running or the file it's editing, and the project's recent chats — all on one card
+
+<p align="center">
+  <img src="screens/agents.jpg" width="100%" alt="Each source's look: Codex dark green terminal cap, Claude Code graduation cap, ZCode sunglasses on its head, WorkBuddy cat-ear beanie, Hermes winged messenger cap">
+</p>
+
+## Why give your AI employees an office?
+
+<p align="center">
+  <img src="screens/office-real.jpg" width="100%" alt="A real BotOffice: every Bot at its desk, new-message bubbles and history">
+</p>
+
+### 💬 When an employee needs you, the message comes to you
+
+A new message pops up in full at the top right, with a button that jumps straight to the original conversation (the desktop app for Grok Bot, Codex, ZCode, and Hermes; the terminal for Claude Code). No window switching, no digging through history — read it and reply in one click.
+
+<p align="center">
+  <img src="screens/message-popup.jpg" width="80%" alt="New message pop-up with a one-click jump back to the original chat">
+</p>
+
+### 🪪 One click opens its work card
+
+Click any employee to see its card: which room it's in, its status, its latest message, unread count, and current tasks, plus a button to open the original chat. Just a status update you don't plan to answer? Click **✓ Seen, no reply needed** and it drops out of **Awaiting me**.
+
+<p align="center">
+  <img src="screens/bot-card.jpg" width="80%" alt="A bot's work card: status, latest message, tasks">
+</p>
+
+### 📟 Usage board: Grok Bot quota and Hermes tokens at a glance
 
 The LED board on the back wall cycles through how much of this week's Grok Bot quota you've used, your plan, your prepaid balance, and the reset date. It can also show how many tokens Hermes used this week and today — pick Grok only, Hermes only, both on one screen, or take turns in Settings.
 
@@ -99,6 +132,25 @@ The LED board on the back wall cycles through how much of this week's Grok Bot q
 - **Expand with new plots**: out of seats? Add a meeting room, server room, or lounge and drag it next to your office
 - **Drag to reorder**: drag members inside a room to change their order, and their seats follow
 - **Undo for layouts**: your last 5 saved layouts are kept, one click to restore
+
+## 📋 Task board: who's doing what, on one whiteboard
+
+Click the **whiteboard** in the office's work area to open the task board. Switch sources at the top: **Grok Bot · Codex · Claude Code · ZCode · WorkBuddy · Hermes**.
+
+- **Codex / Claude Code / ZCode / WorkBuddy**: no setup needed — **every chat (task) is a sticky note**, sorted into **In progress / Awaiting reply / Recently done**, plus an **Error** column for ZCode. Open a card to see what you said last, the AI's latest reply, and the command it's running; ZCode cards also show to-do progress (☑ done ▶ in progress ☐ to do)
+- **Grok Bot**: have your patrol bot write the team's tasks to this computer on a schedule, and the board appears automatically, refreshing every 10 seconds. The first time, the board has a **Copy prompt** button — just send it to your patrol bot
+- **Hermes**: reads Hermes's built-in task board (Kanban) directly, merging multiple boards into one view
+- **Two views**: sticky notes (columns by status) and lanes (one row per employee, so you can see who's busy and who's free)
+- **Jump to the chat**: click an employee's name on a card to go straight back to the conversation
+- **🗑 Shredder**: don't need a task anymore? Drag its card into the shredder at the top right — you have 5 seconds to undo. Grok Bot tasks notify the assigned bot through your Lead; Hermes tasks are archived (recoverable); Codex, Claude Code, ZCode, and WorkBuddy cards are just taken off the board, and the original chat stays untouched
+- Close and reopen, and it remembers the source and view you were on
+
+<p align="center">
+  <img src="screens/kanban-en.jpg" width="100%" alt="Task board, sticky-note view: one note per task; open a card for the latest reply and to-do progress">
+</p>
+<p align="center">
+  <img src="screens/kanban-lanes-en.jpg" width="100%" alt="Task board, lane view: one row per employee">
+</p>
 
 ## 📮 The mailbox: hand the Lead a task without leaving your office
 
@@ -138,75 +190,12 @@ The mailbox needs to be connected to *your own* Lead bot first. Everyone's Lead 
 > - Each letter makes the Lead run once and counts toward your weekly Grok Bot usage. Grok Bot allows up to 200 runs per routine per hour.
 > - Using Hermes? Just pick **Hermes Lead** as the recipient in the mailbox — no webhook needed. To give a task to one specific Hermes Bot, message it from its work card.
 
-## 🤝 Supported AI employees: 6 sources, one office
-
-BotOffice only **reads the local records** these AI tools keep on your computer — it never changes their settings. For Codex, Claude Code, ZCode, and WorkBuddy, **one project folder = one employee**, named after the project. Each source's employees wear their own signature hat, so you can tell them apart at a glance.
-
-| Employee | 3D look | What you see | Open the original chat | Message it |
-|---|---|---|---|---|
-| 🤖 **Grok Bot** | Theme hats | Status, messages, group chats, quota | Grok Bot desktop app | Mailbox / bot card (webhook) |
-| `>_` **OpenAI Codex** (CLI, Codex desktop, Codex in the ChatGPT desktop app) | Dark green terminal cap | Latest reply, running command, recent chats | Desktop app | ✅ |
-| 🎓 **Claude Code** (CLI, Code in the Claude desktop app) | Black graduation cap | Latest reply, tool in use, chat titles | Continue in Terminal | ✅ |
-| 🕶 **Zhipu ZCode** | Huge sunglasses on top of its head | Task status, latest reply, to-do progress, unread | ZCode desktop app | ✅ |
-| 🐱 **Tencent WorkBuddy** | Green cat-ear beanie | Task status, latest reply, running tool | WorkBuddy desktop app | Not yet (read-only) |
-| 🪽 **Hermes Agent** | Purple winged messenger cap | Status, messages, task board, token usage | Hermes desktop app / Terminal | ✅ (continue last chat or start a new task) |
-
-- **Auto-detected, or point to it yourself**: Settings shows whether each source is connected; if one is installed somewhere unusual, click **Choose folder manually**
-- **Status lights**: employees at work get the "typing" dots; finished work waiting for you lights up **Awaiting reply**
-- **Employee card**: latest reply, the command it's running or the file it's editing, and the project's recent chats — all on one card
-
-<p align="center">
-  <img src="screens/agents.jpg" width="100%" alt="Each source's look: Codex dark green terminal cap, Claude Code graduation cap, ZCode sunglasses on its head, WorkBuddy cat-ear beanie, Hermes winged messenger cap">
-</p>
-
-## 📋 Task board: who's doing what, on one whiteboard
-
-Click the **whiteboard** in the office's work area to open the task board. Switch sources at the top: **Grok Bot · Codex · Claude Code · ZCode · WorkBuddy · Hermes**.
-
-- **Codex / Claude Code / ZCode / WorkBuddy**: no setup needed — **every chat (task) is a sticky note**, sorted into **In progress / Awaiting reply / Recently done**, plus an **Error** column for ZCode. Open a card to see what you said last, the AI's latest reply, and the command it's running; ZCode cards also show to-do progress (☑ done ▶ in progress ☐ to do)
-- **Grok Bot**: have your patrol bot write the team's tasks to this computer on a schedule, and the board appears automatically, refreshing every 10 seconds. The first time, the board has a **Copy prompt** button — just send it to your patrol bot
-- **Hermes**: reads Hermes's built-in task board (Kanban) directly, merging multiple boards into one view
-- **Two views**: sticky notes (columns by status) and lanes (one row per employee, so you can see who's busy and who's free)
-- **Jump to the chat**: click an employee's name on a card to go straight back to the conversation
-- **🗑 Shredder**: don't need a task anymore? Drag its card into the shredder at the top right — you have 5 seconds to undo. Grok Bot tasks notify the assigned bot through your Lead; Hermes tasks are archived (recoverable); Codex, Claude Code, ZCode, and WorkBuddy cards are just taken off the board, and the original chat stays untouched
-- Close and reopen, and it remembers the source and view you were on
-
-<p align="center">
-  <img src="screens/kanban-en.jpg" width="100%" alt="Task board, sticky-note view: one note per task; open a card for the latest reply and to-do progress">
-</p>
-<p align="center">
-  <img src="screens/kanban-lanes-en.jpg" width="100%" alt="Task board, lane view: one row per employee">
-</p>
-
-## 🐈‍⬛ Meet Xiaohei, the front-desk cat who also answers your questions
-
-A little black kitten in a red scarf now lives at the bottom-right of the reception desk, with a bowl of kibble piled so high it spills over (the bowl takes your theme's color).
-
-- 🐾 **Pet her**: hover and your cursor turns into a palm — she sticks her bum up, rolls onto her belly and pops hearts. When idle she naps, sleeps belly-up and daydreams about fish, butterflies, you, and that annoying dog
-- 💬 **Click to chat**: connect your own chat model (DeepSeek, Kimi, Qwen, Zhipu, OpenAI, Gemini, Claude or a custom endpoint) and she'll chat, brainstorm, and act as BotOffice's little help desk — ask her how to install or use anything
-- 🔁 **Backup models**: the first model is the main one; if it can't connect, she switches to the next automatically
-- 📒 **Notebook memory**: she remembers the important things you tell her; cross out anything wrong or tell her directly
-- 🌐 **Web search**: turn it on and she can look things up online, with source links. No extra key needed when your main model is DeepSeek
-- 💕 **Affection**: pet her and chat often and she gets clingy; ignore her too long and she droops — or even gets sick from missing you
-
-Your API keys stay on your own computer. (Xiaohei currently speaks Chinese.)
-
-<p align="center">
-  <img src="screens/companion.jpg" width="100%" alt="Xiaohei: ask “How do I use BotOffice?” in her chat panel">
-</p>
-
-## 🌄 12 backdrops for every mood
-
-The **Backdrop** button on the right holds 12 backdrops: **Default, Nebula, Sakura, Fireflies, Autumn Leaves, First Snow, Seaside, Dusk City, Rainy Night, Northern Lights, Vaporwave, and Dust City**. The office stays the same; only the scenery behind it changes. Each one moves gently (drifting petals, blinking fireflies, flowing auroras…), and on dark backdrops the corner frame and clock switch to light colors automatically. All free, and your pick is remembered on this computer.
-
-<p align="center">
-  <img src="screens/backdrops-en.jpg" width="100%" alt="Backdrop panel: 12 backdrops, Dust City shown">
-</p>
-
 <a id="desk"></a>
-## 🖥 Desktop modes: the cat on your desktop, the office as wallpaper and screensaver
+## 🖥 AI desk pet, live wallpaper and screensaver: the cat on your desktop
 
 From 2.1, BotOffice isn't just a window. Under **Settings → Desktop**, turn each one on separately:
+
+> The desk pet cat is free; live wallpaper and screensaver are for paid members (annual or lifetime).
 
 - 🐈‍⬛ **Desk pet cat**: floats above all your windows and keeps an eye on your bots. When a bot is waiting for your reply, it hops over holding an envelope, and one click opens the office; when someone is working, it sits and swishes its tail; when everyone is idle, it naps and blows a little bubble. Drag it anywhere, double-click to open the office, right-click to hide it. Only the cat itself catches the mouse, so the transparent area around it stays clickable.
 - 🖼 **Live wallpaper**: the office fills your desktop, with staff working by their real status. It sits below your desktop icons, so they stay clickable; it pauses when covered, and you can pick battery saver, balanced or smooth.
@@ -222,10 +211,17 @@ The wallpaper and screensaver use the backdrop you picked in the office, animati
   <img src="screens/desk-saver-en.jpg" width="49%" alt="Screensaver: nebula backdrop and a big clock">
 </p>
 
+## 🌄 12 backdrops for every mood
+
+The **Backdrop** button on the right holds 12 backdrops: **Default, Nebula, Sakura, Fireflies, Autumn Leaves, First Snow, Seaside, Dusk City, Rainy Night, Northern Lights, Vaporwave, and Dust City**. The office stays the same; only the scenery behind it changes. Each one moves gently (drifting petals, blinking fireflies, flowing auroras…), and on dark backdrops the corner frame and clock switch to light colors automatically. All free, and your pick is remembered on this computer.
+
+<p align="center">
+  <img src="screens/backdrops-en.jpg" width="100%" alt="Backdrop panel: 12 backdrops, Dust City shown">
+</p>
+
 ## 🎨 Plenty of themes, one click to redecorate
 
 The layout and features stay the same; the whole mood of the office and your Bots' outfits change. A fresh install comes with the **Office** look; the other nine themes are available on the BotOffice website, **and new ones keep coming**: there are seasonal limited editions, and every new theme is announced right inside the app.
-
 
 <table>
   <tr>
@@ -246,6 +242,23 @@ The layout and features stay the same; the whole mood of the office and your Bot
 </table>
 
 > 🆕 **More themes on the way**: as soon as a new theme launches, the app lets you know; seasonal editions can only be collected during their season.
+
+## 🐈‍⬛ Meet Xiaohei, the front-desk cat who also answers your questions
+
+A little black kitten in a red scarf now lives at the bottom-right of the reception desk, with a bowl of kibble piled so high it spills over (the bowl takes your theme's color).
+
+- 🐾 **Pet her**: hover and your cursor turns into a palm — she sticks her bum up, rolls onto her belly and pops hearts. When idle she naps, sleeps belly-up and daydreams about fish, butterflies, you, and that annoying dog
+- 💬 **Click to chat**: connect your own chat model (DeepSeek, Kimi, Qwen, Zhipu, OpenAI, Gemini, Claude or a custom endpoint) and she'll chat, brainstorm, and act as BotOffice's little help desk — ask her how to install or use anything
+- 🔁 **Backup models**: the first model is the main one; if it can't connect, she switches to the next automatically
+- 📒 **Notebook memory**: she remembers the important things you tell her; cross out anything wrong or tell her directly
+- 🌐 **Web search**: turn it on and she can look things up online, with source links. No extra key needed when your main model is DeepSeek
+- 💕 **Affection**: pet her and chat often and she gets clingy; ignore her too long and she droops — or even gets sick from missing you
+
+Your API keys stay on your own computer. (Xiaohei currently speaks Chinese.)
+
+<p align="center">
+  <img src="screens/companion.jpg" width="100%" alt="Xiaohei: ask “How do I use BotOffice?” in her chat panel">
+</p>
 
 ## 🌐 The website: hire for your office
 
@@ -337,6 +350,11 @@ Please install BotOffice (a 3D office desktop app for AI employees: Grok Bot, Co
 <details><summary><b>I got a new computer. Are my themes still there?</b></summary><p>Yes. Themes belong to your account; sign in on the new computer and they download again.</p></details>
 <details><summary><b>The mailbox does nothing / says the letter didn't go through?</b></summary><p>Click ⚙ at the mailbox card's top right and check it shows a green <b>Set up</b>. If the card says the key expired, ask your Lead for the latest webhook URL and key and enter them again; if it says it can't connect, check your network and click <b>Retry</b>.</p></details>
 <details><summary><b>How do I turn on the desk pet, wallpaper and screensaver? Do they drain power?</b></summary><p>Gear at the top right → Settings → Desktop, one switch each; you need the installed app (Mac / Windows). The desk pet and wallpaper come and go with BotOffice; the wallpaper draws only 10–30 frames per second and pauses when covered. On Windows, the wallpaper and screensaver are shown with the built-in Edge.</p></details>
+<details><summary><b>Does BotOffice use extra tokens?</b></summary><p>No. Your office staff are the agents you already use; BotOffice only reads the records they keep on your computer and forwards the messages you send yourself. It never calls a model for you. Chatting with the front-desk cat is optional and uses the model and key you provide.</p></details>
+<details><summary><b>Can Claude Code and Codex hand off work in the same group chat?</b></summary><p>Yes. Create a group room in the office layout, add your Claude Code, Codex, Grok Bot, ZCode or Hermes staff, and line up the legs under ⚙ Rules; when a bot writes [DONE], the next leg starts. Grok Bots need a Webhook set on their desk card first; WorkBuddy can only listen in for now.</p></details>
+<details><summary><b>How can I see whether my AI agents are working?</b></summary><p>Just open the office: bots that are working show typing dots, bots waiting on you light up "awaiting reply", and the red number on the bell at the bottom counts who is waiting. With the desk pet on, the cat hops over with an envelope to tell you.</p></details>
+<details><summary><b>Is the desk pet free?</b></summary><p>Yes. The desk pet cat is free for everyone; live wallpaper and screensaver are for paid members (annual or lifetime).</p></details>
+<details><summary><b>How is it different from Claude Office or Pixel Agents?</b></summary><p>Those are mostly pixel-art visualizers built around Claude Code. BotOffice is a 3D office you can decorate, connects 6 sources at once, and lets agents from different vendors hand off work in one group chat. It suits people who juggle several kinds of agents and want a workspace they can see and enjoy.</p></details>
 
 ## Acknowledgements
 
@@ -363,3 +381,5 @@ BotOffice is free-to-download, closed-source software. This repository publishes
   <sub><a href="https://botoffice.ai">botoffice.ai</a> · <a href="https://botoffice.ai/talent">Talent Wall</a> · <a href="https://botoffice.ai/deploy">Office Makeover</a> · <a href="https://botoffice.ai/pricing">Plans</a></sub><br>
   <sub>© Chengdu Duoyuan Culture Communication Co., Ltd.</sub>
 </p>
+
+<sub>Last updated: 2026-12-01 · v2.1.0</sub>

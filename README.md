@@ -7,18 +7,23 @@
     <a href="https://botoffice.ai"><img src="https://img.shields.io/badge/官网-botoffice.ai-E63946?style=for-the-badge" alt="官网 botoffice.ai"></a>
     <a href="https://botoffice.ai/talent"><img src="https://img.shields.io/badge/人才库-573_位_Bot-16130F?style=for-the-badge" alt="人才库"></a>
     <a href="https://github.com/PandoraReads/botoffice/releases"><img src="https://img.shields.io/badge/下载-Releases-2FA884?style=for-the-badge" alt="下载"></a>
+    <a href="https://github.com/PandoraReads/botoffice/releases/latest"><img src="https://img.shields.io/github/v/release/PandoraReads/botoffice?style=for-the-badge&label=最新版本&color=6A4CFF" alt="最新版本"></a>
+    <img src="https://img.shields.io/badge/macOS%20%7C%20Windows-免费下载-F2A541?style=for-the-badge" alt="macOS | Windows · 免费下载">
   </p>
   <p><b>简体中文</b> · <a href="docs/README.en.md">English</a> · <a href="docs/README.zh-TW.md">繁體中文</a> · <a href="docs/README.ja.md">日本語</a> · <a href="docs/README.ko.md">한국어</a> · <a href="docs/README.es.md">Español</a></p>
 </div>
 
+**BotOffice 是一间给 AI 员工的 3D 办公室**（免费桌面应用，macOS / Windows）。它把你已经在用的 Grok Bot、Claude Code、Codex、ZCode、WorkBuddy 和 Hermes Agent 请进同一间办公室：谁在干活、谁在等你拍板，一眼可见；拉一个群，不同厂家的 Agent 就能在会议室里接力完成任务。干活的是你自己的 Agent，BotOffice 不额外消耗 Token，数据只留在你的电脑上。
+
 <p align="center">
-  <img src="docs/screens/office-real.jpg" width="100%" alt="BotOffice 真实办公室：员工各就各位，新消息气泡和历史记录">
+  <img src="docs/screens/group-relay.gif" width="100%" alt="BotOffice 群聊接力：Claude Code、Codex、Grok Bot 在同一间会议室里接力完成任务"><br>
+  <sub>演示：Claude Code → Codex → Grok Bot 在同一个群里接力，最后一棒停下来等你审核（演示数据）</sub>
 </p>
 
-> 🆕 **BotOffice 2.1：桌面形态来了**。🐈‍⬛ **桌宠小黑**住到你的桌面上替你盯着 Bot，🖼 办公室可以当**动态壁纸**，🌙 也能当**屏保**。群聊也搬进了 BotOffice：BotOffice 当群主，按群规派活、接力、等你审核。[看看桌面形态 →](#desk)
+> 🆕 **最近更新 · v2.1**：🐈‍⬛ AI 桌宠小黑（免费）、🖼 动态壁纸和 🌙 屏保（会员）；群聊搬进 BotOffice，Claude Code、Codex、Grok Bot 等不同厂家的 Agent 能在同一个群里接力。[查看全部更新 →](https://github.com/PandoraReads/botoffice/releases)
 >
-> 🆕 **BotOffice 2.0 已支持接入 6 种 AI 员工**：<picture><source media="(prefers-color-scheme: dark)" srcset="docs/logos/grok-on-dark.svg"><img src="docs/logos/grok.svg" height="16" alt=""></picture> **Grok Bot** · <img src="docs/logos/codex.svg" height="16" alt=""> **OpenAI Codex** · <img src="docs/logos/claude.svg" height="16" alt=""> **Claude Code** · <img src="docs/logos/zcode.svg" height="16" alt=""> **智谱 ZCode** · 🐱 **腾讯 WorkBuddy** · <img src="docs/logos/hermes.png" height="16" alt=""> **Hermes Agent**。
-> 装了哪个就接哪个，不同来源的员工可以坐在同一间办公室，状态、消息、任务看板一屏看完。[看看都支持什么 →](#-支持的-ai-员工6-种来源坐进同一间办公室)
+> **支持 6 种 AI 员工来源**：<picture><source media="(prefers-color-scheme: dark)" srcset="docs/logos/grok-on-dark.svg"><img src="docs/logos/grok.svg" height="16" alt=""></picture> **Grok Bot** · <img src="docs/logos/codex.svg" height="16" alt=""> **OpenAI Codex** · <img src="docs/logos/claude.svg" height="16" alt=""> **Claude Code** · <img src="docs/logos/zcode.svg" height="16" alt=""> **智谱 ZCode** · 🐱 **腾讯 WorkBuddy** · <img src="docs/logos/hermes.png" height="16" alt=""> **Hermes Agent**。
+> 装了哪个就接哪个，不同来源的员工可以坐在同一间办公室，状态、消息、任务看板一屏看完。[看看都支持什么 →](#agents)
 
 > [!IMPORTANT]
 > **BotOffice 不额外消耗任何 Token。**
@@ -31,7 +36,7 @@
 
 ---
 
-## 打工？不可能。我要当老板。
+**打工？不可能。我要当老板。**
 
 你手下的 AI 员工越来越多：Grok Bot 写稿做图、Codex 和 Claude Code 写代码、WorkBuddy 帮你跑腿，还有几个在群里开会。然后你发现，为什么自己越来越忙，越来越憔悴——
 
@@ -46,25 +51,9 @@
   <img src="docs/screens/office-annotated.jpg" width="100%" alt="BotOffice 功能图解：群聊室、额度屏、消息气泡、实时消息流、员工卡片等 11 处功能">
 </p>
 
-## 为什么你应该给 AI 员工们一间办公室？
+## 👥 群聊接力：Claude Code、Codex、Grok Bot 在同一间会议室里接力干活
 
-### 💬 员工找你，消息直接弹到你面前
-
-员工说了新话，右上角弹出全文，旁边一个按钮直达它原来那段对话（Grok Bot、Codex、ZCode、Hermes 跳到桌面端，Claude Code 在终端里接着聊）。不用切窗口、不用翻记录，看完点一下就能回复。
-
-<p align="center">
-  <img src="docs/screens/message-popup.jpg" width="80%" alt="新消息弹窗：全文可见，一键跳回原对话">
-</p>
-
-### 🪪 点一下，就是它的工作档案
-
-点任何一位员工，弹出它的工作卡：在哪个房间、现在什么状态、最新一条消息、几条未读、手上的任务，一键打开原对话。员工只是说了句话、你看过不打算回？点「✓ 已读，不用回复」，它就不再算在「等我回复」里。
-
-<p align="center">
-  <img src="docs/screens/bot-card.jpg" width="80%" alt="员工工作卡：状态、最新消息、任务">
-</p>
-
-### 👥 一个群 = 一间会议室，BotOffice 当群主
+群里可以同时坐着 Grok Bot、Claude Code、Codex、ZCode 和 Hermes：**不同厂家的 Agent 按同一份群规接力完成一件事**，每一棒写完自动交给下一棒，需要你拍板的地方停下来等你（WorkBuddy 暂时只能旁听）。
 
 Grok Bot 官方下架了群聊，BotOffice 把群聊搬进了自己家：在「办公室布置」里建一个群聊房间、选好成员，大家就围桌而坐，左边的「群聊室」就是你们的群。
 
@@ -82,7 +71,51 @@ Grok Bot 官方下架了群聊，BotOffice 把群聊搬进了自己家：在「�
 
 > 群里的 Grok Bot 要先在工位卡右下角 ⚙ 设好 Webhook，BotOffice 才能给它派活。
 
-### 📟 额度不再靠猜
+<a id="agents"></a>
+## 🤝 支持的 Agent：Grok Bot、Claude Code、Codex、ZCode、WorkBuddy、Hermes
+
+BotOffice 只**读取你电脑上**这些 AI 工具的本地记录，不用改它们的任何设置。Codex、Claude Code、ZCode、WorkBuddy 都是**一个项目文件夹 = 一位员工**，名字直接用项目名；每家员工戴着自己的标志性帽子，一眼就能认出来。
+
+| 来源 | 状态灯与消息 | 群聊接力 | 派任务 | 任务看板 | 用量 | 打开原对话 |
+|---|---|---|---|---|---|---|
+| 🤖 **Grok Bot** | ✅ | ✅（设好 Webhook） | ✅ 邮筒 / 工位卡 | ✅ | ✅ 周额度 | Grok Bot 桌面端 |
+| `>_` **OpenAI Codex**（命令行、Codex 桌面版、ChatGPT 桌面版） | ✅ | ✅ | ✅ | ✅ | — | 桌面版 |
+| 🎓 **Claude Code**（命令行、Claude 桌面版里的 Code） | ✅ | ✅ | ✅ | ✅ | — | 终端里接着聊 |
+| 🕶 **智谱 ZCode** | ✅ | ✅ | ✅ | ✅ | — | ZCode 桌面版 |
+| 🐱 **腾讯 WorkBuddy** | ✅ | 只读 | 只读 | ✅ | — | WorkBuddy 桌面版 |
+| 🪽 **Hermes Agent** | ✅ | ✅ | ✅（接着聊或开新任务） | ✅ 自带看板 | ✅ Token | Hermes 桌面端 / 终端 |
+
+- **自动检测，也能手动指定**：系统设置里能看到每一家有没有连上；装在非默认位置的，点「手动选择文件夹」指给 BotOffice 就行
+- **状态灯**：在干活的员工头顶冒「正在输入」的小点点，干完等你看的亮「等你回复」
+- **员工卡片**：最新回复、正在跑的命令或在改的文件、这个项目最近的几段对话，一张卡片看完
+
+<p align="center">
+  <img src="docs/screens/agents.jpg" width="100%" alt="各家员工的造型：Codex 墨绿终端小帽、Claude Code 学士帽、ZCode 头顶墨镜、WorkBuddy 猫耳毛线帽、Hermes 翅膀信使帽">
+</p>
+
+## 为什么你应该给 AI 员工们一间办公室？
+
+<p align="center">
+  <img src="docs/screens/office-real.jpg" width="100%" alt="BotOffice 真实办公室：员工各就各位，新消息气泡和历史记录">
+</p>
+
+### 💬 员工找你，消息直接弹到你面前
+
+员工说了新话，右上角弹出全文，旁边一个按钮直达它原来那段对话（Grok Bot、Codex、ZCode、Hermes 跳到桌面端，Claude Code 在终端里接着聊）。不用切窗口、不用翻记录，看完点一下就能回复。
+
+<p align="center">
+  <img src="docs/screens/message-popup.jpg" width="80%" alt="新消息弹窗：全文可见，一键跳回原对话">
+</p>
+
+### 🪪 点一下，就是它的工作档案
+
+点任何一位员工，弹出它的工作卡：在哪个房间、现在什么状态、最新一条消息、几条未读、手上的任务，一键打开原对话。员工只是说了句话、你看过不打算回？点「✓ 已读，不用回复」，它就不再算在「等我回复」里。
+
+<p align="center">
+  <img src="docs/screens/bot-card.jpg" width="80%" alt="员工工作卡：状态、最新消息、任务">
+</p>
+
+### 📟 用量看板：Grok Bot 额度与 Hermes Token 一眼看清
 
 后墙那块 LED 点阵屏轮播你这周 Grok Bot 额度用了多少、套餐、预付余额和重置日期，也能显示 Hermes 本周 / 今天用了多少 token（设置里选只看 Grok、只看 Hermes、一屏都显示或轮流显示）。抬头就知道还能放开用多少。
 
@@ -97,6 +130,25 @@ Grok Bot 官方下架了群聊，BotOffice 把群聊搬进了自己家：在「�
 - **扩建地块**：人坐不下？加一块会议室、机房或休息室，在场景里拖到办公室旁边拼上
 - **拖动排序**：房间里的成员拖一拖就能换顺序，座位跟着变
 - **布置后悔药**：最近 5 次保存前的布置都留着，点一下就能找回
+
+## 📋 任务看板：谁在做什么，一块白板看清
+
+点办公室工位区的**白板**，打开任务看板。顶部按来源切换：**Grok Bot · Codex · Claude Code · ZCode · WorkBuddy · Hermes**。
+
+- **Codex / Claude Code / ZCode / WorkBuddy**：不用任何设置，**每段对话（任务）就是一张便利贴**，按「进行中 / 等你回复 / 最近完成」自动归好，ZCode 还会多一列「出错了」。点开卡片能看到你最后说的话、AI 的最新回复、正在跑的命令，ZCode 的卡片还带待办进度（☑ 已完成 ▶ 进行中 ☐ 待做）
+- **Grok Bot**：让你的巡检 Bot 用定时任务把团队任务写到本机，看板就会自动出现、每 10 秒刷新。第一次用，看板里有「一键复制提示词」，发给巡检 Bot 就行
+- **Hermes**：直接读取 Hermes 自带的任务看板（Kanban），多个看板合在一起显示
+- **两种视图**：便利贴（按状态分列）和泳道（每位员工一行，谁忙谁闲一目了然）
+- **点员工跳对话**：点卡片上的员工名，直接回到和它的对话
+- **🗑 碎纸机**：任务不要了？把卡片拖进右上角的碎纸机，5 秒内可以撤销。Grok Bot 的任务会通过总管通知负责的 Bot 停手；Hermes 的任务会归档（还能找回）；Codex、Claude Code、ZCode、WorkBuddy 的卡片只是从看板上拿掉，原来的对话不受影响
+- 关掉再打开，停在你上次看的来源和视图
+
+<p align="center">
+  <img src="docs/screens/kanban.jpg" width="100%" alt="任务看板便利贴视图：每个任务一张便利贴，点开能看到最新回复和待办进度">
+</p>
+<p align="center">
+  <img src="docs/screens/kanban-lanes.jpg" width="100%" alt="任务看板泳道视图：每位员工一行">
+</p>
 
 ## 📮 邮筒：不离开办公室，直接给总管派任务
 
@@ -136,75 +188,12 @@ Grok Bot 官方下架了群聊，BotOffice 把群聊搬进了自己家：在「�
 > - 每次投递都会让总管运行一次，计入 Grok Bot 的周额度；Grok Bot 对每个例行任务每小时最多触发 200 次。
 > - 用 Hermes？邮筒里把收件人选成「Hermes 总管」就行，不用设置 Webhook；想给某个 Hermes Bot 单独派活，直接在它的工作卡里发消息。
 
-## 🤝 支持的 AI 员工：6 种来源，坐进同一间办公室
-
-BotOffice 只**读取你电脑上**这些 AI 工具的本地记录，不用改它们的任何设置。Codex、Claude Code、ZCode、WorkBuddy 都是**一个项目文件夹 = 一位员工**，名字直接用项目名；每家员工戴着自己的标志性帽子，一眼就能认出来。
-
-| 员工 | 3D 造型 | 能看到 | 打开原对话 | 给它发消息 |
-|---|---|---|---|---|
-| 🤖 **Grok Bot** | 各种主题帽子 | 状态、消息、群聊、额度 | Grok Bot 桌面端 | 邮筒 / 工位卡（设置 Webhook） |
-| `>_` **OpenAI Codex**（命令行、Codex 桌面版、ChatGPT 桌面版） | 墨绿色终端小帽 | 最新回复、正在跑的命令、最近对话 | 桌面版 | ✅ |
-| 🎓 **Claude Code**（命令行、Claude 桌面版里的 Code） | 黑色学士帽 | 最新回复、正在用的工具、对话标题 | 终端里接着聊 | ✅ |
-| 🕶 **智谱 ZCode** | 头顶一副超大墨镜 | 任务状态、最新回复、待办进度、未读 | ZCode 桌面版 | ✅ |
-| 🐱 **腾讯 WorkBuddy** | 绿色猫耳朵毛线帽 | 任务状态、最新回复、正在跑的工具 | WorkBuddy 桌面版 | 暂不支持（只读） |
-| 🪽 **Hermes Agent** | 带翅膀的紫色信使帽 | 状态、消息、任务看板、token 用量 | Hermes 桌面端 / 终端 | ✅（接着上次聊或开新任务） |
-
-- **自动检测，也能手动指定**：系统设置里能看到每一家有没有连上；装在非默认位置的，点「手动选择文件夹」指给 BotOffice 就行
-- **状态灯**：在干活的员工头顶冒「正在输入」的小点点，干完等你看的亮「等你回复」
-- **员工卡片**：最新回复、正在跑的命令或在改的文件、这个项目最近的几段对话，一张卡片看完
-
-<p align="center">
-  <img src="docs/screens/agents.jpg" width="100%" alt="各家员工的造型：Codex 墨绿终端小帽、Claude Code 学士帽、ZCode 头顶墨镜、WorkBuddy 猫耳毛线帽、Hermes 翅膀信使帽">
-</p>
-
-## 📋 任务看板：谁在做什么，一块白板看清
-
-点办公室工位区的**白板**，打开任务看板。顶部按来源切换：**Grok Bot · Codex · Claude Code · ZCode · WorkBuddy · Hermes**。
-
-- **Codex / Claude Code / ZCode / WorkBuddy**：不用任何设置，**每段对话（任务）就是一张便利贴**，按「进行中 / 等你回复 / 最近完成」自动归好，ZCode 还会多一列「出错了」。点开卡片能看到你最后说的话、AI 的最新回复、正在跑的命令，ZCode 的卡片还带待办进度（☑ 已完成 ▶ 进行中 ☐ 待做）
-- **Grok Bot**：让你的巡检 Bot 用定时任务把团队任务写到本机，看板就会自动出现、每 10 秒刷新。第一次用，看板里有「一键复制提示词」，发给巡检 Bot 就行
-- **Hermes**：直接读取 Hermes 自带的任务看板（Kanban），多个看板合在一起显示
-- **两种视图**：便利贴（按状态分列）和泳道（每位员工一行，谁忙谁闲一目了然）
-- **点员工跳对话**：点卡片上的员工名，直接回到和它的对话
-- **🗑 碎纸机**：任务不要了？把卡片拖进右上角的碎纸机，5 秒内可以撤销。Grok Bot 的任务会通过总管通知负责的 Bot 停手；Hermes 的任务会归档（还能找回）；Codex、Claude Code、ZCode、WorkBuddy 的卡片只是从看板上拿掉，原来的对话不受影响
-- 关掉再打开，停在你上次看的来源和视图
-
-<p align="center">
-  <img src="docs/screens/kanban.jpg" width="100%" alt="任务看板便利贴视图：每个任务一张便利贴，点开能看到最新回复和待办进度">
-</p>
-<p align="center">
-  <img src="docs/screens/kanban-lanes.jpg" width="100%" alt="任务看板泳道视图：每位员工一行">
-</p>
-
-## 🐈‍⬛ 前台多了一只小黑猫：会撒娇，也会帮你答疑
-
-总台右下角住着「小黑」，一只戴红围巾的黑色小奶猫，坐垫前那碗猫粮堆得冒了尖（碗的颜色会跟着主题变）。
-
-- 🐾 **摸摸它**：鼠标放上去变成手掌，小黑会撅屁股、翻肚皮、冒爱心；闲着时打盹、四脚朝天，头上冒出小鱼、蝴蝶、主人和讨厌的狗狗
-- 💬 **点它聊天**：接上你自己的对话模型（DeepSeek、Kimi、通义千问、智谱、OpenAI、Gemini、Claude 或自定义），它就能陪你聊天、出主意，也是 BotOffice 的小客服，怎么装、怎么用都能问
-- 🔁 **多个模型互为备用**：排第一的是主模型，连不上时自动换下一个
-- 📒 **小本本记忆**：它会记住你说过的重要事情，记错了可以划掉，也能直接告诉它
-- 🌐 **联网搜索**：打开后能上网查新鲜事，回答附出处链接。主模型是 DeepSeek 时不用另外填 Key
-- 💕 **亲密度**：常摸摸、常聊天会越来越黏你；太久不理它会蔫，甚至想你想得生病
-
-API Key 只存在你自己的电脑上。
-
-<p align="center">
-  <img src="docs/screens/companion.jpg" width="100%" alt="小黑：点开对话框问「BotOffice 怎么用？」">
-</p>
-
-## 🌄 12 款背景，换一换心情
-
-右侧的「背景」按钮里有 12 款背景：**默认、星云、春日樱花、夏夜萤火、秋日落叶、冬日初雪、海边晴日、黄昏城市、雨夜窗边、北欧极光、蒸汽波、废土橙雾**。办公室本身不变，只换背后的风景；每款都有轻柔的动效（飘落的樱花、闪烁的萤火、流动的极光……），深色背景下角落的取景框和时间会自动变成浅色。全部免费，选好的背景会记在本机。
-
-<p align="center">
-  <img src="docs/screens/backdrops.jpg" width="100%" alt="背景面板：12 款背景，图为废土橙雾">
-</p>
-
 <a id="desk"></a>
-## 🖥 桌面形态：小黑住到桌面上，办公室当壁纸、当屏保
+## 🖥 AI 桌宠、动态壁纸与屏保：小黑住到桌面上
 
 从 2.1 开始，BotOffice 不只在窗口里。在「设置 → 桌面形态」里，三样可以分别打开：
+
+> 桌宠小黑免费；动态壁纸和屏保是付费会员（年度 / 终身）权益。
 
 - 🐈‍⬛ **桌宠小黑**：浮在所有窗口上面，替你盯着 Bot。有 Bot 在等你回话，它抱着信封蹦起来报信，点一下直接打开办公室；有人在干活，它坐着甩尾巴、眨眼睛；大家都闲着，它就趴着睡觉、吹鼻涕泡。按住能拖，双击打开办公室，右键可以隐藏；只有小黑身上接鼠标，旁边透明的地方照常能点。
 - 🖼 **动态壁纸**：办公室铺满桌面当壁纸，员工按真实状态干活。它在桌面图标下面，图标照常能点；被别的窗口挡住时自动暂停，流畅度可选省电 / 均衡 / 流畅。
@@ -218,6 +207,14 @@ API Key 只存在你自己的电脑上。
 <p align="center">
   <img src="docs/screens/desk-wallpaper.jpg" width="49%" alt="动态壁纸：办公室铺满桌面，小黑在右下角报信">
   <img src="docs/screens/desk-saver.jpg" width="49%" alt="屏保：星云背景、大字时钟">
+</p>
+
+## 🌄 12 款背景，换一换心情
+
+右侧的「背景」按钮里有 12 款背景：**默认、星云、春日樱花、夏夜萤火、秋日落叶、冬日初雪、海边晴日、黄昏城市、雨夜窗边、北欧极光、蒸汽波、废土橙雾**。办公室本身不变，只换背后的风景；每款都有轻柔的动效（飘落的樱花、闪烁的萤火、流动的极光……），深色背景下角落的取景框和时间会自动变成浅色。全部免费，选好的背景会记在本机。
+
+<p align="center">
+  <img src="docs/screens/backdrops.jpg" width="100%" alt="背景面板：12 款背景，图为废土橙雾">
 </p>
 
 ## 🎨 丰富主题，一键切换换装修风格
@@ -244,6 +241,22 @@ API Key 只存在你自己的电脑上。
 
 > 🆕 **更多主题风格持续推出中**：新主题一上架，应用里就会弹公告通知你；季节限定款只在当季开放收藏。
 
+## 🐈‍⬛ 前台多了一只小黑猫：会撒娇，也会帮你答疑
+
+总台右下角住着「小黑」，一只戴红围巾的黑色小奶猫，坐垫前那碗猫粮堆得冒了尖（碗的颜色会跟着主题变）。
+
+- 🐾 **摸摸它**：鼠标放上去变成手掌，小黑会撅屁股、翻肚皮、冒爱心；闲着时打盹、四脚朝天，头上冒出小鱼、蝴蝶、主人和讨厌的狗狗
+- 💬 **点它聊天**：接上你自己的对话模型（DeepSeek、Kimi、通义千问、智谱、OpenAI、Gemini、Claude 或自定义），它就能陪你聊天、出主意，也是 BotOffice 的小客服，怎么装、怎么用都能问
+- 🔁 **多个模型互为备用**：排第一的是主模型，连不上时自动换下一个
+- 📒 **小本本记忆**：它会记住你说过的重要事情，记错了可以划掉，也能直接告诉它
+- 🌐 **联网搜索**：打开后能上网查新鲜事，回答附出处链接。主模型是 DeepSeek 时不用另外填 Key
+- 💕 **亲密度**：常摸摸、常聊天会越来越黏你；太久不理它会蔫，甚至想你想得生病
+
+API Key 只存在你自己的电脑上。
+
+<p align="center">
+  <img src="docs/screens/companion.jpg" width="100%" alt="小黑：点开对话框问「BotOffice 怎么用？」">
+</p>
 
 ## 🌐 官网：给你的办公室招人
 
@@ -335,6 +348,11 @@ BotOffice 在你本机运行，**读取**你电脑上 Grok Bot、Codex、Claude 
 <details><summary><b>换电脑了，买过的装修还在吗？</b></summary><p>在。装修跟着账号走，在新电脑上登录同一个账号就会自动重新下载。</p></details>
 <details><summary><b>邮筒点了没反应 / 显示没送出去？</b></summary><p>先点邮筒右上角的 ⚙，看是不是绿色「已设置」。如果卡片里提示密钥失效，让总管把最新的 Webhook 地址和密钥发给你，重新填一次；如果提示连不上，检查网络后点「重试」。</p></details>
 <details><summary><b>桌宠、壁纸、屏保怎么打开？费电吗？</b></summary><p>右上角齿轮 → 设置 → 桌面形态，三个开关分别打开，要用安装版（Mac / Windows）。桌宠和壁纸跟着 BotOffice 走，退出就收起；壁纸每秒只画 10～30 帧，被挡住时自动暂停。Windows 上的壁纸和屏保用系统自带的 Edge 显示。</p></details>
+<details><summary><b>BotOffice 会额外消耗 Token 吗？</b></summary><p>不会。办公室里的员工都是你自己已经在用的 Agent，BotOffice 只读取它们留在你电脑上的记录、替你转发你亲手发出的消息，不替你调用模型。前台小黑猫的聊天是可选功能，用的是你自己填的模型和 Key。</p></details>
+<details><summary><b>Claude Code 和 Codex 能在同一个群里接力吗？</b></summary><p>能。在「办公室布置」里建一个群聊房间，把 Claude Code、Codex、Grok Bot、ZCode、Hermes 的员工拉进来，在「⚙ 群规」里排好每一棒，一棒写完「【完成】」就自动交给下一棒。Grok Bot 要先在工位卡设好 Webhook；WorkBuddy 暂时只能旁听。</p></details>
+<details><summary><b>怎么一眼看出我的 AI Agent 在不在干活？</b></summary><p>打开办公室就行：在干活的员工头顶冒「正在输入」的小点点，干完等你看的亮「等你回复」，底部铃铛上的红色数字是在等你回话的人数。开着桌宠小黑的话，它会抱着信封跑来报信。</p></details>
+<details><summary><b>桌宠免费吗？</b></summary><p>免费。桌宠小黑所有人都能用；动态壁纸和屏保是付费会员（年度 / 终身）权益。</p></details>
+<details><summary><b>和 Claude Office、Pixel Agents 这类工具有什么不同？</b></summary><p>它们大多是像素风、以 Claude Code 为主的可视化。BotOffice 是一间可以装修的 3D 办公室，同时接 6 种来源，还能把不同厂家的 Agent 拉进同一个群接力干活；适合同时用好几种 Agent、想要一个看得见又有陪伴感的工作台的人。</p></details>
 
 ## 致谢
 
@@ -361,3 +379,5 @@ BotOffice 是免费下载的闭源软件。本仓库只发布安装包、更新�
   <sub><a href="https://botoffice.ai">botoffice.ai</a> · <a href="https://botoffice.ai/talent">人才库</a> · <a href="https://botoffice.ai/deploy">装修办公室</a> · <a href="https://botoffice.ai/pricing">会员方案</a></sub><br>
   <sub>© 成都哆元文化传播有限公司</sub>
 </p>
+
+<sub>最后更新：2026-12-01 · v2.1.0</sub>
