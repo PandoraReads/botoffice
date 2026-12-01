@@ -351,10 +351,10 @@ BotOffice는 당신의 컴퓨터에서 실행되며, Grok Bot·Codex·Claude Cod
 <details><summary><b>우체통을 눌러도 반응이 없거나 전달 실패라고 나와요</b></summary><p>먼저 우체통 카드 오른쪽 위 ⚙ 를 눌러 초록색 「Set up」인지 확인하세요. 키가 만료되었다고 나오면 리더에게 최신 Webhook URL과 키를 받아 다시 입력하고, 연결할 수 없다고 나오면 네트워크를 확인한 뒤 「Retry」를 누르세요.</p></details>
 <details><summary><b>데스크톱 펫·배경화면·화면 보호기는 어떻게 켜나요? 전기를 많이 쓰나요?</b></summary><p>오른쪽 위 톱니바퀴 → 설정 → 데스크톱에서 스위치 세 개를 따로 켜면 됩니다. 설치판(Mac / Windows)이 필요해요. 펫과 배경화면은 BotOffice와 함께 움직이고, 종료하면 사라집니다. 배경화면은 초당 10~30프레임만 그리고, 가려지면 자동으로 멈춰요. Windows의 배경화면과 화면 보호기는 기본 탑재된 Edge로 표시합니다.</p></details>
 <details><summary><b>BotOffice가 토큰을 추가로 쓰나요?</b></summary><p>아니요. 사무실의 직원은 당신이 이미 쓰고 있는 에이전트이고, BotOffice는 컴퓨터에 남은 기록을 읽고 당신이 직접 보낸 메시지를 전달할 뿐 모델을 대신 호출하지 않아요. 프런트 고양이와의 대화는 선택 기능이며, 당신이 넣은 모델과 키를 씁니다.</p></details>
-<details><summary><b>Claude Code와 Codex가 같은 그룹에서 릴레이할 수 있나요?</b></summary><p>네. '사무실 배치'에서 그룹 룸을 만들고 Claude Code, Codex, Grok Bot, ZCode, Hermes 직원을 넣은 뒤 '⚙ 규칙'에서 순서를 정하면, `[DONE]`이라고 쓰는 순간 다음 순서로 넘어갑니다. Grok Bot은 먼저 데스크 카드에서 Webhook을 설정해야 하고, WorkBuddy는 아직 참관만 가능해요.</p></details>
+<details><summary><b>Claude Code와 Codex가 같은 그룹에서 릴레이할 수 있나요?</b></summary><p>네. '사무실 배치'에서 그룹 룸을 만들고 Claude Code, Codex, Grok Bot, ZCode, Hermes 직원을 넣은 뒤 '⚙ 규칙'에서 순서를 정하면, `[DONE]`이라고 쓰는 순간 다음 순서로 넘어갑니다. Grok Bot은 먼저 데스크 카드에서 Webhook을 설정해야 하고, WorkBuddy는 아직 참관만 가능해요. <a href="https://botoffice.ai/en/group-chat">그룹 릴레이 자세히 보기 →</a></p></details>
 <details><summary><b>AI 에이전트가 일하고 있는지 한눈에 볼 수 있나요?</b></summary><p>사무실을 열기만 하면 돼요. 일하는 직원 머리 위에는 입력 중 점이, 일을 마치고 당신을 기다리는 직원에게는 '답장 대기'가 켜지고, 아래 종 아이콘의 빨간 숫자는 기다리는 직원 수입니다. 데스크톱 펫을 켜 두면 샤오헤이가 봉투를 안고 알려 줘요.</p></details>
 <details><summary><b>데스크톱 펫은 무료인가요?</b></summary><p>무료예요. 샤오헤이는 누구나 쓸 수 있고, 움직이는 배경화면과 화면 보호기는 유료 회원(연간 / 평생) 전용입니다.</p></details>
-<details><summary><b>Claude Office나 Pixel Agents와 무엇이 다른가요?</b></summary><p>그런 도구는 대부분 픽셀 아트 스타일로 Claude Code를 중심으로 한 시각화예요. BotOffice는 꾸밀 수 있는 3D 사무실로 6가지 출처를 동시에 연결하고, 서로 다른 회사의 에이전트를 한 그룹에서 릴레이시킬 수 있어요. 여러 종류의 에이전트를 함께 쓰면서, 눈에 보이고 정이 가는 작업 공간을 원하는 사람에게 맞습니다.</p></details>
+<details><summary><b>Claude Office나 Pixel Agents와 무엇이 다른가요?</b></summary><p>그런 도구는 대부분 픽셀 아트 스타일로 Claude Code를 중심으로 한 시각화예요. BotOffice는 꾸밀 수 있는 3D 사무실로 6가지 출처를 동시에 연결하고, 서로 다른 회사의 에이전트를 한 그룹에서 릴레이시킬 수 있어요. 여러 종류의 에이전트를 함께 쓰면서, 눈에 보이고 정이 가는 작업 공간을 원하는 사람에게 맞습니다. <a href="https://botoffice.ai/en/compare">자세한 비교 보기 →</a></p></details>
 
 ## 감사의 말
 

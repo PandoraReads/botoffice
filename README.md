@@ -349,10 +349,10 @@ BotOffice 在你本机运行，**读取**你电脑上 Grok Bot、Codex、Claude 
 <details><summary><b>邮筒点了没反应 / 显示没送出去？</b></summary><p>先点邮筒右上角的 ⚙，看是不是绿色「已设置」。如果卡片里提示密钥失效，让总管把最新的 Webhook 地址和密钥发给你，重新填一次；如果提示连不上，检查网络后点「重试」。</p></details>
 <details><summary><b>桌宠、壁纸、屏保怎么打开？费电吗？</b></summary><p>右上角齿轮 → 设置 → 桌面形态，三个开关分别打开，要用安装版（Mac / Windows）。桌宠和壁纸跟着 BotOffice 走，退出就收起；壁纸每秒只画 10～30 帧，被挡住时自动暂停。Windows 上的壁纸和屏保用系统自带的 Edge 显示。</p></details>
 <details><summary><b>BotOffice 会额外消耗 Token 吗？</b></summary><p>不会。办公室里的员工都是你自己已经在用的 Agent，BotOffice 只读取它们留在你电脑上的记录、替你转发你亲手发出的消息，不替你调用模型。前台小黑猫的聊天是可选功能，用的是你自己填的模型和 Key。</p></details>
-<details><summary><b>Claude Code 和 Codex 能在同一个群里接力吗？</b></summary><p>能。在「办公室布置」里建一个群聊房间，把 Claude Code、Codex、Grok Bot、ZCode、Hermes 的员工拉进来，在「⚙ 群规」里排好每一棒，一棒写完「【完成】」就自动交给下一棒。Grok Bot 要先在工位卡设好 Webhook；WorkBuddy 暂时只能旁听。</p></details>
+<details><summary><b>Claude Code 和 Codex 能在同一个群里接力吗？</b></summary><p>能。在「办公室布置」里建一个群聊房间，把 Claude Code、Codex、Grok Bot、ZCode、Hermes 的员工拉进来，在「⚙ 群规」里排好每一棒，一棒写完「【完成】」就自动交给下一棒。Grok Bot 要先在工位卡设好 Webhook；WorkBuddy 暂时只能旁听。 <a href="https://botoffice.ai/group-chat">看群聊接力的完整介绍 →</a></p></details>
 <details><summary><b>怎么一眼看出我的 AI Agent 在不在干活？</b></summary><p>打开办公室就行：在干活的员工头顶冒「正在输入」的小点点，干完等你看的亮「等你回复」，底部铃铛上的红色数字是在等你回话的人数。开着桌宠小黑的话，它会抱着信封跑来报信。</p></details>
 <details><summary><b>桌宠免费吗？</b></summary><p>免费。桌宠小黑所有人都能用；动态壁纸和屏保是付费会员（年度 / 终身）权益。</p></details>
-<details><summary><b>和 Claude Office、Pixel Agents 这类工具有什么不同？</b></summary><p>它们大多是像素风、以 Claude Code 为主的可视化。BotOffice 是一间可以装修的 3D 办公室，同时接 6 种来源，还能把不同厂家的 Agent 拉进同一个群接力干活；适合同时用好几种 Agent、想要一个看得见又有陪伴感的工作台的人。</p></details>
+<details><summary><b>和 Claude Office、Pixel Agents 这类工具有什么不同？</b></summary><p>它们大多是像素风、以 Claude Code 为主的可视化。BotOffice 是一间可以装修的 3D 办公室，同时接 6 种来源，还能把不同厂家的 Agent 拉进同一个群接力干活；适合同时用好几种 Agent、想要一个看得见又有陪伴感的工作台的人。 <a href="https://botoffice.ai/compare">看详细对比 →</a></p></details>
 
 ## 致谢
 

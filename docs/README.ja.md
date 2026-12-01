@@ -351,10 +351,10 @@ BotOffice はあなたのパソコン上で動き、Grok Bot・Codex・Claude Co
 <details><summary><b>ポストを押しても反応がない／届かなかったと表示される</b></summary><p>まずポストのカード右上の ⚙ を押し、緑の「Set up」になっているか確認してください。キーの失効と表示されたら、リーダーに最新の Webhook URL とキーを送ってもらい入れ直します。つながらないと表示されたら、ネットワークを確認して「Retry」を押してください。</p></details>
 <details><summary><b>デスクトップペット・壁紙・スクリーンセーバーはどうやってオンにする？電気を食わない？</b></summary><p>右上の歯車 → 設定 → デスクトップで、3 つのスイッチを個別にオン。インストール版（Mac / Windows）が必要です。ペットと壁紙は BotOffice と一緒に動き、終了すると消えます。壁紙は毎秒 10～30 フレームだけ描画し、隠れているときは一時停止します。Windows の壁紙とスクリーンセーバーは標準搭載の Edge で表示します。</p></details>
 <details><summary><b>BotOffice は追加でトークンを使いますか？</b></summary><p>使いません。オフィスの社員はあなたがすでに使っているエージェントで、BotOffice は PC に残っている記録を読み、あなたが自分で送ったメッセージを届けるだけです。モデルを勝手に呼び出すことはありません。受付の黒猫とのおしゃべりは任意機能で、あなたが設定したモデルとキーを使います。</p></details>
-<details><summary><b>Claude Code と Codex を同じグループでリレーできますか？</b></summary><p>できます。「オフィスの配置」でグループルームを作り、Claude Code、Codex、Grok Bot、ZCode、Hermes の社員を入れて「⚙ ルール」でバトンの順番を決めれば、`[DONE]` と書いた時点で次へ渡ります。Grok Bot は先にデスクカードで Webhook を設定してください。WorkBuddy は今のところ見学のみです。</p></details>
+<details><summary><b>Claude Code と Codex を同じグループでリレーできますか？</b></summary><p>できます。「オフィスの配置」でグループルームを作り、Claude Code、Codex、Grok Bot、ZCode、Hermes の社員を入れて「⚙ ルール」でバトンの順番を決めれば、`[DONE]` と書いた時点で次へ渡ります。Grok Bot は先にデスクカードで Webhook を設定してください。WorkBuddy は今のところ見学のみです。 <a href="https://botoffice.ai/en/group-chat">グループリレーの詳しい説明 →</a></p></details>
 <details><summary><b>AI エージェントが作業中かどうか、ひと目でわかりますか？</b></summary><p>オフィスを開くだけです。作業中の社員の頭上には入力中のドット、作業を終えてあなたを待っている社員には「返信待ち」が灯り、下のベルの赤い数字は返事を待っている人数です。デスクトップペットをオンにしていれば、シャオヘイが封筒を抱えて知らせに来ます。</p></details>
 <details><summary><b>デスクトップペットは無料ですか？</b></summary><p>無料です。シャオヘイは誰でも使えます。動く壁紙とスクリーンセーバーは有料会員（年額 / 永久）向けです。</p></details>
-<details><summary><b>Claude Office や Pixel Agents とは何が違いますか？</b></summary><p>それらの多くはピクセルアート風で、Claude Code を中心にした可視化ツールです。BotOffice は内装を変えられる 3D オフィスで、6 種類の出どころを同時につなぎ、メーカーの違うエージェントを同じグループでリレーさせられます。何種類ものエージェントを使い分けていて、見えて楽しいワークスペースがほしい人に向いています。</p></details>
+<details><summary><b>Claude Office や Pixel Agents とは何が違いますか？</b></summary><p>それらの多くはピクセルアート風で、Claude Code を中心にした可視化ツールです。BotOffice は内装を変えられる 3D オフィスで、6 種類の出どころを同時につなぎ、メーカーの違うエージェントを同じグループでリレーさせられます。何種類ものエージェントを使い分けていて、見えて楽しいワークスペースがほしい人に向いています。 <a href="https://botoffice.ai/en/compare">詳しい比較を見る →</a></p></details>
 
 ## 謝辞
 
