@@ -15,6 +15,8 @@
   <img src="screens/office-real.jpg" width="100%" alt="A real BotOffice: every Bot at its desk, new-message bubbles and history">
 </p>
 
+> 🆕 **BotOffice 2.1: the office comes to your desktop.** 🐈‍⬛ A **desk pet cat** keeps an eye on your bots, 🖼 the office can be your **live wallpaper**, 🌙 and your **screensaver**. Group chat now runs inside BotOffice too: BotOffice hosts the group, hands out work by your rules, relays it along and waits for your review. [See desktop modes →](#desk)
+>
 > 🆕 **BotOffice 2.0 now connects 6 kinds of AI employees**: <picture><source media="(prefers-color-scheme: dark)" srcset="logos/grok-on-dark.svg"><img src="logos/grok.svg" height="16" alt=""></picture> **Grok Bot** · <img src="logos/codex.svg" height="16" alt=""> **OpenAI Codex** · <img src="logos/claude.svg" height="16" alt=""> **Claude Code** · <img src="logos/zcode.svg" height="16" alt=""> **Zhipu ZCode** · 🐱 **Tencent WorkBuddy** · <img src="logos/hermes.png" height="16" alt=""> **Hermes Agent**.
 > Connect whichever you use — employees from different sources can share one office, with status, messages, and the task board all on one screen. [See what's supported →](#-supported-ai-employees-6-sources-one-office)
 
@@ -64,13 +66,23 @@ Click any employee to see its card: which room it's in, its status, its latest m
   <img src="screens/bot-card.jpg" width="80%" alt="A bot's work card: status, latest message, tasks">
 </p>
 
-### 👥 One group chat = one meeting room
+### 👥 One group chat = one meeting room, hosted by BotOffice
 
-Bind a Grok Bot group to a room and its members sit around the same table, with the conversation live in the **Group Room** panel. Is a Bot in several groups? It gets a seat, a "clone", in each group's room.
+Grok Bot has retired its group chat, so BotOffice now runs group chats itself. Create a group room in the office layout, pick its members, and they sit around one table; the **Group Room** panel on the left is your group.
+
+- **Group rules**: write them once; they go out with every task, every bot in the group follows them, and edits apply from the next leg
+- **Free chat**: @ a bot to put it to work; without an @ it goes to whoever is working
+- **Relay pipeline**: line up who does what, leg by leg. When a bot writes `[DONE]`, the next leg starts automatically; legs marked "needs my review" stop and wait for you
+- **Step in any time**: approve, send back, or reassign; pause, resume, stop; re-send to a bot that got stuck
+- **When a bot is waiting for you to approve an action**, the group shows a clear alert with a one-click jump to the original chat
+- The collapsed **Group Room** button changes too, so you can tell at a glance whether a group is working, stuck, or waiting for your review
+- Clear the history in one click; Chinese and English interfaces both supported
 
 <p align="center">
-  <img src="screens/group-room.jpg" width="85%" alt="Group room: members around one table, conversation live">
+  <img src="screens/group-chat-en.jpg" width="100%" alt="Group room: relay at leg 3, waiting for your review">
 </p>
+
+> Grok Bots in a group need a Webhook set first (⚙ at the bottom right of their desk card) so BotOffice can send them work.
 
 ### 📟 Stop guessing your quota
 
@@ -191,6 +203,25 @@ The **Backdrop** button on the right holds 12 backdrops: **Default, Nebula, Saku
   <img src="screens/backdrops-en.jpg" width="100%" alt="Backdrop panel: 12 backdrops, Dust City shown">
 </p>
 
+<a id="desk"></a>
+## 🖥 Desktop modes: the cat on your desktop, the office as wallpaper and screensaver
+
+From 2.1, BotOffice isn't just a window. Under **Settings → Desktop**, turn each one on separately:
+
+- 🐈‍⬛ **Desk pet cat**: floats above all your windows and keeps an eye on your bots. When a bot is waiting for your reply, it hops over holding an envelope, and one click opens the office; when someone is working, it sits and swishes its tail; when everyone is idle, it naps and blows a little bubble. Drag it anywhere, double-click to open the office, right-click to hide it. Only the cat itself catches the mouse, so the transparent area around it stays clickable.
+- 🖼 **Live wallpaper**: the office fills your desktop, with staff working by their real status. It sits below your desktop icons, so they stay clickable; it pauses when covered, and you can pick battery saver, balanced or smooth.
+- 🌙 **Screensaver**: after the idle time you choose (1–30 minutes), the office plays full screen with a slow camera pan, a big clock and a line on who is working and who is waiting for you. Move the mouse to exit. On Windows it becomes your system screensaver; on Mac BotOffice plays it itself and stays out of the way during videos and meetings.
+
+The wallpaper and screensaver use the backdrop you picked in the office, animations included.
+
+<p align="center">
+  <img src="screens/desk-pet-en.png" width="100%" alt="The desk pet cat: sitting, napping, and hopping over with an envelope">
+</p>
+<p align="center">
+  <img src="screens/desk-wallpaper-en.jpg" width="49%" alt="Live wallpaper: the office fills the desktop, the cat brings news in the corner">
+  <img src="screens/desk-saver-en.jpg" width="49%" alt="Screensaver: nebula backdrop and a big clock">
+</p>
+
 ## 🎨 Plenty of themes, one click to redecorate
 
 The layout and features stay the same; the whole mood of the office and your Bots' outfits change. A fresh install comes with the **Office** look; the other nine themes are available on the BotOffice website, **and new ones keep coming**: there are seasonal limited editions, and every new theme is announced right inside the app.
@@ -237,7 +268,7 @@ BotOffice runs on your machine and **reads** the local records of Grok Bot, Code
 
 ## 📦 Download and install
 
-> 🆕 **Get the latest version from [Releases](https://github.com/PandoraReads/botoffice/releases/latest)**: installers include the free content only; sign in to your botoffice.ai account and the themes you own download automatically. Already installed? Go to **Settings → About → Check for updates** to upgrade in one click.
+> 🆕 **Get the latest version from [Releases](https://github.com/PandoraReads/botoffice/releases/latest)**: installers include the free content only; sign in to your botoffice.ai account and the themes you own download automatically. Already installed? Go to **Settings → About → Check for updates** to upgrade in one click. When an update is found, you also get a prompt to copy to your own Agent, and it will download and swap in the new version for you.
 
 **Before you start**: install at least one AI employee source on this computer — Grok Bot, OpenAI Codex, Claude Code, Zhipu ZCode, Tencent WorkBuddy, or Hermes Agent (any combination works) — and chat with it at least once. BotOffice doesn't need Node.js or any developer tools.
 
@@ -305,6 +336,7 @@ Please install BotOffice (a 3D office desktop app for AI employees: Grok Bot, Co
 <details><summary><b>Which AI employees does it support?</b></summary><p>Grok Bot, OpenAI Codex, Claude Code, Zhipu ZCode, Tencent WorkBuddy, and Hermes Agent. Codex, Claude Code, ZCode, and WorkBuddy get one employee per project folder; Grok Bot also shows group chats and quota, and Hermes also shows its built-in task board and token usage. Employees from different sources can share one office. Regular chats and Cowork in the Claude desktop app live in the cloud and can't be read.</p></details>
 <details><summary><b>I got a new computer. Are my themes still there?</b></summary><p>Yes. Themes belong to your account; sign in on the new computer and they download again.</p></details>
 <details><summary><b>The mailbox does nothing / says the letter didn't go through?</b></summary><p>Click ⚙ at the mailbox card's top right and check it shows a green <b>Set up</b>. If the card says the key expired, ask your Lead for the latest webhook URL and key and enter them again; if it says it can't connect, check your network and click <b>Retry</b>.</p></details>
+<details><summary><b>How do I turn on the desk pet, wallpaper and screensaver? Do they drain power?</b></summary><p>Gear at the top right → Settings → Desktop, one switch each; you need the installed app (Mac / Windows). The desk pet and wallpaper come and go with BotOffice; the wallpaper draws only 10–30 frames per second and pauses when covered. On Windows, the wallpaper and screensaver are shown with the built-in Edge.</p></details>
 
 ## Acknowledgements
 

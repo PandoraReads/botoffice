@@ -15,6 +15,8 @@
   <img src="screens/office-real.jpg" width="100%" alt="실제 BotOffice: 직원들이 각자 자리에, 새 메시지 말풍선과 기록">
 </p>
 
+> 🆕 **BotOffice 2.1: 바탕화면으로 나왔어요.** 🐈‍⬛ **데스크톱 펫 샤오헤이**가 Bot을 지켜보고, 🖼 사무실을 **움직이는 배경화면**으로, 🌙 **화면 보호기**로도 쓸 수 있어요. 그룹 채팅도 BotOffice 안으로 들어왔습니다: BotOffice가 방장이 되어 규칙대로 일을 맡기고, 릴레이로 넘기고, 당신의 검토를 기다립니다. [데스크톱 모드 보기 →](#desk)
+>
 > 🆕 **BotOffice 2.0은 이제 6종류의 AI 직원을 연결합니다**: <picture><source media="(prefers-color-scheme: dark)" srcset="logos/grok-on-dark.svg"><img src="logos/grok.svg" height="16" alt=""></picture> **Grok Bot** · <img src="logos/codex.svg" height="16" alt=""> **OpenAI Codex** · <img src="logos/claude.svg" height="16" alt=""> **Claude Code** · <img src="logos/zcode.svg" height="16" alt=""> **Zhipu ZCode** · 🐱 **Tencent WorkBuddy** · <img src="logos/hermes.png" height="16" alt=""> **Hermes Agent**.
 > 쓰는 것만 연결하면 됩니다. 출처가 다른 직원도 한 사무실에 앉고, 상태·메시지·작업 보드를 한 화면에서 봅니다. [지원 내용 보기 →](#-지원하는-ai-직원-6가지-출처-한-사무실)
 
@@ -64,13 +66,23 @@ AI 직원은 계속 늘어납니다. Grok Bot은 글과 이미지를, Codex와 C
   <img src="screens/bot-card.jpg" width="80%" alt="직원 업무 카드">
 </p>
 
-### 👥 그룹 채팅 하나 = 회의실 하나
+### 👥 그룹 하나 = 회의실 하나, 방장은 BotOffice
 
-Grok Bot 그룹을 방에 연결하면 멤버들이 한 테이블에 둘러앉고, 왼쪽 「그룹 채팅방」에 대화가 실시간으로 흐릅니다. 여러 그룹에 속한 Bot은 그룹마다 「분신」이 하나씩 앉습니다.
+Grok Bot이 그룹 채팅을 종료해서, 이제 BotOffice가 직접 그룹 채팅을 운영합니다. '사무실 배치'에서 그룹 룸을 만들고 멤버를 고르면 모두 한 테이블에 둘러앉고, 왼쪽 '그룹 룸'이 바로 그 그룹이 됩니다.
+
+- **그룹 규칙**: 한 번 써 두면 매번 일을 맡길 때 함께 전달되고, 그룹의 Bot은 모두 따릅니다. 수정하면 다음 순서부터 적용
+- **자유 채팅**: @한 Bot이 일합니다. @가 없으면 지금 일하고 있는 Bot에게 갑니다
+- **릴레이**: 순서마다 누가 무엇을 할지 정해 두면, `[DONE]`이라고 쓰는 순간 다음 순서로 자동으로 넘어갑니다. '내 검토 필요'로 표시한 순서는 멈추고 당신을 기다립니다
+- **언제든 개입**: 승인 / 다시 쓰기 요청 / 담당 변경, 일시정지·계속·중지. 멈춘 Bot에게는 다시 맡길 수 있어요
+- **Bot이 작업 승인을 기다릴 때**는 그룹에 눈에 띄는 알림이 뜨고, 클릭 한 번으로 원래 대화로 이동합니다
+- 접어 둔 '그룹 룸' 버튼도 모양이 바뀌어서, 일하는 중인지·멈췄는지·검토를 기다리는지 한눈에 보입니다
+- 대화 기록은 클릭 한 번으로 지우고, 중국어·영어 화면을 모두 지원
 
 <p align="center">
-  <img src="screens/group-room.jpg" width="85%" alt="그룹 채팅방: 멤버가 한 테이블에 둘러앉고 대화가 실시간으로">
+  <img src="screens/group-chat-en.jpg" width="100%" alt="그룹 룸: 릴레이 3번째 순서, 검토 대기 중">
 </p>
+
+> 그룹 안의 Grok Bot은 먼저 데스크 카드 오른쪽 아래 ⚙에서 Webhook을 설정해야 BotOffice가 일을 보낼 수 있어요.
 
 ### 📟 사용량은 이제 감으로 하지 마세요
 
@@ -191,6 +203,25 @@ API 키는 당신의 컴퓨터에만 저장돼요. (샤오헤이는 현재 중�
   <img src="screens/backdrops-en.jpg" width="100%" alt="배경 패널: 12가지 배경 (황무지 오렌지 안개)">
 </p>
 
+<a id="desk"></a>
+## 🖥 데스크톱 모드: 샤오헤이는 바탕화면에, 사무실은 배경화면과 화면 보호기로
+
+2.1부터 BotOffice는 창 안에만 있지 않아요. '설정 → 데스크톱'에서 세 가지를 따로따로 켤 수 있습니다:
+
+- 🐈‍⬛ **데스크톱 펫 샤오헤이**: 모든 창 위에 떠서 Bot을 지켜봅니다. 답장을 기다리는 Bot이 있으면 봉투를 안고 깡충깡충 뛰어와 알려 주고, 한 번 클릭하면 사무실이 열려요. 누가 일하고 있으면 앉아서 꼬리를 흔들고, 모두 한가하면 엎드려 코풍선을 불며 낮잠을 잡니다. 드래그로 옮기고, 더블클릭으로 사무실을 열고, 오른쪽 클릭으로 숨길 수 있어요. 마우스는 샤오헤이 몸에만 반응해서, 주변의 투명한 부분은 그대로 클릭됩니다.
+- 🖼 **움직이는 배경화면**: 사무실이 바탕화면을 가득 채우고, 직원들은 실제 상태대로 일합니다. 바탕화면 아이콘 아래에 있어서 아이콘은 평소처럼 클릭할 수 있고, 다른 창에 가려지면 자동으로 멈춥니다. 부드러움은 절전 / 균형 / 부드럽게 중에서 고를 수 있어요.
+- 🌙 **화면 보호기**: 정해 둔 시간(1~30분) 동안 컴퓨터를 쓰지 않으면 사무실이 전체 화면으로 재생되고 카메라가 천천히 움직입니다. 큰 시계와 '누가 일하고 누가 당신을 기다리는지'도 보여 줘요. 마우스를 움직이면 끝납니다. Windows에서는 시스템 화면 보호기로 설정되고, Mac에서는 BotOffice가 직접 재생하며 영상 시청이나 회의 중에는 나오지 않아요.
+
+배경화면과 화면 보호기는 사무실에서 고른 배경을 그대로 씁니다(배경 애니메이션 포함).
+
+<p align="center">
+  <img src="screens/desk-pet-en.png" width="100%" alt="샤오헤이의 세 가지 모습: 앉아 있기, 낮잠, 봉투를 안고 알리기">
+</p>
+<p align="center">
+  <img src="screens/desk-wallpaper-en.jpg" width="49%" alt="움직이는 배경화면: 사무실이 바탕화면을 채우고 오른쪽 아래에서 샤오헤이가 알림">
+  <img src="screens/desk-saver-en.jpg" width="49%" alt="화면 보호기: 성운 배경과 큰 시계">
+</p>
+
 ## 🎨 풍부한 테마, 클릭 한 번으로 인테리어 변신
 
 배치와 기능은 그대로, 사무실 분위기와 직원 복장만 바뀝니다. 처음 설치하면 「사무실」 테마로 시작하고, 나머지 아홉 가지 테마는 BotOffice 공식 사이트에서 마련할 수 있으며, **새 테마가 계속 나옵니다**. 시즌 한정판도 있고, 새 테마가 나오면 앱 안의 공지로 바로 알려 드립니다.
@@ -237,7 +268,7 @@ BotOffice는 당신의 컴퓨터에서 실행되며, Grok Bot·Codex·Claude Cod
 
 ## 📦 다운로드와 설치
 
-> 🆕 **최신 버전은 [Releases](https://github.com/PandoraReads/botoffice/releases/latest)에서 다운로드**: 설치 파일에는 무료 콘텐츠만 들어 있어요. 공식 사이트 계정으로 로그인하면 구매한 테마가 자동으로 내려받아집니다. 이미 설치했다면 「설정 → 정보 → 업데이트 확인」에서 클릭 한 번으로 업그레이드하세요.
+> 🆕 **최신 버전은 [Releases](https://github.com/PandoraReads/botoffice/releases/latest)에서 다운로드**: 설치 파일에는 무료 콘텐츠만 들어 있어요. 공식 사이트 계정으로 로그인하면 구매한 테마가 자동으로 내려받아집니다. 이미 설치했다면 「설정 → 정보 → 업데이트 확인」에서 클릭 한 번으로 업그레이드하세요. 새 버전이 있으면 Agent에게 보낼 프롬프트도 함께 보여 줍니다. 복사해서 보내면 다운로드부터 교체까지 대신 해 줘요.
 
 **설치 전에**: 이 컴퓨터에 AI 직원의 출처를 하나 이상 설치하세요. Grok Bot·OpenAI Codex·Claude Code·Zhipu ZCode·Tencent WorkBuddy·Hermes Agent 중 무엇이든(여러 개도 OK), 그리고 한 번 이상 대화해 두세요. Node.js 같은 개발 도구는 필요 없습니다.
 
@@ -305,6 +336,7 @@ BotOffice는 당신의 컴퓨터에서 실행되며, Grok Bot·Codex·Claude Cod
 <details><summary><b>어떤 AI 직원을 지원하나요?</b></summary><p>Grok Bot, OpenAI Codex, Claude Code, Zhipu ZCode, Tencent WorkBuddy, Hermes Agent입니다. Codex·Claude Code·ZCode·WorkBuddy는 프로젝트 폴더마다 직원 한 명이 됩니다. Grok Bot은 그룹 채팅과 사용량도, Hermes는 내장 작업 보드와 token 사용량도 볼 수 있습니다. 출처가 다른 직원도 한 사무실에 앉을 수 있습니다. Claude 데스크톱 앱의 일반 채팅과 Cowork는 클라우드에 있어 읽을 수 없습니다.</p></details>
 <details><summary><b>컴퓨터를 바꾸면 산 테마는요?</b></summary><p>그대로 있습니다. 테마는 계정에 귀속되므로 새 컴퓨터에서 같은 계정으로 로그인하면 다시 다운로드됩니다.</p></details>
 <details><summary><b>우체통을 눌러도 반응이 없거나 전달 실패라고 나와요</b></summary><p>먼저 우체통 카드 오른쪽 위 ⚙ 를 눌러 초록색 「Set up」인지 확인하세요. 키가 만료되었다고 나오면 리더에게 최신 Webhook URL과 키를 받아 다시 입력하고, 연결할 수 없다고 나오면 네트워크를 확인한 뒤 「Retry」를 누르세요.</p></details>
+<details><summary><b>데스크톱 펫·배경화면·화면 보호기는 어떻게 켜나요? 전기를 많이 쓰나요?</b></summary><p>오른쪽 위 톱니바퀴 → 설정 → 데스크톱에서 스위치 세 개를 따로 켜면 됩니다. 설치판(Mac / Windows)이 필요해요. 펫과 배경화면은 BotOffice와 함께 움직이고, 종료하면 사라집니다. 배경화면은 초당 10~30프레임만 그리고, 가려지면 자동으로 멈춰요. Windows의 배경화면과 화면 보호기는 기본 탑재된 Edge로 표시합니다.</p></details>
 
 ## 감사의 말
 

@@ -15,6 +15,8 @@
   <img src="docs/screens/office-real.jpg" width="100%" alt="BotOffice 真实办公室：员工各就各位，新消息气泡和历史记录">
 </p>
 
+> 🆕 **BotOffice 2.1：桌面形态来了**。🐈‍⬛ **桌宠小黑**住到你的桌面上替你盯着 Bot，🖼 办公室可以当**动态壁纸**，🌙 也能当**屏保**。群聊也搬进了 BotOffice：BotOffice 当群主，按群规派活、接力、等你审核。[看看桌面形态 →](#desk)
+>
 > 🆕 **BotOffice 2.0 已支持接入 6 种 AI 员工**：<picture><source media="(prefers-color-scheme: dark)" srcset="docs/logos/grok-on-dark.svg"><img src="docs/logos/grok.svg" height="16" alt=""></picture> **Grok Bot** · <img src="docs/logos/codex.svg" height="16" alt=""> **OpenAI Codex** · <img src="docs/logos/claude.svg" height="16" alt=""> **Claude Code** · <img src="docs/logos/zcode.svg" height="16" alt=""> **智谱 ZCode** · 🐱 **腾讯 WorkBuddy** · <img src="docs/logos/hermes.png" height="16" alt=""> **Hermes Agent**。
 > 装了哪个就接哪个，不同来源的员工可以坐在同一间办公室，状态、消息、任务看板一屏看完。[看看都支持什么 →](#-支持的-ai-员工6-种来源坐进同一间办公室)
 
@@ -62,13 +64,23 @@
   <img src="docs/screens/bot-card.jpg" width="80%" alt="员工工作卡：状态、最新消息、任务">
 </p>
 
-### 👥 一个群 = 一间会议室
+### 👥 一个群 = 一间会议室，BotOffice 当群主
 
-把 Grok Bot 的群绑定到一个房间，群成员自动围桌而坐，左边的「群聊室」实时显示对话。同一个 Bot 在好几个群里？它会在每个群的房间里各坐一个「分身」。
+Grok Bot 官方下架了群聊，BotOffice 把群聊搬进了自己家：在「办公室布置」里建一个群聊房间、选好成员，大家就围桌而坐，左边的「群聊室」就是你们的群。
+
+- **群规**：写一次，每次派活都带上，进群的 Bot 都要遵守，改了下一棒就生效
+- **自由群聊**：@ 谁，谁就干活；不 @ 就发给正在干活的那位
+- **接力流水线**：排好每一棒谁来做、做什么，一棒写完「【完成】」自动交给下一棒；勾了「需要我审核」的那一棒会停下来等你
+- **随时插手**：通过 / 打回重写 / 改派，暂停、继续、停止；Bot 卡住了可以重新派
+- **Bot 在等你批准操作时**：群里醒目提示，一键打开原对话去处理
+- 收起后的「群聊室」按钮也会变样：有群在干活、卡住了，还是在等你审核，一眼就看得出
+- 聊天记录可以一键清空，中英文界面都支持
 
 <p align="center">
-  <img src="docs/screens/group-room.jpg" width="85%" alt="群聊室：群成员围坐，对话实时显示">
+  <img src="docs/screens/group-chat.jpg" width="100%" alt="群聊室：接力到第 3 棒，等你审核">
 </p>
+
+> 群里的 Grok Bot 要先在工位卡右下角 ⚙ 设好 Webhook，BotOffice 才能给它派活。
 
 ### 📟 额度不再靠猜
 
@@ -189,6 +201,25 @@ API Key 只存在你自己的电脑上。
   <img src="docs/screens/backdrops.jpg" width="100%" alt="背景面板：12 款背景，图为废土橙雾">
 </p>
 
+<a id="desk"></a>
+## 🖥 桌面形态：小黑住到桌面上，办公室当壁纸、当屏保
+
+从 2.1 开始，BotOffice 不只在窗口里。在「设置 → 桌面形态」里，三样可以分别打开：
+
+- 🐈‍⬛ **桌宠小黑**：浮在所有窗口上面，替你盯着 Bot。有 Bot 在等你回话，它抱着信封蹦起来报信，点一下直接打开办公室；有人在干活，它坐着甩尾巴、眨眼睛；大家都闲着，它就趴着睡觉、吹鼻涕泡。按住能拖，双击打开办公室，右键可以隐藏；只有小黑身上接鼠标，旁边透明的地方照常能点。
+- 🖼 **动态壁纸**：办公室铺满桌面当壁纸，员工按真实状态干活。它在桌面图标下面，图标照常能点；被别的窗口挡住时自动暂停，流畅度可选省电 / 均衡 / 流畅。
+- 🌙 **屏保**：电脑闲置到设定时间（1～30 分钟），办公室全屏播放，镜头慢慢摇，配上大字时钟和一行「谁在干活、谁在等你」，动一下鼠标就退出。Windows 上设成系统屏保；Mac 上由 BotOffice 自己播放，放视频、开会时不会跳出来。
+
+壁纸和屏保都跟着你在办公室里选的背景走，背景的动效也都在。
+
+<p align="center">
+  <img src="docs/screens/desk-pet.png" width="100%" alt="桌宠小黑的三种样子：坐着、睡觉、抱着信封报信">
+</p>
+<p align="center">
+  <img src="docs/screens/desk-wallpaper.jpg" width="49%" alt="动态壁纸：办公室铺满桌面，小黑在右下角报信">
+  <img src="docs/screens/desk-saver.jpg" width="49%" alt="屏保：星云背景、大字时钟">
+</p>
+
 ## 🎨 丰富主题，一键切换换装修风格
 
 布局和功能完全一样，变的是整间办公室的氛围和员工的打扮。第一次安装使用「办公室」主题，另外九套办公室主题在BotOffice官网置办。**而且还在持续上新**：每个季节都有限定款，新主题会通过应用内公告第一时间通知你。
@@ -235,7 +266,7 @@ BotOffice 在你本机运行，**读取**你电脑上 Grok Bot、Codex、Claude 
 
 ## 📦 下载与安装
 
-> 🆕 **最新版本在 [Releases](https://github.com/PandoraReads/botoffice/releases/latest) 下载**：安装包只内置免费内容，登录官网账号后，你买过的装修会自动下载。已经装过的用户，在「设置 → 关于 → 检查更新」里就能一键升级。
+> 🆕 **最新版本在 [Releases](https://github.com/PandoraReads/botoffice/releases/latest) 下载**：安装包只内置免费内容，登录官网账号后，你买过的装修会自动下载。已经装过的用户，在「设置 → 关于 → 检查更新」里就能一键升级。 检查到新版本时还会给一段提示词，复制给你的 Agent，它就能帮你下载、换好新版。
 
 **安装前**：这台电脑上至少装好一个 AI 员工的来源：Grok Bot、OpenAI Codex、Claude Code、智谱 ZCode、腾讯 WorkBuddy 或 Hermes Agent（装几个都行），并且用它聊过至少一次。BotOffice 不需要另外装 Node.js 或任何开发工具。
 
@@ -303,6 +334,7 @@ BotOffice 在你本机运行，**读取**你电脑上 Grok Bot、Codex、Claude 
 <details><summary><b>支持哪些 AI 员工？</b></summary><p>Grok Bot、OpenAI Codex、Claude Code、智谱 ZCode、腾讯 WorkBuddy、Hermes Agent。Codex、Claude Code、ZCode、WorkBuddy 按项目文件夹分员工；Grok Bot 还能看群聊和额度，Hermes 还能看自带的任务看板和 token 用量。不同来源的员工可以坐在同一间办公室。Claude 桌面版里的普通聊天和 Cowork 存在云端，读不到。</p></details>
 <details><summary><b>换电脑了，买过的装修还在吗？</b></summary><p>在。装修跟着账号走，在新电脑上登录同一个账号就会自动重新下载。</p></details>
 <details><summary><b>邮筒点了没反应 / 显示没送出去？</b></summary><p>先点邮筒右上角的 ⚙，看是不是绿色「已设置」。如果卡片里提示密钥失效，让总管把最新的 Webhook 地址和密钥发给你，重新填一次；如果提示连不上，检查网络后点「重试」。</p></details>
+<details><summary><b>桌宠、壁纸、屏保怎么打开？费电吗？</b></summary><p>右上角齿轮 → 设置 → 桌面形态，三个开关分别打开，要用安装版（Mac / Windows）。桌宠和壁纸跟着 BotOffice 走，退出就收起；壁纸每秒只画 10～30 帧，被挡住时自动暂停。Windows 上的壁纸和屏保用系统自带的 Edge 显示。</p></details>
 
 ## 致谢
 

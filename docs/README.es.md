@@ -15,6 +15,8 @@
   <img src="screens/office-real.jpg" width="100%" alt="Una BotOffice real: cada Bot en su puesto, avisos de mensajes nuevos e historial">
 </p>
 
+> 🆕 **BotOffice 2.1: la oficina llega a tu escritorio.** 🐈‍⬛ Una **gatita mascota de escritorio** vigila a tus bots, 🖼 la oficina puede ser tu **fondo de pantalla animado** 🌙 y tu **salvapantallas**. Los chats de grupo ahora también funcionan dentro de BotOffice: BotOffice anfitriona el grupo, reparte el trabajo según tus reglas, lo pasa en relevos y espera tu revisión. [Ver los modos de escritorio →](#desk)
+>
 > 🆕 **BotOffice 2.0 ya conecta 6 tipos de empleados de IA**: <picture><source media="(prefers-color-scheme: dark)" srcset="logos/grok-on-dark.svg"><img src="logos/grok.svg" height="16" alt=""></picture> **Grok Bot** · <img src="logos/codex.svg" height="16" alt=""> **OpenAI Codex** · <img src="logos/claude.svg" height="16" alt=""> **Claude Code** · <img src="logos/zcode.svg" height="16" alt=""> **Zhipu ZCode** · 🐱 **Tencent WorkBuddy** · <img src="logos/hermes.png" height="16" alt=""> **Hermes Agent**.
 > Conecta los que uses: empleados de distintas herramientas comparten la misma oficina, con estado, mensajes y tablero de tareas en una sola pantalla. [Ver qué se admite →](#-empleados-de-ia-compatibles-6-fuentes-una-sola-oficina)
 
@@ -64,13 +66,23 @@ Haz clic en cualquier empleado para ver su ficha: en qué sala está, su estado,
   <img src="screens/bot-card.jpg" width="80%" alt="Ficha de trabajo de un bot">
 </p>
 
-### 👥 Un chat de grupo = una sala de reuniones
+### 👥 Un chat de grupo = una sala de reuniones, con BotOffice de anfitrión
 
-Vincula un grupo de Grok Bot a una sala y sus miembros se sientan alrededor de la misma mesa, con la conversación en directo en el panel **Sala de grupo**. ¿Un Bot está en varios grupos? Tendrá un "clon" sentado en la sala de cada grupo.
+Grok Bot retiró su chat de grupo, así que ahora BotOffice lleva los chats de grupo por su cuenta. Crea una sala de grupo en la distribución de la oficina, elige a sus miembros y se sentarán alrededor de una misma mesa; el panel **Sala de grupo** de la izquierda es tu grupo.
+
+- **Reglas del grupo**: las escribes una vez; viajan con cada encargo, todos los bots del grupo las siguen y los cambios se aplican desde el siguiente relevo
+- **Chat libre**: menciona (@) a un bot para ponerlo a trabajar; sin @, va a quien esté trabajando
+- **Cadena de relevos**: ordena quién hace qué, relevo a relevo. Cuando un bot escribe `[DONE]`, empieza el siguiente automáticamente; los relevos marcados con "necesita mi revisión" se detienen y te esperan
+- **Intervén cuando quieras**: aprobar, devolver para rehacer o reasignar; pausar, reanudar, detener; volver a enviar a un bot atascado
+- **Cuando un bot espera que apruebes una acción**, el grupo lo avisa bien a la vista con un salto en un clic a la conversación original
+- El botón **Sala de grupo** plegado también cambia: ves de un vistazo si un grupo está trabajando, atascado o esperando tu revisión
+- Borra el historial en un clic; interfaz en chino y en inglés
 
 <p align="center">
-  <img src="screens/group-room.jpg" width="85%" alt="Sala de grupo: los miembros alrededor de una mesa, conversación en directo">
+  <img src="screens/group-chat-en.jpg" width="100%" alt="Sala de grupo: relevo 3, esperando tu revisión">
 </p>
+
+> Los Grok Bots de un grupo necesitan antes un Webhook (⚙ abajo a la derecha de su tarjeta) para que BotOffice pueda enviarles trabajo.
 
 ### 📟 Deja de adivinar tu cuota
 
@@ -191,6 +203,25 @@ El botón **Fondo (Backdrop)** de la derecha tiene 12 fondos: **Predeterminado, 
   <img src="screens/backdrops-en.jpg" width="100%" alt="Panel de fondos: 12 fondos, con Ciudad de polvo seleccionado">
 </p>
 
+<a id="desk"></a>
+## 🖥 Modos de escritorio: la gatita en tu escritorio, la oficina como fondo y salvapantallas
+
+Desde la 2.1, BotOffice no vive solo en una ventana. En **Ajustes → Escritorio** activas cada uno por separado:
+
+- 🐈‍⬛ **Gatita mascota de escritorio**: flota sobre todas tus ventanas y vigila a tus bots. Cuando un bot espera tu respuesta, llega dando saltitos con un sobre y con un clic se abre la oficina; si alguien está trabajando, se sienta y mueve la cola; si todos están libres, se echa una siesta haciendo pompitas. Arrástrala a donde quieras, doble clic para abrir la oficina, clic derecho para ocultarla. Solo la gatita reacciona al ratón, así que la zona transparente de alrededor sigue siendo clicable.
+- 🖼 **Fondo de pantalla animado**: la oficina llena tu escritorio y el personal trabaja según su estado real. Queda por debajo de los iconos del escritorio, que siguen funcionando; se pausa cuando está tapado y puedes elegir ahorro, equilibrado o fluido.
+- 🌙 **Salvapantallas**: tras el tiempo de inactividad que elijas (1–30 minutos), la oficina se reproduce a pantalla completa con la cámara moviéndose despacio, un reloj grande y una línea con quién trabaja y quién te espera. Mueve el ratón para salir. En Windows se configura como salvapantallas del sistema; en Mac lo reproduce BotOffice y no aparece durante vídeos o reuniones.
+
+El fondo de pantalla y el salvapantallas usan el fondo que elegiste en la oficina, animaciones incluidas.
+
+<p align="center">
+  <img src="screens/desk-pet-en.png" width="100%" alt="La gatita de escritorio: sentada, durmiendo la siesta y llegando con un sobre">
+</p>
+<p align="center">
+  <img src="screens/desk-wallpaper-en.jpg" width="49%" alt="Fondo animado: la oficina llena el escritorio y la gatita avisa en la esquina">
+  <img src="screens/desk-saver-en.jpg" width="49%" alt="Salvapantallas: fondo de nebulosa y reloj grande">
+</p>
+
 ## 🎨 Muchos temas, un clic para cambiar la decoración
 
 La distribución y las funciones no cambian; cambian el ambiente de la oficina y la ropa de tus Bots. Una instalación nueva empieza con el estilo **Oficina**; los otros nueve temas se consiguen en la web de BotOffice, **y no dejan de llegar nuevos**: hay ediciones de temporada y cada tema nuevo se anuncia dentro de la app.
@@ -237,7 +268,7 @@ BotOffice se ejecuta en tu equipo y **lee** los registros locales de Grok Bot, C
 
 ## 📦 Descarga e instalación
 
-> 🆕 **Descarga la última versión en [Releases](https://github.com/PandoraReads/botoffice/releases/latest)**: los instaladores solo incluyen el contenido gratuito; inicia sesión con tu cuenta de botoffice.ai y los temas que tengas se descargarán solos. ¿Ya lo tienes instalado? Ve a **Ajustes → Acerca de → Buscar actualizaciones** para actualizar con un clic.
+> 🆕 **Descarga la última versión en [Releases](https://github.com/PandoraReads/botoffice/releases/latest)**: los instaladores solo incluyen el contenido gratuito; inicia sesión con tu cuenta de botoffice.ai y los temas que tengas se descargarán solos. ¿Ya lo tienes instalado? Ve a **Ajustes → Acerca de → Buscar actualizaciones** para actualizar con un clic. Cuando hay una actualización, también te da un texto para copiar a tu propio Agent, que la descargará y la instalará por ti.
 
 **Antes de empezar**: instala en este equipo al menos una fuente de empleados de IA —Grok Bot, OpenAI Codex, Claude Code, Zhipu ZCode, Tencent WorkBuddy o Hermes Agent (puedes combinar varias)— y chatea con ella al menos una vez. BotOffice no necesita Node.js ni herramientas de desarrollo.
 
@@ -305,6 +336,7 @@ Instala BotOffice en este equipo (una app de escritorio con una oficina 3D para 
 <details><summary><b>¿Qué empleados de IA admite?</b></summary><p>Grok Bot, OpenAI Codex, Claude Code, Zhipu ZCode, Tencent WorkBuddy y Hermes Agent. Codex, Claude Code, ZCode y WorkBuddy crean un empleado por carpeta de proyecto; Grok Bot muestra además chats de grupo y cuota, y Hermes su tablero de tareas integrado y el uso de tokens. Empleados de distintas fuentes pueden compartir oficina. Los chats normales y Cowork de la app de escritorio de Claude están en la nube y no se pueden leer.</p></details>
 <details><summary><b>He cambiado de ordenador. ¿Sigo teniendo mis temas?</b></summary><p>Sí. Los temas van con tu cuenta; inicia sesión en el nuevo ordenador y se descargarán de nuevo.</p></details>
 <details><summary><b>¿El buzón no responde o dice que la carta no llegó?</b></summary><p>Pulsa el ⚙ de la esquina superior derecha de la tarjeta del buzón y comprueba que aparece <b>Set up</b> en verde. Si la tarjeta dice que la clave caducó, pide a tu Líder la URL y la clave más recientes y vuelve a introducirlas; si dice que no puede conectar, revisa tu red y pulsa <b>Retry</b>.</p></details>
+<details><summary><b>¿Cómo activo la mascota, el fondo animado y el salvapantallas? ¿Gastan mucha batería?</b></summary><p>Engranaje arriba a la derecha → Ajustes → Escritorio, un interruptor para cada uno; necesitas la app instalada (Mac / Windows). La mascota y el fondo van y vienen con BotOffice; el fondo dibuja solo 10–30 fotogramas por segundo y se pausa cuando está tapado. En Windows, el fondo y el salvapantallas se muestran con el Edge que trae el sistema.</p></details>
 
 ## Agradecimientos
 

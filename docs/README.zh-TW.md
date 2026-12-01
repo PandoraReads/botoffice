@@ -15,6 +15,8 @@
   <img src="screens/office-real.jpg" width="100%" alt="BotOffice 真實辦公室：員工各就各位，新訊息氣泡和歷史記錄">
 </p>
 
+> 🆕 **BotOffice 2.1：桌面形態來了**。🐈‍⬛ **桌寵小黑**住到你的桌面上替你盯著 Bot，🖼 辦公室可以當**動態桌布**，🌙 也能當**螢幕保護程式**。群聊也搬進了 BotOffice：BotOffice 當群主，按群規派工、接力、等你審核。[看看桌面形態 →](#desk)
+>
 > 🆕 **BotOffice 2.0 已支援接入 6 種 AI 員工**：<picture><source media="(prefers-color-scheme: dark)" srcset="logos/grok-on-dark.svg"><img src="logos/grok.svg" height="16" alt=""></picture> **Grok Bot** · <img src="logos/codex.svg" height="16" alt=""> **OpenAI Codex** · <img src="logos/claude.svg" height="16" alt=""> **Claude Code** · <img src="logos/zcode.svg" height="16" alt=""> **智譜 ZCode** · 🐱 **騰訊 WorkBuddy** · <img src="logos/hermes.png" height="16" alt=""> **Hermes Agent**。
 > 裝了哪個就接哪個，不同來源的員工可以坐在同一間辦公室，狀態、訊息、任務看板一屏看完。[看看都支援什麼 →](#-支援的-ai-員工6-種來源坐進同一間辦公室)
 
@@ -62,13 +64,23 @@
   <img src="screens/bot-card.jpg" width="80%" alt="員工工作卡：狀態、最新訊息、任務">
 </p>
 
-### 👥 一個群 = 一間會議室
+### 👥 一個群 = 一間會議室，BotOffice 當群主
 
-把 Grok Bot 的群繫結到一個房間，群成員自動圍桌而坐，左邊的「群聊室」實時顯示對話。同一個 Bot 在好幾個群裡？它會在每個群的房間裡各坐一個「分身」。
+Grok Bot 官方下架了群聊，BotOffice 把群聊搬進了自己家：在「辦公室布置」裡建一個群聊房間、選好成員，大家就圍桌而坐，左邊的「群聊室」就是你們的群。
+
+- **群規**：寫一次，每次派工都帶上，進群的 Bot 都要遵守，改了下一棒就生效
+- **自由群聊**：@ 誰，誰就做事；不 @ 就發給正在做事的那位
+- **接力流水線**：排好每一棒誰來做、做什麼，一棒寫完「【完成】」自動交給下一棒；勾了「需要我審核」的那一棒會停下來等你
+- **隨時插手**：通過 / 退回重寫 / 改派，暫停、繼續、停止；Bot 卡住了可以重新派
+- **Bot 在等你批准操作時**：群裡醒目提示，一鍵打開原對話去處理
+- 收起後的「群聊室」按鈕也會變樣：有群在做事、卡住了，還是在等你審核，一眼就看得出
+- 聊天紀錄可以一鍵清空，中英文介面都支援
 
 <p align="center">
-  <img src="screens/group-room.jpg" width="85%" alt="群聊室：群成員圍坐，對話實時顯示">
+  <img src="screens/group-chat.jpg" width="100%" alt="群聊室：接力到第 3 棒，等你審核">
 </p>
+
+> 群裡的 Grok Bot 要先在工位卡右下角 ⚙ 設好 Webhook，BotOffice 才能派工給它。
 
 ### 📟 額度不再靠猜
 
@@ -189,6 +201,25 @@ API Key 只存在你自己的電腦上。
   <img src="screens/backdrops.jpg" width="100%" alt="背景面板：12 款背景，圖為廢土橙霧">
 </p>
 
+<a id="desk"></a>
+## 🖥 桌面形態：小黑住到桌面上，辦公室當桌布、當螢幕保護程式
+
+從 2.1 開始，BotOffice 不只在視窗裡。在「設定 → 桌面形態」裡，三樣可以分別打開：
+
+- 🐈‍⬛ **桌寵小黑**：浮在所有視窗上面，替你盯著 Bot。有 Bot 在等你回話，它抱著信封蹦起來報信，點一下直接打開辦公室；有人在做事，它坐著甩尾巴、眨眼睛；大家都閒著，它就趴著睡覺、吹鼻涕泡。按住能拖，雙擊打開辦公室，右鍵可以隱藏；只有小黑身上接收滑鼠，旁邊透明的地方照常能點。
+- 🖼 **動態桌布**：辦公室鋪滿桌面當桌布，員工按真實狀態做事。它在桌面圖示下面，圖示照常能點；被別的視窗擋住時自動暫停，流暢度可選省電 / 均衡 / 流暢。
+- 🌙 **螢幕保護程式**：電腦閒置到設定時間（1～30 分鐘），辦公室全螢幕播放，鏡頭慢慢搖，配上大字時鐘和一行「誰在做事、誰在等你」，動一下滑鼠就退出。Windows 上設成系統螢幕保護程式；Mac 上由 BotOffice 自己播放，看影片、開會時不會跳出來。
+
+桌布和螢幕保護程式都跟著你在辦公室裡選的背景走，背景的動態效果也都在。
+
+<p align="center">
+  <img src="screens/desk-pet.png" width="100%" alt="桌寵小黑的三種樣子：坐著、睡覺、抱著信封報信">
+</p>
+<p align="center">
+  <img src="screens/desk-wallpaper.jpg" width="49%" alt="動態桌布：辦公室鋪滿桌面，小黑在右下角報信">
+  <img src="screens/desk-saver.jpg" width="49%" alt="螢幕保護程式：星雲背景、大字時鐘">
+</p>
+
 ## 🎨 豐富主題，一鍵切換換裝修風格
 
 佈局和功能完全一樣，變的是整間辦公室的氛圍和員工的打扮。第一次安裝使用「辦公室」主題，另外九套辦公室主題在BotOffice官網置辦。**而且還在持續上新**：每個季節都有限定款，新主題會透過應用內公告第一時間通知你。
@@ -235,7 +266,7 @@ BotOffice 在你本機執行，**讀取**你電腦上 Grok Bot、Codex、Claude 
 
 ## 📦 下載與安裝
 
-> 🆕 **最新版本在 [Releases](https://github.com/PandoraReads/botoffice/releases/latest) 下載**：安裝包只內建免費內容，登入官網帳號後，你買過的裝修會自動下載。已經裝過的使用者，在「設定 → 關於 → 檢查更新」裡就能一鍵升級。
+> 🆕 **最新版本在 [Releases](https://github.com/PandoraReads/botoffice/releases/latest) 下載**：安裝包只內建免費內容，登入官網帳號後，你買過的裝修會自動下載。已經裝過的使用者，在「設定 → 關於 → 檢查更新」裡就能一鍵升級。 偵測到新版本時還會給一段提示詞，複製給你的 Agent，它就能幫你下載、換好新版。
 
 **安裝前**：這台電腦上至少裝好一個 AI 員工的來源：Grok Bot、OpenAI Codex、Claude Code、智譜 ZCode、騰訊 WorkBuddy 或 Hermes Agent（裝幾個都行），並且用它聊過至少一次。BotOffice 不需要另外裝 Node.js 或任何開發工具。
 
@@ -303,6 +334,7 @@ BotOffice 在你本機執行，**讀取**你電腦上 Grok Bot、Codex、Claude 
 <details><summary><b>支援哪些 AI 員工？</b></summary><p>Grok Bot、OpenAI Codex、Claude Code、智譜 ZCode、騰訊 WorkBuddy、Hermes Agent。Codex、Claude Code、ZCode、WorkBuddy 按專案資料夾分員工；Grok Bot 還能看群聊和額度，Hermes 還能看內建的任務看板和 token 用量。不同來源的員工可以坐在同一間辦公室。Claude 桌面版裡的一般聊天和 Cowork 存在雲端，讀不到。</p></details>
 <details><summary><b>換電腦了，買過的裝修還在嗎？</b></summary><p>在。裝修跟著賬號走，在新電腦上登入同一個賬號就會自動重新下載。</p></details>
 <details><summary><b>郵筒點了沒反應 / 顯示沒送出去？</b></summary><p>先點郵筒右上角的 ⚙，看是不是綠色「已設定」。如果卡片裡提示金鑰失效，讓總管把最新的 Webhook 網址和金鑰發給你，重新填一次；如果提示連不上，檢查網路後點「重試」。</p></details>
+<details><summary><b>桌寵、桌布、螢幕保護程式怎麼打開？耗電嗎？</b></summary><p>右上角齒輪 → 設定 → 桌面形態，三個開關分別打開，要用安裝版（Mac / Windows）。桌寵和桌布跟著 BotOffice 走，退出就收起；桌布每秒只畫 10～30 格，被擋住時自動暫停。Windows 上的桌布和螢幕保護程式用系統內建的 Edge 顯示。</p></details>
 
 ## 致謝
 
