@@ -13,14 +13,14 @@
   <p><a href="../README.md">简体中文</a> · <a href="README.en.md">English</a> · <a href="README.zh-TW.md">繁體中文</a> · <b>日本語</b> · <a href="README.ko.md">한국어</a> · <a href="README.es.md">Español</a></p>
 </div>
 
-**BotOffice は AI 社員のための 3D オフィスです**（無料のデスクトップアプリ、macOS / Windows）。すでに使っている Grok Bot、Claude Code、Codex、ZCode、WorkBuddy、Hermes Agent をひとつのオフィスに集め、誰が作業中で誰があなたの返事を待っているかがひと目でわかります。グループを作れば、メーカーの違う AI エージェントが会議室でバトンをつないで仕事を仕上げます。働くのはあなた自身のエージェントで、BotOffice は追加のトークンを使わず、データはあなたの PC の中だけに残ります。
+**BotOffice は AI 社員のための 3D オフィスです**（無料のデスクトップアプリ、macOS / Windows）。すでに使っている Grok Bot、Claude Code、Codex、ZCode、WorkBuddy、Hermes Agent をひとつのオフィスに集め、誰が作業中で誰があなたの返事を待っているかがひと目でわかります。グループを作れば、メーカーの違う AI エージェントが会議室でバトンをつないで仕事を仕上げます。働くのはあなた自身のエージェントで、BotOffice は追加のトークンを使わず、データはあなたの PC の中だけに残ります。さらに **BotOffice の中で CLI 社員を直接作成**できるようになりました。Codex、Claude Code、Gemini CLI、ZCode から選び、仕事の依頼も進み具合の確認も会話も、オフィスを離れずに済みます。
 
 <p align="center">
   <img src="screens/group-relay-en.gif" width="100%" alt="BotOffice のグループリレー：Claude Code、Codex、Grok Bot が同じ会議室でバトンをつなぐ"><br>
   <sub>デモ：Claude Code → Codex → Grok Bot が同じグループでリレーし、最後のバトンはあなたの確認待ち（デモデータ）</sub>
 </p>
 
-> 🆕 **最新アップデート · v2.1**：🐈‍⬛ AI デスクトップペットのシャオヘイ（無料）、🖼 動く壁紙と 🌙 スクリーンセーバー（会員）。グループチャットは BotOffice の中へ。Claude Code、Codex、Grok Bot などメーカーの違うエージェントが同じグループでリレーできます。[すべてのリリース →](https://github.com/PandoraReads/botoffice/releases)
+> 🆕 **最新アップデート · v2.2**：🧑‍💻 **CLI 社員**——Codex、Claude Code、Gemini CLI、ZCode の社員を BotOffice の中で直接作成。仕事を頼む・進み具合を見る・会話するまでオフィスで完結します。💬 会話パネルで全文を読んでそのまま返信、📌 よく話す社員は付箋としてピン留め。v2.1 では AI デスクトップペットのシャオヘイ、動く壁紙、スクリーンセーバーを追加しました。[すべてのリリース →](https://github.com/PandoraReads/botoffice/releases)
 >
 > **対応する AI 社員は 6 種類**：<picture><source media="(prefers-color-scheme: dark)" srcset="logos/grok-on-dark.svg"><img src="logos/grok.svg" height="16" alt=""></picture> **Grok Bot** · <img src="logos/codex.svg" height="16" alt=""> **OpenAI Codex** · <img src="logos/claude.svg" height="16" alt=""> **Claude Code** · <img src="logos/zcode.svg" height="16" alt=""> **Zhipu ZCode** · 🐱 **Tencent WorkBuddy** · <img src="logos/hermes.png" height="16" alt=""> **Hermes Agent**。
 > 使っているものをつなぐだけ。違うツールの社員も同じオフィスに座れて、状態・メッセージ・タスクボードがひとつの画面で見られます。[対応内容を見る →](#agents)
@@ -29,6 +29,8 @@
 > **BotOffice が Token を余分に消費することは一切ありません。**
 >
 > オフィスにいる Bot 社員は、あなたが自分のパソコンですでに作った Bot や AI プロジェクト（Grok Bot・Codex・Claude Code・ZCode・WorkBuddy・Hermes）です。BotOffice はそれらを同じオフィスに招き入れるだけで、代わりにモデルを呼び出すことはありません。会話はこれまでどおり元のツールで、あなた自身のプランで行われます。
+>
+> **CLI 社員**は、BotOffice があなたの PC で Codex、Claude Code、Gemini CLI、ZCode のコマンドラインを起動して働かせる仕組みです。使うのはあなた自身がそのツールで契約しているプランや利用枠で、BotOffice がモデルを呼び出したり料金を扱ったりすることはありません。
 >
 > **BotOffice の会員登録をしなくても接続できます。** 会員になると、オフィスのテーマと Bot 作成プロンプトがさらに増えます。
 >
@@ -73,6 +75,31 @@ Grok Bot のグループチャットが終了したので、BotOffice がグル�
 
 > グループ内の Grok Bot には、先にデスクカード右下の ⚙ で Webhook を設定してください。BotOffice から仕事を送れるようになります。
 
+<a id="cli"></a>
+## 🧑‍💻 CLI 社員：Codex、Claude Code、Gemini CLI、ZCode の社員を BotOffice で直接作成
+
+これまでの社員はすべて「取り込み」でした。各ツールで会話を始めておき、BotOffice が PC 上の記録を読み取ります。これからは **BotOffice の中で社員を直接作成**できます。コマンドラインと作業フォルダを選び、役割を数行書けば、選んだ部屋の席に着きます。仕事を頼むと BotOffice がバックグラウンドでそのコマンドラインを起動し、進み具合と返事は会話パネルに表示されます。
+
+- **4 つから選べる**：OpenAI Codex、Claude Code、Gemini CLI、Zhipu ZCode。同じツールで役割の違う社員を何人でも作れます（例：「コードレビュー担当」「ドキュメント整理担当」）
+- **何をしているか見える**：実行中のコマンドがリアルタイムで表示され、ファイルの読み込みやコマンドは「🔧 N ステップ」にまとまります。いつでも「■ 停止」でき、作業中に送ったメッセージは自動で順番待ちに。「✦ 新しい話題」で会話を新しく始められます
+- **モデルを選べる**：入力欄の右側をクリックして切り替え。Codex と ZCode は最近使ったモデルを、Claude Code は opus / sonnet / haiku を表示し、名前を直接入力することもできます。既定のモデルが使えないときは赤く表示してお知らせします
+- **ほかの社員と同じ**：席、ステータスランプ、3D の見た目（使うツールに合わせた姿）があり、付箋としてピン留めもできます
+- **権限は 3 段階、作成時は読み取り専用が既定**：
+
+| 権限 | できること |
+|---|---|
+| 👀 読み取り専用（既定） | ファイルを読む、調べる、質問に答える。何も変更しません |
+| ✏️ 作業フォルダの編集 | 選んだフォルダの中だけでファイルの読み書きとコマンド実行 |
+| ⚠️ フルアクセス | 確認なし・サンドボックスなし。この PC 上で 2 回確認しないとオンにできません |
+
+<p align="center">
+  <img src="screens/cli-staff.jpg" width="72%" alt="CLI 社員に仕事を頼む：会話パネルに実行中のコマンドが表示され、いつでも停止できる">
+  <img src="screens/cli-staff-new.jpg" width="26%" alt="設定 → CLI 社員 → 新規作成：コマンドライン、作業フォルダ、権限、役割を選ぶ"><br>
+  <sub>左：CLI 社員に仕事を頼み、実行中のコマンドを確認；右：設定 → CLI 社員 → 新規作成（デモデータ、画面は中国語）</sub>
+</p>
+
+> 使う前に、対応するコマンドラインをこの PC にインストールして一度ログインしておいてください。ZCode は ZCode デスクトップ版に同梱のコマンドラインを使います。初めて仕事を頼むときに「🔑 ZCode コマンドラインにログイン」を押し、ブラウザで許可すれば完了です（デスクトップ版のログインには影響しません）。
+
 <a id="agents"></a>
 ## 🤝 対応エージェント：Grok Bot、Claude Code、Codex、ZCode、WorkBuddy、Hermes
 
@@ -90,6 +117,7 @@ BotOffice は、これらの AI ツールが**あなたのパソコンに残す�
 - **自動検出、手動指定も可能**：設定画面で各ツールの接続状況がわかります。標準以外の場所にある場合は「Choose folder manually」で指定するだけ
 - **ステータスランプ**：作業中の社員の頭上には「入力中」の点々、作業を終えてあなたの確認待ちなら「Awaiting reply」が点灯
 - **社員カード**：最新の返信、実行中のコマンドや編集中のファイル、そのプロジェクトの最近の会話を 1 枚で
+- **直接作成もできる**：Codex、Claude Code、Gemini CLI、ZCode は BotOffice の中で CLI 社員として作成することもでき、BotOffice がコマンドラインを起動して働かせます。[詳しく →](#cli)
 
 <p align="center">
   <img src="screens/agents.jpg" width="100%" alt="出どころごとの見た目：Codex の深緑ターミナル帽、Claude Code の角帽、ZCode の頭上サングラス、WorkBuddy の猫耳ニット帽、Hermes の翼つきメッセンジャー帽">
@@ -107,6 +135,16 @@ BotOffice は、これらの AI ツールが**あなたのパソコンに残す�
 
 <p align="center">
   <img src="screens/message-popup.jpg" width="80%" alt="新着メッセージのポップアップ">
+</p>
+
+### 💬 会話パネル：全文を読んで、オフィスからそのまま返信
+
+社員の名刺カードで「💬 会話」を押すと、右側に直近 7 日分の会話が全文で開きます。あなたの発言も相手の返事も揃っていて、ファイルの読み込みやコマンドは「🔧 N ステップ」の 1 行にまとまるので画面が埋まりません。下の入力欄から送れば数秒で返事が届き、上のボタンで元の会話に戻れます。Grok Bot、Codex、Claude Code、ZCode、Hermes にはその場で返信できます（WorkBuddy は今のところ閲覧のみ）。
+
+よく話す社員は「📌 ピン留め」で、オフィス上部の付箋になります。名前と最新の一言がひと目で分かり、新しい返事があると赤くはねてお知らせ。付箋を押すと、その下に会話が降りてきます。
+
+<p align="center">
+  <img src="screens/chat-panel.jpg" width="60%" alt="付箋のピン留め：付箋を押すと会話パネルが下に開き、全文と入力欄が表示される">
 </p>
 
 ### 🪪 クリックすれば、その子の業務カード
@@ -277,7 +315,7 @@ BotOffice は二つで一つの体験です。デスクトップアプリで**�
 
 ## 🔒 データはあなたの PC の中だけ
 
-BotOffice はあなたのパソコン上で動き、Grok Bot・Codex・Claude Code・ZCode・WorkBuddy・Hermes のローカル記録を**読み取って**オフィスを描きます。会話をアップロードすることはなく、あなたが自分で「投函」「送信」を押すかカードをシュレッダーに入れたときだけメッセージを送ります。それ以外にこれらのツールの中身を変更することはありません。アカウントは会員資格と購入済みの内装の同期にだけ使います。
+BotOffice はあなたのパソコン上で動き、Grok Bot・Codex・Claude Code・ZCode・WorkBuddy・Hermes のローカル記録を**読み取って**オフィスを描きます。会話をアップロードすることはなく、あなたが自分で「投函」「送信」を押すかカードをシュレッダーに入れたときだけメッセージを送ります。それ以外にこれらのツールの中身を変更することはありません。アカウントは会員資格と購入済みの内装の同期にだけ使います。CLI 社員に仕事を頼んだときだけ、BotOffice は PC 上でそのコマンドラインを起動し、あなたが設定した権限の範囲で作業させます。
 
 ## 📦 ダウンロードとインストール
 
@@ -346,11 +384,13 @@ BotOffice はあなたのパソコン上で動き、Grok Bot・Codex・Claude Co
 <details open><summary><b>⚠️ Mac で「壊れているため開けません」と出たら？</b></summary><p><b>👍 おすすめは Agent に任せること</b>：上の「方法 1」のプロンプトを自分の Agent（Grok Bot・Hermes・Claude Code・Codex）に送れば、<code>SHA256.txt</code> で確認してから macOS のダウンロード隔離フラグを外してくれます。<br><b>自分で入れた場合は？</b>ファイルは壊れていません。まだ Apple の署名がないアプリを macOS が止めています。BotOffice を「アプリケーション」に入れ、「ターミナル」で <code>xattr -cr /Applications/BotOffice.app</code> を実行してから、BotOffice を右クリック → 開く → 「開く」を押してください。それでも開けないときは、もう一度ダウンロードして Releases ページの <code>SHA256.txt</code> で確認してください。</p></details>
 <details><summary><b>プログラミングは必要？</b></summary><p>いいえ。インストールも取り込みも配置も、画面上で数回クリックするだけです。</p></details>
 <details><summary><b>BotOffice は無料？</b></summary><p>本体は無料で、標準の「オフィス」はずっと使えます。有料なのはテーマ、増築、会員特典です。<a href="https://botoffice.ai/pricing">会員プラン</a>をご覧ください。</p></details>
-<details><summary><b>どの AI 社員に対応していますか？</b></summary><p>Grok Bot・OpenAI Codex・Claude Code・Zhipu ZCode・Tencent WorkBuddy・Hermes Agent です。Codex・Claude Code・ZCode・WorkBuddy はプロジェクトフォルダごとに一人の社員になります。Grok Bot はグループチャットと利用枠も、Hermes は内蔵のタスクボードと token 使用量も見られます。違う出どころの社員も同じオフィスに座れます。Claude デスクトップアプリの通常のチャットと Cowork はクラウドにあるため読み取れません。</p></details>
+<details><summary><b>どの AI 社員に対応していますか？</b></summary><p>Grok Bot・OpenAI Codex・Claude Code・Zhipu ZCode・Tencent WorkBuddy・Hermes Agent です。Codex・Claude Code・ZCode・WorkBuddy はプロジェクトフォルダごとに一人の社員になります。Grok Bot はグループチャットと利用枠も、Hermes は内蔵のタスクボードと token 使用量も見られます。違う出どころの社員も同じオフィスに座れます。Claude デスクトップアプリの通常のチャットと Cowork はクラウドにあるため読み取れません。さらに Codex、Claude Code、Gemini CLI、ZCode は BotOffice の中で CLI 社員として直接作成できます。</p></details>
+<details><summary><b>CLI 社員と取り込んだ社員は何が違うの？</b></summary><p>取り込んだ社員は、各ツールですでに始めている会話です。BotOffice は PC に残った記録を読み取ります。CLI 社員は BotOffice の中で作成する社員で、コマンドライン（Codex、Claude Code、Gemini CLI、ZCode）と作業フォルダを選んでおくと、仕事を頼んだときに BotOffice がそのツールを PC 上で起動します。進み具合、返事、停止ボタンはすべて会話パネルにあり、同じツールで役割の違う社員を何人でも作れます。 <a href="#cli">CLI 社員について →</a></p></details>
+<details><summary><b>CLI 社員がファイルを勝手に書き換えない？</b></summary><p>作成時に権限を選び、既定は「読み取り専用」です。ファイルを読む・調べる・質問に答えるだけで、何も変更しません。「作業フォルダの編集」は選んだフォルダの中でしか読み書きやコマンド実行ができず、「フルアクセス」はこの PC 上で 2 回確認しないとオンにできません。権限はあとから設定でいつでも変えられ、作業中の仕事もいつでも止められます。</p></details>
 <details><summary><b>PC を買い替えたら、購入したテーマは？</b></summary><p>大丈夫です。テーマはアカウントに紐づいているので、新しい PC で同じアカウントにログインすれば再ダウンロードされます。</p></details>
 <details><summary><b>ポストを押しても反応がない／届かなかったと表示される</b></summary><p>まずポストのカード右上の ⚙ を押し、緑の「Set up」になっているか確認してください。キーの失効と表示されたら、リーダーに最新の Webhook URL とキーを送ってもらい入れ直します。つながらないと表示されたら、ネットワークを確認して「Retry」を押してください。</p></details>
 <details><summary><b>デスクトップペット・壁紙・スクリーンセーバーはどうやってオンにする？電気を食わない？</b></summary><p>右上の歯車 → 設定 → デスクトップで、3 つのスイッチを個別にオン。インストール版（Mac / Windows）が必要です。ペットと壁紙は BotOffice と一緒に動き、終了すると消えます。壁紙は毎秒 10～30 フレームだけ描画し、隠れているときは一時停止します。Windows の壁紙とスクリーンセーバーは標準搭載の Edge で表示します。</p></details>
-<details><summary><b>BotOffice は追加でトークンを使いますか？</b></summary><p>使いません。オフィスの社員はあなたがすでに使っているエージェントで、BotOffice は PC に残っている記録を読み、あなたが自分で送ったメッセージを届けるだけです。モデルを勝手に呼び出すことはありません。受付の黒猫とのおしゃべりは任意機能で、あなたが設定したモデルとキーを使います。</p></details>
+<details><summary><b>BotOffice は追加でトークンを使いますか？</b></summary><p>使いません。オフィスの社員はあなたがすでに使っているエージェントで、BotOffice は PC に残っている記録を読み、あなたが自分で送ったメッセージを届けるだけです。モデルを勝手に呼び出すことはありません。受付の黒猫とのおしゃべりは任意機能で、あなたが設定したモデルとキーを使います。CLI 社員も同じです。BotOffice はコマンドラインを起動するだけで、使うのはあなた自身の Codex、Claude Code、Gemini CLI、ZCode のプランです。</p></details>
 <details><summary><b>Claude Code と Codex を同じグループでリレーできますか？</b></summary><p>できます。「オフィスの配置」でグループルームを作り、Claude Code、Codex、Grok Bot、ZCode、Hermes の社員を入れて「⚙ ルール」でバトンの順番を決めれば、`[DONE]` と書いた時点で次へ渡ります。Grok Bot は先にデスクカードで Webhook を設定してください。WorkBuddy は今のところ見学のみです。 <a href="https://botoffice.ai/en/group-chat">グループリレーの詳しい説明 →</a></p></details>
 <details><summary><b>AI エージェントが作業中かどうか、ひと目でわかりますか？</b></summary><p>オフィスを開くだけです。作業中の社員の頭上には入力中のドット、作業を終えてあなたを待っている社員には「返信待ち」が灯り、下のベルの赤い数字は返事を待っている人数です。デスクトップペットをオンにしていれば、シャオヘイが封筒を抱えて知らせに来ます。</p></details>
 <details><summary><b>デスクトップペットは無料ですか？</b></summary><p>無料です。シャオヘイは誰でも使えます。動く壁紙とスクリーンセーバーは有料会員（年額 / 永久）向けです。</p></details>
@@ -382,4 +422,4 @@ BotOffice は無料でダウンロードできるクローズドソースのソ�
   <sub>© 成都哆元文化传播有限公司</sub>
 </p>
 
-<sub>最終更新：2026-12-01 · v2.1.0</sub>
+<sub>最終更新：2026-12-02 · v2.2.0</sub>

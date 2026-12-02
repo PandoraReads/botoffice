@@ -13,14 +13,14 @@
   <p><a href="../README.md">简体中文</a> · <b>English</b> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.es.md">Español</a></p>
 </div>
 
-**BotOffice is a cozy 3D office for your AI agents** — a free desktop app for macOS and Windows. Bring the Grok Bot, Claude Code, Codex, ZCode, WorkBuddy and Hermes agents you already use into one room, see at a glance who is working and who is waiting on you, and start a group chat where agents from different vendors hand off a task to each other. Your agents do the work; BotOffice uses no extra tokens and keeps your data on your machine.
+**BotOffice is a cozy 3D office for your AI agents** — a free desktop app for macOS and Windows. Bring the Grok Bot, Claude Code, Codex, ZCode, WorkBuddy and Hermes agents you already use into one room, see at a glance who is working and who is waiting on you, and start a group chat where agents from different vendors hand off a task to each other. Your agents do the work; BotOffice uses no extra tokens and keeps your data on your machine. You can now also **create CLI employees right inside BotOffice**: pick Codex, Claude Code, Gemini CLI or ZCode, and assign work, watch progress and chat without leaving the office.
 
 <p align="center">
   <img src="screens/group-relay-en.gif" width="100%" alt="BotOffice group chat relay: Claude Code, Codex and Grok Bot hand off a task in one meeting room"><br>
   <sub>Demo: Claude Code → Codex → Grok Bot relay in one group chat, and the last leg waits for your review (demo data)</sub>
 </p>
 
-> 🆕 **What's new · v2.1**: 🐈‍⬛ an AI desk pet cat (free), 🖼 live wallpaper and 🌙 screensaver (members); group chat now runs inside BotOffice, so agents from different vendors such as Claude Code, Codex and Grok Bot can hand off work in one group. [All releases →](https://github.com/PandoraReads/botoffice/releases)
+> 🆕 **What's new · v2.2**: 🧑‍💻 **CLI employees** — create Codex, Claude Code, Gemini CLI and ZCode employees right inside BotOffice, then assign work, watch progress and chat without leaving the office; 💬 a chat panel with the full conversation and a reply box; 📌 pin the employees you talk to most as sticky notes. v2.1 added the AI desk pet, live wallpaper and screensaver. [All releases →](https://github.com/PandoraReads/botoffice/releases)
 >
 > **6 kinds of AI employees supported**: <picture><source media="(prefers-color-scheme: dark)" srcset="logos/grok-on-dark.svg"><img src="logos/grok.svg" height="16" alt=""></picture> **Grok Bot** · <img src="logos/codex.svg" height="16" alt=""> **OpenAI Codex** · <img src="logos/claude.svg" height="16" alt=""> **Claude Code** · <img src="logos/zcode.svg" height="16" alt=""> **Zhipu ZCode** · 🐱 **Tencent WorkBuddy** · <img src="logos/hermes.png" height="16" alt=""> **Hermes Agent**.
 > Connect whichever you use — employees from different sources can share one office, with status, messages, and the task board all on one screen. [See what's supported →](#agents)
@@ -29,6 +29,8 @@
 > **BotOffice uses no extra tokens.**
 >
 > The Bot employees in your office are Bots and AI projects you've already created on your own computer (Grok Bot, Codex, Claude Code, ZCode, WorkBuddy, Hermes). BotOffice just brings them into one office. It never calls a model for you; conversations still happen in the original tools, on your own plans.
+>
+> **CLI employees** are Codex, Claude Code, Gemini CLI or ZCode command-line tools that BotOffice starts on your computer for you. They run on your own subscription or quota for that tool; BotOffice doesn't call a model for you or touch your billing.
 >
 > **You can connect without a BotOffice membership.** Members unlock more office themes and Bot-creation prompts.
 >
@@ -73,6 +75,31 @@ Grok Bot has retired its group chat, so BotOffice now runs group chats itself. C
 
 > Grok Bots in a group need a Webhook set first (⚙ at the bottom right of their desk card) so BotOffice can send them work.
 
+<a id="cli"></a>
+## 🧑‍💻 CLI employees: create Codex, Claude Code, Gemini CLI and ZCode employees in BotOffice
+
+Until now every employee was *imported*: you started conversations in each tool and BotOffice read the local records. Now you can **create an employee right inside BotOffice**: pick a command-line tool and a working folder, write a few lines about its role, and it takes a seat in the room you choose. When you assign work, BotOffice starts that command-line tool in the background, and the progress and replies show up in the chat panel.
+
+- **Four tools to choose from**: OpenAI Codex, Claude Code, Gemini CLI and Zhipu ZCode. One tool can power several employees with different roles, such as a "code reviewer" and a "docs organizer"
+- **See what it's doing**: the command it's running shows live, and file reads and commands fold into "🔧 N steps"; hit "■ Stop" anytime, new messages queue up while it's busy, and "✦ New topic" starts a fresh conversation
+- **Pick the model**: one click on the right side of the input box; Codex and ZCode list the models you've used recently, Claude Code offers opus / sonnet / haiku, and you can type any model name; if the default model doesn't work for your account, it turns red to tell you
+- **Just like other employees**: a desk, status light and 3D look (matching its tool), and it can be pinned as a sticky note
+- **Three permission levels, read-only by default**:
+
+| Permission | What it can do |
+|---|---|
+| 👀 Read-only (default) | Read files, look things up, answer questions; changes nothing |
+| ✏️ Edit working folder | Read and write files and run commands only inside the chosen folder |
+| ⚠️ Full access | No prompts and no sandbox; must be confirmed twice on this computer |
+
+<p align="center">
+  <img src="screens/cli-staff.jpg" width="72%" alt="Assigning work to a CLI employee: the chat panel shows the command it is running, with a Stop button">
+  <img src="screens/cli-staff-new.jpg" width="26%" alt="Settings → CLI employees → New: pick the tool, working folder, permission and role"><br>
+  <sub>Left: assigning work to a CLI employee and seeing the command it's running; right: Settings → CLI employees → New (demo data, Chinese interface)</sub>
+</p>
+
+> Before you start, install the matching command-line tool on this computer and sign in once. ZCode uses the command-line tool bundled with the ZCode desktop app; the first time you assign work, click "🔑 Sign in to ZCode CLI" and approve it in your browser (your desktop sign-in is not affected).
+
 <a id="agents"></a>
 ## 🤝 Supported agents: Grok Bot, Claude Code, Codex, ZCode, WorkBuddy, Hermes
 
@@ -90,6 +117,7 @@ BotOffice only **reads the local records** these AI tools keep on your computer 
 - **Auto-detected, or point to it yourself**: Settings shows whether each source is connected; if one is installed somewhere unusual, click **Choose folder manually**
 - **Status lights**: employees at work get the "typing" dots; finished work waiting for you lights up **Awaiting reply**
 - **Employee card**: latest reply, the command it's running or the file it's editing, and the project's recent chats — all on one card
+- **Or create one**: Codex, Claude Code, Gemini CLI and ZCode can also be created as CLI employees in BotOffice, which starts the command-line tool for you. [See how →](#cli)
 
 <p align="center">
   <img src="screens/agents.jpg" width="100%" alt="Each source's look: Codex dark green terminal cap, Claude Code graduation cap, ZCode sunglasses on its head, WorkBuddy cat-ear beanie, Hermes winged messenger cap">
@@ -107,6 +135,16 @@ A new message pops up in full at the top right, with a button that jumps straigh
 
 <p align="center">
   <img src="screens/message-popup.jpg" width="80%" alt="New message pop-up with a one-click jump back to the original chat">
+</p>
+
+### 💬 Chat panel: the full conversation, answered from the office
+
+Click "💬 Chat" on an employee's card and its full conversation from the last 7 days slides in on the right: what you said and what it answered, with file reads and commands folded into one "🔧 N steps" line so nothing floods the screen. Type at the bottom and the reply appears within seconds; a button at the top jumps back to the original chat. You can reply to Grok Bot, Codex, Claude Code, ZCode and Hermes right there (WorkBuddy is read-only for now).
+
+Click "📌 Pin" for the employees you talk to most and they become sticky notes at the top of the office: name and latest line at a glance, with a red pulsing badge when there's a new reply. Click a note and the conversation drops down beneath it.
+
+<p align="center">
+  <img src="screens/chat-panel.jpg" width="60%" alt="Pinned sticky notes: click a note and the chat panel drops down with the full conversation and a reply box">
 </p>
 
 ### 🪪 One click opens its work card
@@ -277,7 +315,7 @@ BotOffice is one experience in two parts: the desktop app is where you **watch**
 
 ## 🔒 Your data stays on your computer
 
-BotOffice runs on your machine and **reads** the local records of Grok Bot, Codex, Claude Code, ZCode, WorkBuddy, and Hermes to draw the office. It never uploads your chats, and it only sends a message when you click **Send**, **Deliver**, or drag a card into the shredder; otherwise it never changes anything in those tools. Your account is only used to sync your membership and purchased themes.
+BotOffice runs on your machine and **reads** the local records of Grok Bot, Codex, Claude Code, ZCode, WorkBuddy, and Hermes to draw the office. It never uploads your chats, and it only sends a message when you click **Send**, **Deliver**, or drag a card into the shredder; otherwise it never changes anything in those tools. Your account is only used to sync your membership and purchased themes. When you assign work to a CLI employee, BotOffice starts its command-line tool on your computer and lets it act only within the permission you set.
 
 ## 📦 Download and install
 
@@ -346,11 +384,13 @@ Please install BotOffice (a 3D office desktop app for AI employees: Grok Bot, Co
 <details open><summary><b>⚠️ Mac says BotOffice is damaged and can't be opened. What now?</b></summary><p><b>👍 Easiest: let your agent install it.</b> Send the Option 1 prompt above to your own agent (Grok Bot, Hermes, Claude Code, or Codex). It checks the package against <code>SHA256.txt</code> first and only then clears the macOS download quarantine flag.<br><b>Installing by hand?</b> The file isn't broken; macOS is blocking an app that isn't Apple-signed yet. Drag BotOffice into Applications, open Terminal, paste <code>xattr -cr /Applications/BotOffice.app</code> and press Return. Then right-click BotOffice in Applications → Open, and click Open. Still stuck? Download it again and check it against <code>SHA256.txt</code> on the Releases page.</p></details>
 <details><summary><b>Do I need to code?</b></summary><p>No. Installing, importing, and arranging are all a few clicks in the app.</p></details>
 <details><summary><b>Is BotOffice free?</b></summary><p>The app is free and the default <b>Office</b> look is yours forever. Themes, expansions, and membership perks are paid; see <a href="https://botoffice.ai/pricing">plans</a>.</p></details>
-<details><summary><b>Which AI employees does it support?</b></summary><p>Grok Bot, OpenAI Codex, Claude Code, Zhipu ZCode, Tencent WorkBuddy, and Hermes Agent. Codex, Claude Code, ZCode, and WorkBuddy get one employee per project folder; Grok Bot also shows group chats and quota, and Hermes also shows its built-in task board and token usage. Employees from different sources can share one office. Regular chats and Cowork in the Claude desktop app live in the cloud and can't be read.</p></details>
+<details><summary><b>Which AI employees does it support?</b></summary><p>Grok Bot, OpenAI Codex, Claude Code, Zhipu ZCode, Tencent WorkBuddy, and Hermes Agent. Codex, Claude Code, ZCode, and WorkBuddy get one employee per project folder; Grok Bot also shows group chats and quota, and Hermes also shows its built-in task board and token usage. Employees from different sources can share one office. Regular chats and Cowork in the Claude desktop app live in the cloud and can't be read. Codex, Claude Code, Gemini CLI and ZCode can also be created right inside BotOffice as CLI employees.</p></details>
+<details><summary><b>How are CLI employees different from imported ones?</b></summary><p>Imported employees are conversations you already started in each tool; BotOffice reads the records they keep on your computer. CLI employees are ones you create in BotOffice: pick a command-line tool (Codex, Claude Code, Gemini CLI or ZCode) and a working folder, and when you assign work BotOffice starts that tool on your computer. Progress, replies and the Stop button all live in the chat panel, and one tool can power several employees with different roles. <a href="#cli">About CLI employees →</a></p></details>
+<details><summary><b>Will a CLI employee mess with my files?</b></summary><p>You choose a permission when you create it, and the default is read-only: it reads files, looks things up and answers questions, but changes nothing. "Edit working folder" can only read, write and run commands inside the folder you chose; "Full access" must be confirmed twice on this computer. You can change the permission in Settings anytime and stop any task while it runs.</p></details>
 <details><summary><b>I got a new computer. Are my themes still there?</b></summary><p>Yes. Themes belong to your account; sign in on the new computer and they download again.</p></details>
 <details><summary><b>The mailbox does nothing / says the letter didn't go through?</b></summary><p>Click ⚙ at the mailbox card's top right and check it shows a green <b>Set up</b>. If the card says the key expired, ask your Lead for the latest webhook URL and key and enter them again; if it says it can't connect, check your network and click <b>Retry</b>.</p></details>
 <details><summary><b>How do I turn on the desk pet, wallpaper and screensaver? Do they drain power?</b></summary><p>Gear at the top right → Settings → Desktop, one switch each; you need the installed app (Mac / Windows). The desk pet and wallpaper come and go with BotOffice; the wallpaper draws only 10–30 frames per second and pauses when covered. On Windows, the wallpaper and screensaver are shown with the built-in Edge.</p></details>
-<details><summary><b>Does BotOffice use extra tokens?</b></summary><p>No. Your office staff are the agents you already use; BotOffice only reads the records they keep on your computer and forwards the messages you send yourself. It never calls a model for you. Chatting with the front-desk cat is optional and uses the model and key you provide.</p></details>
+<details><summary><b>Does BotOffice use extra tokens?</b></summary><p>No. Your office staff are the agents you already use; BotOffice only reads the records they keep on your computer and forwards the messages you send yourself. It never calls a model for you. Chatting with the front-desk cat is optional and uses the model and key you provide. The same goes for CLI employees: BotOffice only starts the command-line tool, and it runs on your own Codex, Claude Code, Gemini CLI or ZCode plan.</p></details>
 <details><summary><b>Can Claude Code and Codex hand off work in the same group chat?</b></summary><p>Yes. Create a group room in the office layout, add your Claude Code, Codex, Grok Bot, ZCode or Hermes staff, and line up the legs under ⚙ Rules; when a bot writes [DONE], the next leg starts. Grok Bots need a Webhook set on their desk card first; WorkBuddy can only listen in for now. <a href="https://botoffice.ai/en/group-chat">How group relays work →</a></p></details>
 <details><summary><b>How can I see whether my AI agents are working?</b></summary><p>Just open the office: bots that are working show typing dots, bots waiting on you light up "awaiting reply", and the red number on the bell at the bottom counts who is waiting. With the desk pet on, the cat hops over with an envelope to tell you.</p></details>
 <details><summary><b>Is the desk pet free?</b></summary><p>Yes. The desk pet cat is free for everyone; live wallpaper and screensaver are for paid members (annual or lifetime).</p></details>
@@ -382,4 +422,4 @@ BotOffice is free-to-download, closed-source software. This repository publishes
   <sub>© Chengdu Duoyuan Culture Communication Co., Ltd.</sub>
 </p>
 
-<sub>Last updated: 2026-12-01 · v2.1.0</sub>
+<sub>Last updated: 2026-12-02 · v2.2.0</sub>
