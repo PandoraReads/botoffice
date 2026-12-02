@@ -13,24 +13,24 @@
   <p><b>简体中文</b> · <a href="docs/README.en.md">English</a> · <a href="docs/README.zh-TW.md">繁體中文</a> · <a href="docs/README.ja.md">日本語</a> · <a href="docs/README.ko.md">한국어</a> · <a href="docs/README.es.md">Español</a></p>
 </div>
 
-**BotOffice 是一间给 AI 员工的 3D 办公室**（免费桌面应用，macOS / Windows）。它把你已经在用的 Grok Bot、Claude Code、Codex、ZCode、WorkBuddy 和 Hermes Agent 请进同一间办公室：谁在干活、谁在等你拍板，一眼可见；拉一个群，不同厂家的 Agent 就能在会议室里接力完成任务。干活的是你自己的 Agent，BotOffice 不额外消耗 Token，数据只留在你的电脑上。现在还能**直接在 BotOffice 里新建 CLI 员工**：选 Codex、Claude Code、Gemini CLI 或 ZCode，派活、看进度、聊天都不用离开办公室。
+**BotOffice 是一间给 AI 员工的 3D 办公室**（免费桌面应用，macOS / Windows）。它把你已经在用的 Grok Bot、Claude Code、Codex、ZCode、WorkBuddy、Hermes Agent 和 Qoder 请进同一间办公室：谁在干活、谁在等你拍板，一眼可见；拉一个群，不同厂家的 Agent 就能在会议室里接力完成任务。干活的是你自己的 Agent，BotOffice 不额外消耗 Token，数据只留在你的电脑上。现在还能**直接在 BotOffice 里新建 CLI 员工**：Codex、Claude Code、Cursor CLI、GitHub Copilot CLI 等 10 家命令行任你选，派活、看进度、聊天都不用离开办公室。
 
 <p align="center">
   <img src="docs/screens/group-relay.gif" width="100%" alt="BotOffice 群聊接力：Claude Code、Codex、Grok Bot 在同一间会议室里接力完成任务"><br>
   <sub>演示：Claude Code → Codex → Grok Bot 在同一个群里接力，最后一棒停下来等你审核（演示数据）</sub>
 </p>
 
-> 🆕 **最近更新 · v2.2**：🧑‍💻 **CLI 员工**——在 BotOffice 里直接新建 Codex、Claude Code、Gemini CLI、ZCode 员工，派活、看进度、聊天都在办公室里完成；💬 对话面板看完整对话、直接回复；📌 常聊的员工置顶成便利贴。v2.1 加了 AI 桌宠小黑、动态壁纸和屏保。[查看全部更新 →](https://github.com/PandoraReads/botoffice/releases)
+> 🆕 **最近更新 · v2.2.2**：🧑‍💻 **CLI 员工扩到 10 家**——新加 Cursor CLI、GitHub Copilot CLI、OpenCode、Qwen Code、Kimi Code、MiniMax Code，Gemini CLI 换成它的接班人 Antigravity CLI，每家员工都戴自己的头饰；⚙️ 系统设置改版，在平面图上把员工拖进房间。v2.2 起能在 BotOffice 里直接新建 CLI 员工，还有对话面板和便利贴置顶。[查看全部更新 →](https://github.com/PandoraReads/botoffice/releases)
 >
-> **支持 6 种 AI 员工来源**：<picture><source media="(prefers-color-scheme: dark)" srcset="docs/logos/grok-on-dark.svg"><img src="docs/logos/grok.svg" height="16" alt=""></picture> **Grok Bot** · <img src="docs/logos/codex.svg" height="16" alt=""> **OpenAI Codex** · <img src="docs/logos/claude.svg" height="16" alt=""> **Claude Code** · <img src="docs/logos/zcode.svg" height="16" alt=""> **智谱 ZCode** · 🐱 **腾讯 WorkBuddy** · <img src="docs/logos/hermes.png" height="16" alt=""> **Hermes Agent**。
+> **支持 7 种 AI 员工来源**：<picture><source media="(prefers-color-scheme: dark)" srcset="docs/logos/grok-on-dark.svg"><img src="docs/logos/grok.svg" height="16" alt=""></picture> **Grok Bot** · <img src="docs/logos/codex.svg" height="16" alt=""> **OpenAI Codex** · <img src="docs/logos/claude.svg" height="16" alt=""> **Claude Code** · <img src="docs/logos/zcode.svg" height="16" alt=""> **智谱 ZCode** · 🐱 **腾讯 WorkBuddy** · <img src="docs/logos/hermes.png" height="16" alt=""> **Hermes Agent** · 🧭 **Qoder**。另有 10 家命令行可以直接新建成 [CLI 员工](#cli)。
 > 装了哪个就接哪个，不同来源的员工可以坐在同一间办公室，状态、消息、任务看板一屏看完。[看看都支持什么 →](#agents)
 
 > [!IMPORTANT]
 > **BotOffice 不额外消耗任何 Token。**
 >
-> 办公室里的 Bot 员工，都是你已经在自己电脑上创建好的 Bot 或 AI 项目（Grok Bot、Codex、Claude Code、ZCode、WorkBuddy、Hermes）。BotOffice 只是把它们请进同一间办公室，不替你调用模型；对话仍然在原来的工具里进行，用的是你自己的套餐。
+> 办公室里的 Bot 员工，都是你已经在自己电脑上创建好的 Bot 或 AI 项目（Grok Bot、Codex、Claude Code、ZCode、WorkBuddy、Hermes、Qoder）。BotOffice 只是把它们请进同一间办公室，不替你调用模型；对话仍然在原来的工具里进行，用的是你自己的套餐。
 >
-> **CLI 员工**是 BotOffice 帮你在本机启动 Codex、Claude Code、Gemini CLI 或 ZCode 的命令行来干活，用的同样是你自己在这些工具里的订阅或额度，BotOffice 不替你调用模型、也不经手费用。
+> **CLI 员工**是 BotOffice 帮你在本机启动 Codex、Claude Code、Cursor CLI、GitHub Copilot CLI 等命令行来干活，用的同样是你自己在这些工具里的订阅或额度，BotOffice 不替你调用模型、也不经手费用。
 >
 > **不注册 BotOffice 会员也能接入。** 注册会员可以解锁更多办公室装修主题和 Bot 创建提示词。
 >
@@ -74,13 +74,13 @@ Grok Bot 官方下架了群聊，BotOffice 把群聊搬进了自己家：在「�
 > 群里的 Grok Bot 要先在工位卡右下角 ⚙ 设好 Webhook，BotOffice 才能给它派活。
 
 <a id="cli"></a>
-## 🧑‍💻 CLI 员工：在 BotOffice 里直接新建 Codex、Claude Code、Gemini CLI、ZCode 员工
+## 🧑‍💻 CLI 员工：在 BotOffice 里直接新建员工，10 家命令行可选
 
 以前办公室里的员工都是「导入」的：你先在各家工具里开好对话，BotOffice 读本机记录。现在可以**直接在 BotOffice 里新建一位员工**：选一个命令行、一个工作文件夹，写几句角色说明，它就坐进你选的房间。派活后 BotOffice 在后台启动对应的命令行干活，进度和回复都在对话面板里。
 
-- **四家可选**：OpenAI Codex、Claude Code、Gemini CLI、智谱 ZCode。同一个工具可以开好几位不同角色的员工，比如「代码审查员」「文档整理员」
+- **10 家可选**：OpenAI Codex、Claude Code、Cursor CLI、GitHub Copilot CLI、Google Antigravity CLI、OpenCode、通义 Qwen Code、Kimi Code、MiniMax Code、智谱 ZCode。同一个工具可以开好几位不同角色的员工，比如「代码审查员」「文档整理员」
 - **看得见它在干什么**：正在跑的命令实时显示，读文件、跑命令收成「🔧 做了 N 步」；随时「■ 停止」，手上有活时新消息自动排队，「✦ 开新话题」开一段新对话
-- **模型自己选**：输入框右侧点一下就能换模型；Codex、ZCode 列出你最近用过的模型，Claude Code 可选 opus / sonnet / haiku，也能自己输入；默认模型用不了时会标红提醒
+- **模型自己选**：输入框右侧点一下就能换模型；能列出模型的命令行直接列（比如 Antigravity、Cursor、OpenCode 读它自己的模型列表），Claude Code 可选 opus / sonnet / haiku，其余列出你最近用过的，也能自己输入；默认模型用不了时会标红提醒
 - **和其他员工一样**：有工位、状态灯和 3D 造型（跟着它用的命令行走），能置顶成便利贴
 - **三级权限，新建时默认只读**：
 
@@ -90,32 +90,35 @@ Grok Bot 官方下架了群聊，BotOffice 把群聊搬进了自己家：在「�
 | ✏️ 可改工作文件夹 | 只在选定的文件夹里读写文件、跑命令 |
 | ⚠️ 完全放开 | 不再询问、不加沙箱；要在这台电脑上二次确认才能打开 |
 
+> 有几家命令行在后台做不到某一档权限：MiniMax 没有「只读」，Kimi 只能「完全放开」，Cursor 没有「可改工作文件夹」。新建时做不到的那一档会直接灰掉，并写明原因。
+
 <p align="center">
   <img src="docs/screens/cli-staff.jpg" width="72%" alt="给 CLI 员工派活：对话面板里实时显示它正在跑的命令，可以随时停止">
-  <img src="docs/screens/cli-staff-new.jpg" width="26%" alt="系统设置 → CLI 员工 → 新建：选命令行、工作文件夹、权限和角色说明"><br>
-  <sub>左：给 CLI 员工派活，实时看到它在跑哪条命令；右：系统设置 → CLI 员工 → 新建（演示数据）</sub>
+  <img src="docs/screens/cli-staff-new.jpg" width="26%" alt="系统设置 → CLI 接入 → 新建：选命令行、工作文件夹、权限和角色说明"><br>
+  <sub>左：给 CLI 员工派活，实时看到它在跑哪条命令；右：系统设置 → CLI 接入 → 新建（演示数据）</sub>
 </p>
 
 > 用之前，在这台电脑上装好对应的命令行并登录一次。ZCode 用的是 ZCode 桌面版自带的命令行，第一次派活时点「🔑 登录 ZCode 命令行」，在浏览器里授权一下就好（不影响桌面版的登录）。
 
 <a id="agents"></a>
-## 🤝 支持的 Agent：Grok Bot、Claude Code、Codex、ZCode、WorkBuddy、Hermes
+## 🤝 支持的 Agent：Grok Bot、Claude Code、Codex、ZCode、WorkBuddy、Hermes、Qoder
 
-BotOffice 只**读取你电脑上**这些 AI 工具的本地记录，不用改它们的任何设置。Codex、Claude Code、ZCode、WorkBuddy 都是**一个项目文件夹 = 一位员工**，名字直接用项目名；每家员工戴着自己的标志性帽子，一眼就能认出来。
+BotOffice 只**读取你电脑上**这些 AI 工具的本地记录，不用改它们的任何设置。Codex、Claude Code、ZCode、WorkBuddy、Qoder 都是**一个项目文件夹 = 一位员工**，名字直接用项目名；每家员工戴着自己的标志性帽子，一眼就能认出来。
 
 | 来源 | 状态灯与消息 | 群聊接力 | 派任务 | 任务看板 | 用量 | 打开原对话 |
 |---|---|---|---|---|---|---|
 | 🤖 **Grok Bot** | ✅ | ✅（设好 Webhook） | ✅ 邮筒 / 工位卡 | ✅ | ✅ 周额度 | Grok Bot 桌面端 |
-| `>_` **OpenAI Codex**（命令行、Codex 桌面版、ChatGPT 桌面版） | ✅ | ✅ | ✅ | ✅ | — | 桌面版 |
-| 🎓 **Claude Code**（命令行、Claude 桌面版里的 Code） | ✅ | ✅ | ✅ | ✅ | — | 终端里接着聊 |
+| `>_` **OpenAI Codex**（命令行、Codex 桌面版、ChatGPT 桌面版） | ✅ | ✅ | ✅ | ✅ | ✅ 5 小时 / 周额度 | 桌面版 |
+| 🎓 **Claude Code**（命令行、Claude 桌面版里的 Code） | ✅ | ✅ | ✅ | ✅ | ✅ 今日 / 本周 Token | 终端里接着聊 |
 | 🕶 **智谱 ZCode** | ✅ | ✅ | ✅ | ✅ | — | ZCode 桌面版 |
 | 🐱 **腾讯 WorkBuddy** | ✅ | 只读 | 只读 | ✅ | — | WorkBuddy 桌面版 |
+| 🧭 **Qoder**（本地对话） | ✅ | — | 只读 | — | — | — |
 | 🪽 **Hermes Agent** | ✅ | ✅ | ✅（接着聊或开新任务） | ✅ 自带看板 | ✅ Token | Hermes 桌面端 / 终端 |
 
 - **自动检测，也能手动指定**：系统设置里能看到每一家有没有连上；装在非默认位置的，点「手动选择文件夹」指给 BotOffice 就行
 - **状态灯**：在干活的员工头顶冒「正在输入」的小点点，干完等你看的亮「等你回复」
 - **员工卡片**：最新回复、正在跑的命令或在改的文件、这个项目最近的几段对话，一张卡片看完
-- **还能直接新建**：Codex、Claude Code、Gemini CLI、ZCode 也能在 BotOffice 里新建成 CLI 员工，由 BotOffice 帮你启动命令行干活，[看这里 →](#cli)
+- **还能直接新建**：Codex、Claude Code、ZCode、Cursor CLI、GitHub Copilot CLI 等 10 家命令行也能在 BotOffice 里新建成 CLI 员工，由 BotOffice 帮你启动命令行干活，[看这里 →](#cli)
 
 <p align="center">
   <img src="docs/screens/agents.jpg" width="100%" alt="各家员工的造型：Codex 墨绿终端小帽、Claude Code 学士帽、ZCode 头顶墨镜、WorkBuddy 猫耳毛线帽、Hermes 翅膀信使帽">
@@ -137,7 +140,7 @@ BotOffice 只**读取你电脑上**这些 AI 工具的本地记录，不用改�
 
 ### 💬 对话面板：完整对话，在办公室里直接回
 
-点员工工作卡上的「💬 对话」，右边滑出它近 7 天的完整对话：你说的、它答的都在，读文件、跑命令收成一行「🔧 做了 N 步」，不刷屏。底部直接发消息，回复几秒内出现；顶上一个按钮跳回原对话。Grok Bot、Codex、Claude Code、ZCode、Hermes 都能直接回（WorkBuddy 暂时只能看）。
+点员工工作卡上的「💬 对话」，右边滑出它近 7 天的完整对话：你说的、它答的都在，读文件、跑命令收成一行「🔧 做了 N 步」，不刷屏。底部直接发消息，回复几秒内出现；顶上一个按钮跳回原对话。Grok Bot、Codex、Claude Code、ZCode、Hermes 都能直接回（WorkBuddy、Qoder 暂时只能看）。
 
 常聊的员工点「📌 置顶」，就变成一张便利贴贴在办公室顶部：名字和最新一句一眼可见，有新回复时红框跳动提醒；点一下，对话从便利贴下面落下来。
 
@@ -313,13 +316,13 @@ BotOffice 是一整套体验：桌面应用负责「看」，[botoffice.ai](http
 
 ## 🔒 你的数据，只留在你的电脑上
 
-BotOffice 在你本机运行，**读取**你电脑上 Grok Bot、Codex、Claude Code、ZCode、WorkBuddy、Hermes 的本地记录来画出办公室：不会上传你的对话；只有你亲手点了「投递」「发送」或把卡片拖进碎纸机，才会替你发出消息，其余时候不会改动这些工具里的任何东西。登录账号只用来同步会员身份和已购装修。给 CLI 员工派活时，BotOffice 才会在本机启动它的命令行，并按你设的权限干活。
+BotOffice 在你本机运行，**读取**你电脑上 Grok Bot、Codex、Claude Code、ZCode、WorkBuddy、Hermes、Qoder 的本地记录来画出办公室：不会上传你的对话；只有你亲手点了「投递」「发送」或把卡片拖进碎纸机，才会替你发出消息，其余时候不会改动这些工具里的任何东西。登录账号只用来同步会员身份和已购装修。给 CLI 员工派活时，BotOffice 才会在本机启动它的命令行，并按你设的权限干活。
 
 ## 📦 下载与安装
 
 > 🆕 **最新版本在 [Releases](https://github.com/PandoraReads/botoffice/releases/latest) 下载**：安装包只内置免费内容，登录官网账号后，你买过的装修会自动下载。已经装过的用户，在「设置 → 关于 → 检查更新」里就能一键升级。 检查到新版本时还会给一段提示词，复制给你的 Agent，它就能帮你下载、换好新版。
 
-**安装前**：这台电脑上至少装好一个 AI 员工的来源：Grok Bot、OpenAI Codex、Claude Code、智谱 ZCode、腾讯 WorkBuddy 或 Hermes Agent（装几个都行），并且用它聊过至少一次。BotOffice 不需要另外装 Node.js 或任何开发工具。
+**安装前**：这台电脑上至少装好一个 AI 员工的来源：Grok Bot、OpenAI Codex、Claude Code、智谱 ZCode、腾讯 WorkBuddy、Hermes Agent 或 Qoder（装几个都行），并且用它聊过至少一次。BotOffice 不需要另外装 Node.js 或任何开发工具。
 
 > [!WARNING]
 > **Mac 打开时提示「“BotOffice”已损坏，无法打开」？**
@@ -335,7 +338,7 @@ BotOffice 在你本机运行，**读取**你电脑上 Grok Bot、Codex、Claude 
 把下面这段话复制给你自己的 Agent（Grok Bot、Hermes、Claude Code、Codex 都可以），它会帮你下载、核对、安装：
 
 ```text
-请帮我在这台电脑上安装 BotOffice（给 AI 员工们的 3D 办公室桌面应用，支持 Grok Bot、Codex、Claude Code、ZCode、WorkBuddy、Hermes）：
+请帮我在这台电脑上安装 BotOffice（给 AI 员工们的 3D 办公室桌面应用，支持 Grok Bot、Codex、Claude Code、ZCode、WorkBuddy、Hermes、Qoder）：
 1. 打开 https://github.com/PandoraReads/botoffice/releases/latest ，按我的系统选安装包：
    - macOS（Apple 芯片）：BotOffice-<版本>-mac-arm64.dmg
    - macOS（Intel 芯片）：BotOffice-<版本>-mac-x64.dmg
@@ -382,17 +385,17 @@ BotOffice 在你本机运行，**读取**你电脑上 Grok Bot、Codex、Claude 
 <details open><summary><b>⚠️ Mac 打开时提示「已损坏，无法打开」怎么办？</b></summary><p><b>👍 推荐让 Agent 帮你装</b>：把上面「方式一」的提示词发给你自己的 Agent（Grok Bot、Hermes、Claude Code、Codex 都行），它会先用 <code>SHA256.txt</code> 核对安装包，对得上才替你去掉 macOS 的下载隔离标记。<br><b>自己装遇到了？</b>不是文件坏了，是 macOS 拦下了还没做苹果签名的 App。先把 BotOffice 拖进「应用程序」，打开「终端」，粘贴 <code>xattr -cr /Applications/BotOffice.app</code> 回车；再在「应用程序」里右键 BotOffice → 打开，点「打开」。还不行就重新下载一次，用 Releases 页面的 <code>SHA256.txt</code> 核对文件是否完整。</p></details>
 <details><summary><b>需要会写代码吗？</b></summary><p>不需要。安装、导入、布置都在界面里点几下完成。</p></details>
 <details><summary><b>BotOffice 收费吗？</b></summary><p>本体免费，默认装修「办公室」永久可用。付费的是装修主题、扩容和会员权益，详见 <a href="https://botoffice.ai/pricing">会员方案</a>。</p></details>
-<details><summary><b>支持哪些 AI 员工？</b></summary><p>Grok Bot、OpenAI Codex、Claude Code、智谱 ZCode、腾讯 WorkBuddy、Hermes Agent。Codex、Claude Code、ZCode、WorkBuddy 按项目文件夹分员工；Grok Bot 还能看群聊和额度，Hermes 还能看自带的任务看板和 token 用量。不同来源的员工可以坐在同一间办公室。Claude 桌面版里的普通聊天和 Cowork 存在云端，读不到。另外，Codex、Claude Code、Gemini CLI、ZCode 还能在 BotOffice 里直接新建成 CLI 员工。</p></details>
-<details><summary><b>CLI 员工和导入的员工有什么不同？</b></summary><p>导入的员工是你已经在各家工具里开好的对话，BotOffice 读它们留在电脑上的记录。CLI 员工是你在 BotOffice 里新建的：选好命令行（Codex、Claude Code、Gemini CLI、ZCode）和工作文件夹，派活后 BotOffice 在本机启动这个命令行去干，进度、回复和停止都在对话面板里。同一个工具可以开好几位不同角色的员工。 <a href="#cli">看 CLI 员工 →</a></p></details>
+<details><summary><b>支持哪些 AI 员工？</b></summary><p>Grok Bot、OpenAI Codex、Claude Code、智谱 ZCode、腾讯 WorkBuddy、Hermes Agent、Qoder。Codex、Claude Code、ZCode、WorkBuddy、Qoder 按项目文件夹分员工；Grok Bot 还能看群聊和额度，Hermes 还能看自带的任务看板和 token 用量。不同来源的员工可以坐在同一间办公室。Claude 桌面版里的普通聊天和 Cowork、Qoder 的 QBot 都在云端，读不到。另外，Codex、Claude Code、Cursor CLI、GitHub Copilot CLI 等 10 家命令行还能在 BotOffice 里直接新建成 CLI 员工。</p></details>
+<details><summary><b>CLI 员工和导入的员工有什么不同？</b></summary><p>导入的员工是你已经在各家工具里开好的对话，BotOffice 读它们留在电脑上的记录。CLI 员工是你在 BotOffice 里新建的：选好命令行（Codex、Claude Code、Cursor CLI、GitHub Copilot CLI 等 10 家）和工作文件夹，派活后 BotOffice 在本机启动这个命令行去干，进度、回复和停止都在对话面板里。同一个工具可以开好几位不同角色的员工。 <a href="#cli">看 CLI 员工 →</a></p></details>
 <details><summary><b>CLI 员工会乱改我的文件吗？</b></summary><p>新建时要选权限，默认是「只读」：只读文件、查资料、回答问题，不改任何东西。「可改工作文件夹」只能在你选的那个文件夹里读写和跑命令；「完全放开」要在这台电脑上二次确认才能打开。权限之后随时能在设置里改，正在干的活也能随时停止。</p></details>
 <details><summary><b>换电脑了，买过的装修还在吗？</b></summary><p>在。装修跟着账号走，在新电脑上登录同一个账号就会自动重新下载。</p></details>
 <details><summary><b>邮筒点了没反应 / 显示没送出去？</b></summary><p>先点邮筒右上角的 ⚙，看是不是绿色「已设置」。如果卡片里提示密钥失效，让总管把最新的 Webhook 地址和密钥发给你，重新填一次；如果提示连不上，检查网络后点「重试」。</p></details>
 <details><summary><b>桌宠、壁纸、屏保怎么打开？费电吗？</b></summary><p>右上角齿轮 → 设置 → 桌面形态，三个开关分别打开，要用安装版（Mac / Windows）。桌宠和壁纸跟着 BotOffice 走，退出就收起；壁纸每秒只画 10～30 帧，被挡住时自动暂停。Windows 上的壁纸和屏保用系统自带的 Edge 显示。</p></details>
-<details><summary><b>BotOffice 会额外消耗 Token 吗？</b></summary><p>不会。办公室里的员工都是你自己已经在用的 Agent，BotOffice 只读取它们留在你电脑上的记录、替你转发你亲手发出的消息，不替你调用模型。前台小黑猫的聊天是可选功能，用的是你自己填的模型和 Key。CLI 员工也一样：BotOffice 只帮你启动对应的命令行，用的是你自己在 Codex、Claude Code、Gemini CLI 或 ZCode 里的套餐。</p></details>
+<details><summary><b>BotOffice 会额外消耗 Token 吗？</b></summary><p>不会。办公室里的员工都是你自己已经在用的 Agent，BotOffice 只读取它们留在你电脑上的记录、替你转发你亲手发出的消息，不替你调用模型。前台小黑猫的聊天是可选功能，用的是你自己填的模型和 Key。CLI 员工也一样：BotOffice 只帮你启动对应的命令行，用的是你自己在这些命令行里的套餐。</p></details>
 <details><summary><b>Claude Code 和 Codex 能在同一个群里接力吗？</b></summary><p>能。在「办公室布置」里建一个群聊房间，把 Claude Code、Codex、Grok Bot、ZCode、Hermes 的员工拉进来，在「⚙ 群规」里排好每一棒，一棒写完「【完成】」就自动交给下一棒。Grok Bot 要先在工位卡设好 Webhook；WorkBuddy 暂时只能旁听。 <a href="https://botoffice.ai/group-chat">看群聊接力的完整介绍 →</a></p></details>
 <details><summary><b>怎么一眼看出我的 AI Agent 在不在干活？</b></summary><p>打开办公室就行：在干活的员工头顶冒「正在输入」的小点点，干完等你看的亮「等你回复」，底部铃铛上的红色数字是在等你回话的人数。开着桌宠小黑的话，它会抱着信封跑来报信。</p></details>
 <details><summary><b>桌宠免费吗？</b></summary><p>免费。桌宠小黑所有人都能用；动态壁纸和屏保是付费会员（年度 / 终身）权益。</p></details>
-<details><summary><b>和 Claude Office、Pixel Agents 这类工具有什么不同？</b></summary><p>它们大多是像素风、以 Claude Code 为主的可视化。BotOffice 是一间可以装修的 3D 办公室，同时接 6 种来源，还能把不同厂家的 Agent 拉进同一个群接力干活；适合同时用好几种 Agent、想要一个看得见又有陪伴感的工作台的人。 <a href="https://botoffice.ai/compare">看详细对比 →</a></p></details>
+<details><summary><b>和 Claude Office、Pixel Agents 这类工具有什么不同？</b></summary><p>它们大多是像素风、以 Claude Code 为主的可视化。BotOffice 是一间可以装修的 3D 办公室，同时接 7 种来源和 10 家命令行，还能把不同厂家的 Agent 拉进同一个群接力干活；适合同时用好几种 Agent、想要一个看得见又有陪伴感的工作台的人。 <a href="https://botoffice.ai/compare">看详细对比 →</a></p></details>
 
 ## 致谢
 
@@ -404,6 +407,8 @@ BotOffice 能把这么多 AI 员工请进同一间办公室，要感谢这些优
 - [智谱 ZCode](https://github.com/zai-org/ZCode)：开源的 AI 编程工作台，任务状态和待办进度都来自它的本地记录。
 - [腾讯 WorkBuddy](https://www.workbuddy.ai)：桌面打工 Agent，它的每个任务都能在办公室里看到。
 - [Hermes Agent](https://hermes-agent.nousresearch.com)（Nous Research）：Hermes 的每个 Bot 都能坐进办公室，任务看板也来自 Hermes 自带的 Kanban。
+- [Qoder](https://qoder.com)：Qoder 里的本地对话也能坐进办公室。
+- CLI 员工用到的命令行：[Google Antigravity CLI](https://antigravity.google)、[Cursor CLI](https://cursor.com/cli)、[GitHub Copilot CLI](https://github.com/features/copilot/cli)、[OpenCode](https://opencode.ai)、[Qwen Code](https://github.com/QwenLM/qwen-code)、[Kimi Code](https://code.kimi.com)、MiniMax Code。BotOffice 在你电脑上启动它们替你干活。
 - [Pixabay](https://pixabay.com)：应用里的部分音乐和音效来自 Pixabay 的免版税素材库，感谢创作者们。
 - [麦当的 Bot 小镇](https://www.mdldm.club/grok-bots)：部分 Bot 员工的提示词参考了 Bot 小镇，感谢麦当的分享。
 
@@ -420,4 +425,4 @@ BotOffice 是免费下载的闭源软件。本仓库只发布安装包、更新�
   <sub>© 成都哆元文化传播有限公司</sub>
 </p>
 
-<sub>最后更新：2026-12-02 · v2.2.0</sub>
+<sub>最后更新：2026-12-02 · v2.2.2</sub>

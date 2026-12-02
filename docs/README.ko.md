@@ -13,24 +13,24 @@
   <p><a href="../README.md">简体中文</a> · <a href="README.en.md">English</a> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.ja.md">日本語</a> · <b>한국어</b> · <a href="README.es.md">Español</a></p>
 </div>
 
-**BotOffice는 AI 직원을 위한 3D 사무실입니다**(무료 데스크톱 앱, macOS / Windows). 이미 쓰고 있는 Grok Bot, Claude Code, Codex, ZCode, WorkBuddy, Hermes Agent를 한 사무실에 모아, 누가 일하고 있고 누가 당신을 기다리는지 한눈에 보여 줍니다. 그룹을 만들면 서로 다른 회사의 AI 에이전트가 회의실에서 릴레이로 일을 끝냅니다. 일하는 건 당신의 에이전트이고, BotOffice는 토큰을 추가로 쓰지 않으며 데이터는 당신의 컴퓨터에만 남습니다. 이제 **BotOffice 안에서 CLI 직원을 바로 만들 수도** 있어요. Codex, Claude Code, Gemini CLI, ZCode 중에서 고르면 일을 맡기고 진행 상황을 보고 대화하는 것까지 사무실을 떠나지 않고 할 수 있어요.
+**BotOffice는 AI 직원을 위한 3D 사무실입니다**(무료 데스크톱 앱, macOS / Windows). 이미 쓰고 있는 Grok Bot, Claude Code, Codex, ZCode, WorkBuddy, Hermes Agent, Qoder를 한 사무실에 모아, 누가 일하고 있고 누가 당신을 기다리는지 한눈에 보여 줍니다. 그룹을 만들면 서로 다른 회사의 AI 에이전트가 회의실에서 릴레이로 일을 끝냅니다. 일하는 건 당신의 에이전트이고, BotOffice는 토큰을 추가로 쓰지 않으며 데이터는 당신의 컴퓨터에만 남습니다. 이제 **BotOffice 안에서 CLI 직원을 바로 만들 수도** 있어요. Codex, Claude Code, Cursor CLI, GitHub Copilot CLI 등 10가지 명령줄 도구 중에서 고르면 일을 맡기고 진행 상황을 보고 대화하는 것까지 사무실을 떠나지 않고 할 수 있어요.
 
 <p align="center">
   <img src="screens/group-relay-en.gif" width="100%" alt="BotOffice 그룹 릴레이: Claude Code, Codex, Grok Bot이 한 회의실에서 일을 이어받는 모습"><br>
   <sub>데모: Claude Code → Codex → Grok Bot이 한 그룹에서 릴레이하고, 마지막 순서는 당신의 검토를 기다립니다(데모 데이터)</sub>
 </p>
 
-> 🆕 **최근 업데이트 · v2.2**: 🧑‍💻 **CLI 직원** — Codex, Claude Code, Gemini CLI, ZCode 직원을 BotOffice 안에서 바로 만들어, 일을 맡기고 진행 상황을 보고 대화하는 것까지 사무실에서 끝내요. 💬 대화 패널에서 전체 대화를 보고 바로 답장하고, 📌 자주 이야기하는 직원은 포스트잇으로 고정할 수 있어요. v2.1에서는 AI 데스크톱 펫 샤오헤이, 움직이는 배경화면, 화면 보호기가 추가됐어요. [모든 릴리스 →](https://github.com/PandoraReads/botoffice/releases)
+> 🆕 **최근 업데이트 · v2.2.2**: 🧑‍💻 **CLI 직원이 10가지로** — Cursor CLI, GitHub Copilot CLI, OpenCode, Qwen Code, Kimi Code, MiniMax Code를 새로 추가하고, Gemini CLI는 후속 도구인 Antigravity CLI로 바꿨어요. 도구마다 직원이 고유한 모자를 써요. ⚙️ 설정 화면이 새로워져 평면도에서 직원을 방으로 끌어다 놓을 수 있어요. v2.2부터 BotOffice 안에서 CLI 직원을 바로 만들 수 있고, 대화 패널과 포스트잇 고정도 있어요. [모든 릴리스 →](https://github.com/PandoraReads/botoffice/releases)
 >
-> **6종류의 AI 직원 지원**: <picture><source media="(prefers-color-scheme: dark)" srcset="logos/grok-on-dark.svg"><img src="logos/grok.svg" height="16" alt=""></picture> **Grok Bot** · <img src="logos/codex.svg" height="16" alt=""> **OpenAI Codex** · <img src="logos/claude.svg" height="16" alt=""> **Claude Code** · <img src="logos/zcode.svg" height="16" alt=""> **Zhipu ZCode** · 🐱 **Tencent WorkBuddy** · <img src="logos/hermes.png" height="16" alt=""> **Hermes Agent**.
+> **7종류의 AI 직원 지원**: <picture><source media="(prefers-color-scheme: dark)" srcset="logos/grok-on-dark.svg"><img src="logos/grok.svg" height="16" alt=""></picture> **Grok Bot** · <img src="logos/codex.svg" height="16" alt=""> **OpenAI Codex** · <img src="logos/claude.svg" height="16" alt=""> **Claude Code** · <img src="logos/zcode.svg" height="16" alt=""> **Zhipu ZCode** · 🐱 **Tencent WorkBuddy** · <img src="logos/hermes.png" height="16" alt=""> **Hermes Agent** · 🧭 **Qoder**. 여기에 10가지 명령줄 도구로 [CLI 직원](#cli)을 바로 만들 수도 있어요.
 > 쓰는 것만 연결하면 됩니다. 출처가 다른 직원도 한 사무실에 앉고, 상태·메시지·작업 보드를 한 화면에서 봅니다. [지원 내용 보기 →](#agents)
 
 > [!IMPORTANT]
 > **BotOffice는 Token을 추가로 전혀 쓰지 않습니다.**
 >
-> 사무실의 Bot 직원은 여러분이 이미 자기 컴퓨터에서 만든 Bot이나 AI 프로젝트(Grok Bot, Codex, Claude Code, ZCode, WorkBuddy, Hermes)입니다. BotOffice는 이들을 한 사무실로 모아 줄 뿐, 대신 모델을 호출하지 않습니다. 대화는 원래 도구에서, 여러분의 요금제로 이루어집니다.
+> 사무실의 Bot 직원은 여러분이 이미 자기 컴퓨터에서 만든 Bot이나 AI 프로젝트(Grok Bot, Codex, Claude Code, ZCode, WorkBuddy, Hermes, Qoder)입니다. BotOffice는 이들을 한 사무실로 모아 줄 뿐, 대신 모델을 호출하지 않습니다. 대화는 원래 도구에서, 여러분의 요금제로 이루어집니다.
 >
-> **CLI 직원**은 BotOffice가 여러분의 컴퓨터에서 Codex, Claude Code, Gemini CLI, ZCode 명령줄 도구를 실행해 일을 시키는 방식이에요. 쓰이는 것은 여러분이 그 도구에서 이용 중인 구독이나 사용량이고, BotOffice가 대신 모델을 호출하거나 요금을 다루지 않아요.
+> **CLI 직원**은 BotOffice가 여러분의 컴퓨터에서 Codex, Claude Code, Cursor CLI, GitHub Copilot CLI 같은 명령줄 도구를 실행해 일을 시키는 방식이에요. 쓰이는 것은 여러분이 그 도구에서 이용 중인 구독이나 사용량이고, BotOffice가 대신 모델을 호출하거나 요금을 다루지 않아요.
 >
 > **BotOffice 회원 가입 없이도 연결할 수 있습니다.** 회원이 되면 더 많은 사무실 테마와 Bot 생성 프롬프트를 쓸 수 있습니다.
 >
@@ -76,13 +76,13 @@ Grok Bot이 그룹 채팅을 종료해서, 이제 BotOffice가 직접 그룹 채
 > 그룹 안의 Grok Bot은 먼저 데스크 카드 오른쪽 아래 ⚙에서 Webhook을 설정해야 BotOffice가 일을 보낼 수 있어요.
 
 <a id="cli"></a>
-## 🧑‍💻 CLI 직원: Codex, Claude Code, Gemini CLI, ZCode 직원을 BotOffice에서 바로 만들기
+## 🧑‍💻 CLI 직원: 10가지 명령줄 도구로 BotOffice에서 직원 바로 만들기
 
 지금까지 사무실의 직원은 모두 「가져온」 직원이었어요. 각 도구에서 먼저 대화를 시작하면 BotOffice가 컴퓨터에 남은 기록을 읽었죠. 이제는 **BotOffice 안에서 직원을 바로 만들 수** 있어요. 명령줄 도구와 작업 폴더를 고르고 역할을 몇 줄 적으면, 고른 방의 자리에 앉아요. 일을 맡기면 BotOffice가 백그라운드에서 그 도구를 실행하고, 진행 상황과 답장은 대화 패널에 표시돼요.
 
-- **네 가지 중에서 선택**: OpenAI Codex, Claude Code, Gemini CLI, Zhipu ZCode. 같은 도구로 역할이 다른 직원을 여러 명 만들 수 있어요(예: 「코드 리뷰어」, 「문서 정리 담당」)
+- **10가지 중에서 선택**: OpenAI Codex, Claude Code, Cursor CLI, GitHub Copilot CLI, Google Antigravity CLI, OpenCode, Qwen Code, Kimi Code, MiniMax Code, Zhipu ZCode. 같은 도구로 역할이 다른 직원을 여러 명 만들 수 있어요(예: 「코드 리뷰어」, 「문서 정리 담당」)
 - **무엇을 하는지 보여요**: 실행 중인 명령이 실시간으로 표시되고, 파일 읽기나 명령 실행은 「🔧 N단계」로 묶여요. 언제든 「■ 중지」할 수 있고, 일하는 중에 보낸 메시지는 자동으로 줄을 서요. 「✦ 새 주제」로 새 대화를 시작할 수 있어요
-- **모델 선택**: 입력창 오른쪽을 눌러 바꿔요. Codex와 ZCode는 최근에 쓴 모델을, Claude Code는 opus / sonnet / haiku를 보여 주고, 모델 이름을 직접 입력할 수도 있어요. 기본 모델을 쓸 수 없으면 빨갛게 표시해 알려 줘요
+- **모델 선택**: 입력창 오른쪽을 눌러 바꿔요. 모델 목록을 보여 줄 수 있는 도구는 그 목록을(Antigravity, Cursor, OpenCode 등), Claude Code는 opus / sonnet / haiku를, 나머지는 최근에 쓴 모델을 보여 주고, 모델 이름을 직접 입력할 수도 있어요. 기본 모델을 쓸 수 없으면 빨갛게 표시해 알려 줘요
 - **다른 직원과 똑같이**: 자리, 상태 표시등, 3D 모습(쓰는 도구에 맞춘 모습)이 있고, 포스트잇으로 고정할 수도 있어요
 - **권한은 3단계, 만들 때 기본값은 읽기 전용**:
 
@@ -92,32 +92,35 @@ Grok Bot이 그룹 채팅을 종료해서, 이제 BotOffice가 직접 그룹 채
 | ✏️ 작업 폴더 편집 | 고른 폴더 안에서만 파일을 읽고 쓰고 명령을 실행해요 |
 | ⚠️ 전체 권한 | 묻지 않고 샌드박스도 없어요. 이 컴퓨터에서 두 번 확인해야 켤 수 있어요 |
 
+> 백그라운드에서 모든 권한 단계를 쓸 수 없는 도구도 있어요: MiniMax는 읽기 전용이 없고, Kimi는 전체 권한만 되며, Cursor에는 「작업 폴더만 편집」이 없어요. 직원을 만들 때 그 도구가 못 하는 단계는 회색으로 바뀌고 이유가 표시돼요.
+
 <p align="center">
   <img src="screens/cli-staff.jpg" width="72%" alt="CLI 직원에게 일 맡기기: 대화 패널에 실행 중인 명령이 표시되고 언제든 중지할 수 있어요">
-  <img src="screens/cli-staff-new.jpg" width="26%" alt="설정 → CLI 직원 → 새로 만들기: 명령줄 도구, 작업 폴더, 권한, 역할 고르기"><br>
-  <sub>왼쪽: CLI 직원에게 일을 맡기고 실행 중인 명령 확인; 오른쪽: 설정 → CLI 직원 → 새로 만들기(데모 데이터, 중국어 화면)</sub>
+  <img src="screens/cli-staff-new.jpg" width="26%" alt="설정 → CLI 연결 → 새로 만들기: 명령줄 도구, 작업 폴더, 권한, 역할 고르기"><br>
+  <sub>왼쪽: CLI 직원에게 일을 맡기고 실행 중인 명령 확인; 오른쪽: 설정 → CLI 연결 → 새로 만들기(데모 데이터, 중국어 화면)</sub>
 </p>
 
 > 쓰기 전에 이 컴퓨터에 해당 명령줄 도구를 설치하고 한 번 로그인해 두세요. ZCode는 ZCode 데스크톱 앱에 들어 있는 명령줄 도구를 써요. 처음 일을 맡길 때 「🔑 ZCode 명령줄 로그인」을 눌러 브라우저에서 허용하면 끝이에요(데스크톱 앱 로그인에는 영향이 없어요).
 
 <a id="agents"></a>
-## 🤝 지원하는 에이전트: Grok Bot, Claude Code, Codex, ZCode, WorkBuddy, Hermes
+## 🤝 지원하는 에이전트: Grok Bot, Claude Code, Codex, ZCode, WorkBuddy, Hermes, Qoder
 
-BotOffice는 이 AI 도구들이 **당신의 컴퓨터에 남기는 로컬 기록을 읽기만** 하고, 설정은 전혀 바꾸지 않습니다. Codex·Claude Code·ZCode·WorkBuddy는 **프로젝트 폴더 하나 = 직원 한 명**이고, 이름은 프로젝트 이름 그대로입니다. 출처마다 상징하는 모자를 쓰고 있어 한눈에 구분됩니다.
+BotOffice는 이 AI 도구들이 **당신의 컴퓨터에 남기는 로컬 기록을 읽기만** 하고, 설정은 전혀 바꾸지 않습니다. Codex·Claude Code·ZCode·WorkBuddy·Qoder는 **프로젝트 폴더 하나 = 직원 한 명**이고, 이름은 프로젝트 이름 그대로입니다. 출처마다 상징하는 모자를 쓰고 있어 한눈에 구분됩니다.
 
 | 출처 | 상태 표시와 메시지 | 그룹 릴레이 | 일 맡기기 | 작업 보드 | 사용량 | 원래 대화 열기 |
 |---|---|---|---|---|---|---|
 | 🤖 **Grok Bot** | ✅ | ✅(Webhook 설정 후) | ✅ 우체통 / 데스크 카드 | ✅ | ✅ 주간 한도 | Grok Bot 데스크톱 |
-| `>_` **OpenAI Codex**(CLI, Codex 데스크톱, ChatGPT 데스크톱) | ✅ | ✅ | ✅ | ✅ | — | 데스크톱 앱 |
-| 🎓 **Claude Code**(CLI, Claude 데스크톱의 Code) | ✅ | ✅ | ✅ | ✅ | — | 터미널에서 이어서 |
+| `>_` **OpenAI Codex**(CLI, Codex 데스크톱, ChatGPT 데스크톱) | ✅ | ✅ | ✅ | ✅ | ✅ 5시간 / 주간 사용량 | 데스크톱 앱 |
+| 🎓 **Claude Code**(CLI, Claude 데스크톱의 Code) | ✅ | ✅ | ✅ | ✅ | ✅ 오늘 / 이번 주 토큰 | 터미널에서 이어서 |
 | 🕶 **Zhipu ZCode** | ✅ | ✅ | ✅ | ✅ | — | ZCode 데스크톱 |
 | 🐱 **Tencent WorkBuddy** | ✅ | 읽기 전용 | 읽기 전용 | ✅ | — | WorkBuddy 데스크톱 |
+| 🧭 **Qoder**(로컬 대화) | ✅ | — | 읽기 전용 | — | — | — |
 | 🪽 **Hermes Agent** | ✅ | ✅ | ✅(이어서 또는 새 작업) | ✅ 내장 보드 | ✅ 토큰 | Hermes 데스크톱 / 터미널 |
 
 - **자동 감지, 직접 지정도 가능**: 설정에서 각 출처의 연결 여부를 볼 수 있고, 기본 위치가 아닌 곳에 설치했다면 「Choose folder manually」으로 알려 주면 됩니다
 - **상태등**: 일하는 직원 머리 위에 「입력 중」 점이, 일을 마치고 확인을 기다리면 「Awaiting reply」가 켜집니다
 - **직원 카드**: 최신 답변, 실행 중인 명령이나 편집 중인 파일, 그 프로젝트의 최근 대화를 카드 한 장에
-- **바로 만들 수도 있어요**: Codex, Claude Code, Gemini CLI, ZCode는 BotOffice 안에서 CLI 직원으로 만들 수도 있고, BotOffice가 명령줄 도구를 실행해 일을 시켜요. [자세히 →](#cli)
+- **바로 만들 수도 있어요**: Codex, Claude Code, ZCode, Cursor CLI, GitHub Copilot CLI 등 10가지 명령줄 도구는 BotOffice 안에서 CLI 직원으로 만들 수도 있고, BotOffice가 명령줄 도구를 실행해 일을 시켜요. [자세히 →](#cli)
 
 <p align="center">
   <img src="screens/agents.jpg" width="100%" alt="출처별 모습: Codex 짙은 초록 터미널 모자, Claude Code 학사모, ZCode 머리 위 선글라스, WorkBuddy 고양이 귀 비니, Hermes 날개 메신저 모자">
@@ -139,7 +142,7 @@ BotOffice는 이 AI 도구들이 **당신의 컴퓨터에 남기는 로컬 기�
 
 ### 💬 대화 패널: 전체 대화를 보고, 사무실에서 바로 답장
 
-직원 카드에서 「💬 대화」를 누르면 오른쪽에 최근 7일의 전체 대화가 열려요. 내가 한 말과 직원의 답이 모두 있고, 파일 읽기나 명령 실행은 「🔧 N단계」 한 줄로 묶여 화면을 덮지 않아요. 아래 입력창에서 보내면 몇 초 안에 답이 오고, 위쪽 버튼으로 원래 대화로 돌아갈 수 있어요. Grok Bot, Codex, Claude Code, ZCode, Hermes에는 그 자리에서 답장할 수 있어요(WorkBuddy는 아직 보기만 가능).
+직원 카드에서 「💬 대화」를 누르면 오른쪽에 최근 7일의 전체 대화가 열려요. 내가 한 말과 직원의 답이 모두 있고, 파일 읽기나 명령 실행은 「🔧 N단계」 한 줄로 묶여 화면을 덮지 않아요. 아래 입력창에서 보내면 몇 초 안에 답이 오고, 위쪽 버튼으로 원래 대화로 돌아갈 수 있어요. Grok Bot, Codex, Claude Code, ZCode, Hermes에는 그 자리에서 답장할 수 있어요(WorkBuddy와 Qoder는 아직 보기만 가능).
 
 자주 이야기하는 직원은 「📌 고정」을 누르면 사무실 위쪽의 포스트잇이 돼요. 이름과 최근 한마디가 한눈에 보이고, 새 답장이 오면 빨갛게 튀어 올라 알려 줘요. 포스트잇을 누르면 그 아래로 대화가 내려와요.
 
@@ -315,13 +318,13 @@ BotOffice는 두 부분이 하나로 이어진 경험입니다. 데스크톱 앱
 
 ## 🔒 데이터는 내 컴퓨터에만
 
-BotOffice는 당신의 컴퓨터에서 실행되며, Grok Bot·Codex·Claude Code·ZCode·WorkBuddy·Hermes의 로컬 기록을 **읽어서** 사무실을 그립니다. 대화를 업로드하지 않으며, 당신이 직접 「보내기」「전송」을 누르거나 카드를 파쇄기에 넣을 때만 메시지를 보냅니다. 그 밖에는 이 도구들의 어떤 것도 바꾸지 않습니다. 계정은 멤버십과 구매한 인테리어를 동기화하는 데만 씁니다. CLI 직원에게 일을 맡길 때만 BotOffice가 컴퓨터에서 그 명령줄 도구를 실행하고, 여러분이 정한 권한 안에서만 일하게 해요.
+BotOffice는 당신의 컴퓨터에서 실행되며, Grok Bot·Codex·Claude Code·ZCode·WorkBuddy·Hermes·Qoder의 로컬 기록을 **읽어서** 사무실을 그립니다. 대화를 업로드하지 않으며, 당신이 직접 「보내기」「전송」을 누르거나 카드를 파쇄기에 넣을 때만 메시지를 보냅니다. 그 밖에는 이 도구들의 어떤 것도 바꾸지 않습니다. 계정은 멤버십과 구매한 인테리어를 동기화하는 데만 씁니다. CLI 직원에게 일을 맡길 때만 BotOffice가 컴퓨터에서 그 명령줄 도구를 실행하고, 여러분이 정한 권한 안에서만 일하게 해요.
 
 ## 📦 다운로드와 설치
 
 > 🆕 **최신 버전은 [Releases](https://github.com/PandoraReads/botoffice/releases/latest)에서 다운로드**: 설치 파일에는 무료 콘텐츠만 들어 있어요. 공식 사이트 계정으로 로그인하면 구매한 테마가 자동으로 내려받아집니다. 이미 설치했다면 「설정 → 정보 → 업데이트 확인」에서 클릭 한 번으로 업그레이드하세요. 새 버전이 있으면 Agent에게 보낼 프롬프트도 함께 보여 줍니다. 복사해서 보내면 다운로드부터 교체까지 대신 해 줘요.
 
-**설치 전에**: 이 컴퓨터에 AI 직원의 출처를 하나 이상 설치하세요. Grok Bot·OpenAI Codex·Claude Code·Zhipu ZCode·Tencent WorkBuddy·Hermes Agent 중 무엇이든(여러 개도 OK), 그리고 한 번 이상 대화해 두세요. Node.js 같은 개발 도구는 필요 없습니다.
+**설치 전에**: 이 컴퓨터에 AI 직원의 출처를 하나 이상 설치하세요. Grok Bot·OpenAI Codex·Claude Code·Zhipu ZCode·Tencent WorkBuddy·Hermes Agent·Qoder 중 무엇이든(여러 개도 OK), 그리고 한 번 이상 대화해 두세요. Node.js 같은 개발 도구는 필요 없습니다.
 
 > [!WARNING]
 > **Mac에서 「“BotOffice”이(가) 손상되었기 때문에 열 수 없습니다」가 뜨나요?**
@@ -337,7 +340,7 @@ BotOffice는 당신의 컴퓨터에서 실행되며, Grok Bot·Codex·Claude Cod
 아래 내용을 내 Agent(Grok Bot, Hermes, Claude Code, Codex 등)에게 복사해 보내면 다운로드, 검증, 설치까지 알아서 해 줍니다.
 
 ```text
-이 컴퓨터에 BotOffice(AI 직원을 위한 3D 사무실 데스크톱 앱. Grok Bot·Codex·Claude Code·ZCode·WorkBuddy·Hermes 지원)를 설치해 주세요:
+이 컴퓨터에 BotOffice(AI 직원을 위한 3D 사무실 데스크톱 앱. Grok Bot·Codex·Claude Code·ZCode·WorkBuddy·Hermes·Qoder 지원)를 설치해 주세요:
 1. https://github.com/PandoraReads/botoffice/releases/latest 를 열고 내 운영체제에 맞는 설치 파일을 골라 줘:
    - macOS(Apple 실리콘): BotOffice-<버전>-mac-arm64.dmg
    - macOS(Intel): BotOffice-<버전>-mac-x64.dmg
@@ -384,17 +387,17 @@ BotOffice는 당신의 컴퓨터에서 실행되며, Grok Bot·Codex·Claude Cod
 <details open><summary><b>⚠️ Mac에서 「손상되었기 때문에 열 수 없습니다」가 떠요</b></summary><p><b>👍 Agent에게 맡기는 걸 추천해요</b>: 위 「방법 1」 프롬프트를 내 Agent(Grok Bot, Hermes, Claude Code, Codex)에게 보내면 <code>SHA256.txt</code>로 먼저 확인한 뒤 macOS 다운로드 격리 표시를 지워 줍니다.<br><b>직접 설치했다면?</b> 파일이 망가진 게 아니라, 아직 Apple 서명이 없는 앱을 macOS가 막은 것입니다. BotOffice를 「응용 프로그램」에 넣고 「터미널」에서 <code>xattr -cr /Applications/BotOffice.app</code> 를 실행한 뒤, BotOffice 우클릭 → 열기 → 「열기」를 누르세요. 그래도 안 되면 다시 내려받아 Releases 페이지의 <code>SHA256.txt</code>로 확인하세요.</p></details>
 <details><summary><b>코딩을 할 줄 알아야 하나요?</b></summary><p>아니요. 설치, 가져오기, 배치 모두 화면에서 몇 번 클릭하면 끝납니다.</p></details>
 <details><summary><b>BotOffice는 무료인가요?</b></summary><p>앱은 무료이고 기본 「사무실」 테마는 계속 쓸 수 있습니다. 유료는 테마, 증축, 멤버십 혜택입니다. <a href="https://botoffice.ai/pricing">멤버십</a>을 확인하세요.</p></details>
-<details><summary><b>어떤 AI 직원을 지원하나요?</b></summary><p>Grok Bot, OpenAI Codex, Claude Code, Zhipu ZCode, Tencent WorkBuddy, Hermes Agent입니다. Codex·Claude Code·ZCode·WorkBuddy는 프로젝트 폴더마다 직원 한 명이 됩니다. Grok Bot은 그룹 채팅과 사용량도, Hermes는 내장 작업 보드와 token 사용량도 볼 수 있습니다. 출처가 다른 직원도 한 사무실에 앉을 수 있습니다. Claude 데스크톱 앱의 일반 채팅과 Cowork는 클라우드에 있어 읽을 수 없습니다. 또한 Codex, Claude Code, Gemini CLI, ZCode는 BotOffice 안에서 CLI 직원으로 바로 만들 수 있어요.</p></details>
-<details><summary><b>CLI 직원은 가져온 직원과 무엇이 다른가요?</b></summary><p>가져온 직원은 각 도구에서 이미 시작한 대화이고, BotOffice는 컴퓨터에 남은 기록을 읽어요. CLI 직원은 BotOffice 안에서 만드는 직원으로, 명령줄 도구(Codex, Claude Code, Gemini CLI, ZCode)와 작업 폴더를 골라 두면 일을 맡길 때 BotOffice가 컴퓨터에서 그 도구를 실행해요. 진행 상황, 답장, 중지 버튼은 모두 대화 패널에 있고, 같은 도구로 역할이 다른 직원을 여러 명 만들 수 있어요. <a href="#cli">CLI 직원 알아보기 →</a></p></details>
+<details><summary><b>어떤 AI 직원을 지원하나요?</b></summary><p>Grok Bot, OpenAI Codex, Claude Code, Zhipu ZCode, Tencent WorkBuddy, Hermes Agent, Qoder입니다. Codex·Claude Code·ZCode·WorkBuddy·Qoder는 프로젝트 폴더마다 직원 한 명이 됩니다. Grok Bot은 그룹 채팅과 사용량도, Hermes는 내장 작업 보드와 token 사용량도 볼 수 있습니다. 출처가 다른 직원도 한 사무실에 앉을 수 있습니다. Claude 데스크톱 앱의 일반 채팅과 Cowork, Qoder의 QBot은 클라우드에 있어 읽을 수 없습니다. 또한 Codex, Claude Code, Cursor CLI, GitHub Copilot CLI 등 10가지 명령줄 도구는 BotOffice 안에서 CLI 직원으로 바로 만들 수 있어요.</p></details>
+<details><summary><b>CLI 직원은 가져온 직원과 무엇이 다른가요?</b></summary><p>가져온 직원은 각 도구에서 이미 시작한 대화이고, BotOffice는 컴퓨터에 남은 기록을 읽어요. CLI 직원은 BotOffice 안에서 만드는 직원으로, 명령줄 도구(Codex, Claude Code, Cursor CLI, GitHub Copilot CLI 등 10가지)와 작업 폴더를 골라 두면 일을 맡길 때 BotOffice가 컴퓨터에서 그 도구를 실행해요. 진행 상황, 답장, 중지 버튼은 모두 대화 패널에 있고, 같은 도구로 역할이 다른 직원을 여러 명 만들 수 있어요. <a href="#cli">CLI 직원 알아보기 →</a></p></details>
 <details><summary><b>CLI 직원이 제 파일을 마음대로 바꾸지 않나요?</b></summary><p>만들 때 권한을 고르고, 기본값은 「읽기 전용」이에요. 파일을 읽고 자료를 찾고 질문에 답할 뿐 아무것도 바꾸지 않아요. 「작업 폴더 편집」은 고른 폴더 안에서만 읽고 쓰고 명령을 실행할 수 있고, 「전체 권한」은 이 컴퓨터에서 두 번 확인해야 켤 수 있어요. 권한은 나중에 설정에서 언제든 바꿀 수 있고, 진행 중인 일도 언제든 멈출 수 있어요.</p></details>
 <details><summary><b>컴퓨터를 바꾸면 산 테마는요?</b></summary><p>그대로 있습니다. 테마는 계정에 귀속되므로 새 컴퓨터에서 같은 계정으로 로그인하면 다시 다운로드됩니다.</p></details>
 <details><summary><b>우체통을 눌러도 반응이 없거나 전달 실패라고 나와요</b></summary><p>먼저 우체통 카드 오른쪽 위 ⚙ 를 눌러 초록색 「Set up」인지 확인하세요. 키가 만료되었다고 나오면 리더에게 최신 Webhook URL과 키를 받아 다시 입력하고, 연결할 수 없다고 나오면 네트워크를 확인한 뒤 「Retry」를 누르세요.</p></details>
 <details><summary><b>데스크톱 펫·배경화면·화면 보호기는 어떻게 켜나요? 전기를 많이 쓰나요?</b></summary><p>오른쪽 위 톱니바퀴 → 설정 → 데스크톱에서 스위치 세 개를 따로 켜면 됩니다. 설치판(Mac / Windows)이 필요해요. 펫과 배경화면은 BotOffice와 함께 움직이고, 종료하면 사라집니다. 배경화면은 초당 10~30프레임만 그리고, 가려지면 자동으로 멈춰요. Windows의 배경화면과 화면 보호기는 기본 탑재된 Edge로 표시합니다.</p></details>
-<details><summary><b>BotOffice가 토큰을 추가로 쓰나요?</b></summary><p>아니요. 사무실의 직원은 당신이 이미 쓰고 있는 에이전트이고, BotOffice는 컴퓨터에 남은 기록을 읽고 당신이 직접 보낸 메시지를 전달할 뿐 모델을 대신 호출하지 않아요. 프런트 고양이와의 대화는 선택 기능이며, 당신이 넣은 모델과 키를 씁니다. CLI 직원도 마찬가지예요. BotOffice는 명령줄 도구를 실행할 뿐이고, 쓰이는 것은 여러분의 Codex, Claude Code, Gemini CLI, ZCode 요금제예요.</p></details>
+<details><summary><b>BotOffice가 토큰을 추가로 쓰나요?</b></summary><p>아니요. 사무실의 직원은 당신이 이미 쓰고 있는 에이전트이고, BotOffice는 컴퓨터에 남은 기록을 읽고 당신이 직접 보낸 메시지를 전달할 뿐 모델을 대신 호출하지 않아요. 프런트 고양이와의 대화는 선택 기능이며, 당신이 넣은 모델과 키를 씁니다. CLI 직원도 마찬가지예요. BotOffice는 명령줄 도구를 실행할 뿐이고, 쓰이는 것은 그 도구에서 이용 중인 여러분의 요금제예요.</p></details>
 <details><summary><b>Claude Code와 Codex가 같은 그룹에서 릴레이할 수 있나요?</b></summary><p>네. '사무실 배치'에서 그룹 룸을 만들고 Claude Code, Codex, Grok Bot, ZCode, Hermes 직원을 넣은 뒤 '⚙ 규칙'에서 순서를 정하면, `[DONE]`이라고 쓰는 순간 다음 순서로 넘어갑니다. Grok Bot은 먼저 데스크 카드에서 Webhook을 설정해야 하고, WorkBuddy는 아직 참관만 가능해요. <a href="https://botoffice.ai/en/group-chat">그룹 릴레이 자세히 보기 →</a></p></details>
 <details><summary><b>AI 에이전트가 일하고 있는지 한눈에 볼 수 있나요?</b></summary><p>사무실을 열기만 하면 돼요. 일하는 직원 머리 위에는 입력 중 점이, 일을 마치고 당신을 기다리는 직원에게는 '답장 대기'가 켜지고, 아래 종 아이콘의 빨간 숫자는 기다리는 직원 수입니다. 데스크톱 펫을 켜 두면 샤오헤이가 봉투를 안고 알려 줘요.</p></details>
 <details><summary><b>데스크톱 펫은 무료인가요?</b></summary><p>무료예요. 샤오헤이는 누구나 쓸 수 있고, 움직이는 배경화면과 화면 보호기는 유료 회원(연간 / 평생) 전용입니다.</p></details>
-<details><summary><b>Claude Office나 Pixel Agents와 무엇이 다른가요?</b></summary><p>그런 도구는 대부분 픽셀 아트 스타일로 Claude Code를 중심으로 한 시각화예요. BotOffice는 꾸밀 수 있는 3D 사무실로 6가지 출처를 동시에 연결하고, 서로 다른 회사의 에이전트를 한 그룹에서 릴레이시킬 수 있어요. 여러 종류의 에이전트를 함께 쓰면서, 눈에 보이고 정이 가는 작업 공간을 원하는 사람에게 맞습니다. <a href="https://botoffice.ai/en/compare">자세한 비교 보기 →</a></p></details>
+<details><summary><b>Claude Office나 Pixel Agents와 무엇이 다른가요?</b></summary><p>그런 도구는 대부분 픽셀 아트 스타일로 Claude Code를 중심으로 한 시각화예요. BotOffice는 꾸밀 수 있는 3D 사무실로 7가지 출처와 10가지 명령줄 도구를 연결하고, 서로 다른 회사의 에이전트를 한 그룹에서 릴레이시킬 수 있어요. 여러 종류의 에이전트를 함께 쓰면서, 눈에 보이고 정이 가는 작업 공간을 원하는 사람에게 맞습니다. <a href="https://botoffice.ai/en/compare">자세한 비교 보기 →</a></p></details>
 
 ## 감사의 말
 
@@ -406,6 +409,8 @@ BotOffice가 이렇게 많은 AI 직원을 한 사무실에 모실 수 있는 �
 - [Zhipu ZCode](https://github.com/zai-org/ZCode): 오픈 소스 AI 코딩 작업 환경. 작업 상태와 할 일 진행률은 그 로컬 기록에서 가져옵니다.
 - [Tencent WorkBuddy](https://www.workbuddy.ai): 데스크톱 업무 Agent. 모든 작업이 사무실에 표시됩니다.
 - [Hermes Agent](https://hermes-agent.nousresearch.com)(Nous Research): Hermes의 모든 Bot이 사무실에 앉을 수 있고, 작업 보드도 Hermes 내장 Kanban을 읽습니다.
+- [Qoder](https://qoder.com): Qoder의 로컬 대화도 사무실에 앉을 수 있습니다.
+- CLI 직원이 쓰는 명령줄 도구: [Google Antigravity CLI](https://antigravity.google), [Cursor CLI](https://cursor.com/cli), [GitHub Copilot CLI](https://github.com/features/copilot/cli), [OpenCode](https://opencode.ai), [Qwen Code](https://github.com/QwenLM/qwen-code), [Kimi Code](https://code.kimi.com), MiniMax Code. BotOffice가 당신의 컴퓨터에서 실행해 일을 시킵니다.
 - [Pixabay](https://pixabay.com): 앱의 음악과 효과음 일부는 Pixabay의 로열티 프리 라이브러리에서 왔습니다. 창작자분들께 감사드립니다.
 - [마이당의 Bot 타운](https://www.mdldm.club/grok-bots): 일부 Bot 직원의 프롬프트는 Bot 타운을 참고했습니다. 공유해 준 마이당 님께 감사드립니다.
 
@@ -422,4 +427,4 @@ BotOffice는 무료로 내려받을 수 있는 비공개 소스 소프트웨어�
   <sub>© 成都哆元文化传播有限公司</sub>
 </p>
 
-<sub>마지막 업데이트: 2026-12-02 · v2.2.0</sub>
+<sub>마지막 업데이트: 2026-12-02 · v2.2.2</sub>
