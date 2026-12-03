@@ -113,6 +113,17 @@ When an employee creates or edits files, the chat shows a **delivery list**: wha
 - **Add your own folders**: an Obsidian vault, for example, so your drafts are readable and editable inside BotOffice
 - **Keep the work moving**: hand a file to another employee in one click, or select several to export as a bundle, star or tag
 
+<p align="center">
+  <img src="docs/screens/library.jpg" width="100%" alt="Library grid view"><br>
+  <sub>The Library: slides, web pages and audio your staff made, plus your Obsidian notes, in one place; filter by type, staff or folder</sub>
+</p>
+
+<p align="center">
+  <img src="docs/screens/delivery.jpg" width="47%" alt="Delivery list in a chat">
+  <img src="docs/screens/xhs-preview.jpg" width="36%" alt="Xiaohongshu preview"><br>
+  <sub>Left: the delivery list in a chat, one click to preview. Right: Xiaohongshu (RED) preview of a Markdown note (demo data)</sub>
+</p>
+
 <a id="agents"></a>
 ## 🤝 Supported agents: Grok Bot, Claude Code, Codex, ZCode, WorkBuddy, Hermes, Qoder
 

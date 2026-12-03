@@ -113,6 +113,17 @@ Grok Bot이 그룹 채팅을 종료해서, 이제 BotOffice가 직접 그룹 채
 - **내 폴더도 추가**: 예를 들어 Obsidian 보관함을 넣으면 초안을 BotOffice 안에서 읽고 고칠 수 있어요
 - **이어서 일 맡기기**: 클릭 한 번으로 다른 직원에게 넘기거나, 여러 개를 골라 묶어서 내보내기·즐겨찾기·태그 달기
 
+<p align="center">
+  <img src="docs/screens/library.jpg" width="100%" alt="자료실 그리드 보기"><br>
+  <sub>자료실: 직원이 만든 PPT, 웹 페이지, 오디오와 내 Obsidian 노트를 한곳에. 종류·직원·폴더로 거르기</sub>
+</p>
+
+<p align="center">
+  <img src="docs/screens/delivery.jpg" width="47%" alt="대화의 납품 목록">
+  <img src="docs/screens/xhs-preview.jpg" width="36%" alt="샤오훙수 미리보기"><br>
+  <sub>왼쪽: 대화에 뜨는 납품 목록, 클릭하면 미리보기. 오른쪽: Markdown 노트의 샤오훙수 미리보기(데모 데이터)</sub>
+</p>
+
 <a id="agents"></a>
 ## 🤝 지원하는 에이전트: Grok Bot, Claude Code, Codex, ZCode, WorkBuddy, Hermes, Qoder
 

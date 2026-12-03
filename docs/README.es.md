@@ -113,6 +113,17 @@ Cuando un empleado crea o modifica archivos, el chat muestra una **lista de entr
 - **Añade tus propias carpetas**: por ejemplo una bóveda de Obsidian, para leer y editar tus borradores dentro de BotOffice
 - **Sigue repartiendo trabajo**: pasa un archivo a otro empleado con un clic, o selecciona varios para exportarlos juntos, marcarlos como favoritos o etiquetarlos
 
+<p align="center">
+  <img src="docs/screens/library.jpg" width="100%" alt="Vista de cuadrícula de la Biblioteca"><br>
+  <sub>La Biblioteca: presentaciones, páginas web y audios de tus empleados, junto a tus notas de Obsidian, en un solo sitio; filtra por tipo, empleado o carpeta</sub>
+</p>
+
+<p align="center">
+  <img src="docs/screens/delivery.jpg" width="47%" alt="Lista de entregas en un chat">
+  <img src="docs/screens/xhs-preview.jpg" width="36%" alt="Vista previa Xiaohongshu"><br>
+  <sub>Izquierda: la lista de entregas en un chat, un clic para previsualizar. Derecha: vista previa Xiaohongshu (RED) de una nota Markdown (datos de demostración)</sub>
+</p>
+
 <a id="agents"></a>
 ## 🤝 Agentes compatibles: Grok Bot, Claude Code, Codex, ZCode, WorkBuddy, Hermes, Qoder
 

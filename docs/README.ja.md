@@ -113,6 +113,17 @@ Grok Bot のグループチャットが終了したので、BotOffice がグル�
 - **自分のフォルダも追加**：たとえば Obsidian の保管庫を入れれば、下書きを BotOffice の中で読んで直せます
 - **そのまま次の仕事へ**：ワンクリックで別の社員に渡したり、複数選んでまとめてエクスポート・お気に入り・タグ付け
 
+<p align="center">
+  <img src="docs/screens/library.jpg" width="100%" alt="資料庫のグリッド表示"><br>
+  <sub>資料庫：社員が作った PPT・Web ページ・音声と自分の Obsidian ノートを一か所に。種類・社員・フォルダで絞り込み</sub>
+</p>
+
+<p align="center">
+  <img src="docs/screens/delivery.jpg" width="47%" alt="会話の納品リスト">
+  <img src="docs/screens/xhs-preview.jpg" width="36%" alt="小紅書プレビュー"><br>
+  <sub>左：会話に出る納品リスト。クリックでプレビュー。右：Markdown ノートの小紅書プレビュー（デモデータ）</sub>
+</p>
+
 <a id="agents"></a>
 ## 🤝 対応エージェント：Grok Bot、Claude Code、Codex、ZCode、WorkBuddy、Hermes、Qoder
 

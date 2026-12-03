@@ -111,6 +111,17 @@ Grok Bot 官方下架了群聊，BotOffice 把群聊搬進了自己家：在「�
 - **自己的資料夾也能放進來**：例如 Obsidian 倉庫，寫好的文案在 BotOffice 裡就能看、能改
 - **看完接著派活**：一鍵轉給另一位員工，或者多選後打包匯出、收藏、加標籤
 
+<p align="center">
+  <img src="docs/screens/library.jpg" width="100%" alt="資料庫網格檢視"><br>
+  <sub>資料庫：員工做的 PPT、網頁、音訊和你的 Obsidian 筆記都在一處，依類型、員工、資料夾篩選</sub>
+</p>
+
+<p align="center">
+  <img src="docs/screens/delivery.jpg" width="47%" alt="對話裡的交付清單">
+  <img src="docs/screens/xhs-preview.jpg" width="36%" alt="小紅書預覽"><br>
+  <sub>左：對話裡的交付清單，點一下就能預覽；右：Markdown 筆記的小紅書預覽（示範資料）</sub>
+</p>
+
 <a id="agents"></a>
 ## 🤝 支援的 Agent：Grok Bot、Claude Code、Codex、ZCode、WorkBuddy、Hermes、Qoder
 
