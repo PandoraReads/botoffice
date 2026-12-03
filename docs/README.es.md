@@ -20,7 +20,7 @@
   <sub>Demostración: relevo Claude Code → Codex → Grok Bot en un chat de grupo; el último relevo espera tu revisión (datos de demostración)</sub>
 </p>
 
-> 🆕 **Novedades · v2.2.2**: 🧑‍💻 **empleados CLI de 10 herramientas** — llegan Cursor CLI, GitHub Copilot CLI, OpenCode, Qwen Code, Kimi Code y MiniMax Code, y Gemini CLI se sustituye por su sucesor, Antigravity CLI; los empleados de cada herramienta llevan su propio sombrero; ⚙️ Ajustes rediseñados con un plano donde arrastras a los empleados a cada sala. Desde la v2.2 puedes crear empleados CLI dentro de BotOffice, con panel de chat completo y notas adhesivas fijadas. [Todas las versiones →](https://github.com/PandoraReads/botoffice/releases)
+> 🆕 **Novedades · v2.3.1**: 🍎 **la app de Mac ya está firmada y notarizada por Apple**, así que se abre con doble clic y sin el aviso de «dañada»; 🧭 la primera vez que abres la oficina, una **visita guiada** te enseña cada botón y cada rincón; 📦 desde la v2.3 puedes previsualizar las presentaciones, documentos, páginas web y audios de tus empleados dentro de BotOffice, y la estantería abre la **Biblioteca**, con edición de Markdown y vista previa al estilo Xiaohongshu (RED). [Todas las versiones →](https://github.com/PandoraReads/botoffice/releases)
 >
 > **7 tipos de empleados de IA compatibles**: <picture><source media="(prefers-color-scheme: dark)" srcset="logos/grok-on-dark.svg"><img src="logos/grok.svg" height="16" alt=""></picture> **Grok Bot** · <img src="logos/codex.svg" height="16" alt=""> **OpenAI Codex** · <img src="logos/claude.svg" height="16" alt=""> **Claude Code** · <img src="logos/zcode.svg" height="16" alt=""> **Zhipu ZCode** · 🐱 **Tencent WorkBuddy** · <img src="logos/hermes.png" height="16" alt=""> **Hermes Agent** · 🧭 **Qoder**. Además, 10 herramientas de línea de comandos con las que puedes crear [empleados CLI](#cli).
 > Conecta los que uses: empleados de distintas herramientas comparten la misma oficina, con estado, mensajes y tablero de tareas en una sola pantalla. [Ver qué se admite →](#agents)
@@ -101,6 +101,17 @@ Hasta ahora todos los empleados se *importaban*: empezabas conversaciones en cad
 </p>
 
 > Antes de empezar, instala la herramienta de línea de comandos correspondiente en este ordenador e inicia sesión una vez. ZCode usa la herramienta de línea de comandos incluida en la app de escritorio de ZCode; la primera vez que le encargues algo, pulsa «🔑 Iniciar sesión en ZCode CLI» y autorízalo en el navegador (no afecta a la sesión de la app de escritorio).
+
+<a id="library"></a>
+## 📚 Vista previa de entregas y Biblioteca: el trabajo de tus empleados sin salir de la oficina
+
+Cuando un empleado crea o modifica archivos, el chat muestra una **lista de entregas**: qué es nuevo, qué cambió y cuántas líneas, y cada archivo se abre con un clic. Se acabó rebuscar en carpetas.
+
+- **Vista previa de casi todo**: PPT, Word, Excel, páginas web (ancho de móvil, ver código), audio (forma de onda, velocidad, subtítulos del mismo nombre sincronizados), vídeo, imágenes, PDF, CSV y código (solo los cambios, si quieres)
+- **Escribe Markdown ahí mismo**: modos Lectura, Edición y Código con guardado automático; entiende los avisos, los [[enlaces internos]], las inserciones, las listas de tareas y las etiquetas de Obsidian; la **vista previa Xiaohongshu (RED)** maqueta la nota como en un móvil y avisa si el título o el texto se pasan de largo
+- **La estantería abre la Biblioteca**: todo lo que han hecho tus empleados en un solo sitio, con un contador de novedades. Filtra por tipo, empleado, origen, carpeta y fecha, o ve a Nuevo hoy, Sin ver, Cambiado hace poco y Favoritos; vistas de cuadrícula, lista y línea de tiempo; la búsqueda llega al texto dentro de Word, PPT y Excel
+- **Añade tus propias carpetas**: por ejemplo una bóveda de Obsidian, para leer y editar tus borradores dentro de BotOffice
+- **Sigue repartiendo trabajo**: pasa un archivo a otro empleado con un clic, o selecciona varios para exportarlos juntos, marcarlos como favoritos o etiquetarlos
 
 <a id="agents"></a>
 ## 🤝 Agentes compatibles: Grok Bot, Claude Code, Codex, ZCode, WorkBuddy, Hermes, Qoder
@@ -326,14 +337,8 @@ BotOffice se ejecuta en tu equipo y **lee** los registros locales de Grok Bot, C
 
 **Antes de empezar**: instala en este equipo al menos una fuente de empleados de IA —Grok Bot, OpenAI Codex, Claude Code, Zhipu ZCode, Tencent WorkBuddy, Hermes Agent o Qoder (puedes combinar varias)— y chatea con ella al menos una vez. BotOffice no necesita Node.js ni herramientas de desarrollo.
 
-> [!WARNING]
-> **¿Tu Mac dice que «BotOffice» está dañado y no se puede abrir?**
->
-> **Lo más fácil: usa la Opción 1 de abajo y deja que tu Agent lo instale.** Comprueba primero la suma SHA256 y solo entonces lo resuelve, así que la app se abre a la primera. ¿Te pasó instalándolo tú? El archivo no está roto: macOS bloquea una app que aún no tiene firma de Apple. Después de arrastrar BotOffice a Aplicaciones, abre Terminal, pega esta línea, pulsa Intro y luego en Aplicaciones haz **clic derecho en BotOffice → Abrir**:
->
-> ```bash
-> xattr -cr /Applications/BotOffice.app
-> ```
+> [!TIP]
+> **La app de Mac está firmada y notarizada por Apple (desde la v2.3.1)**: ábrela con doble clic. Ya no aparece «está dañada y no se puede abrir» ni «desarrollador no identificado», y no hace falta usar la Terminal.
 
 ### Opción 1: que tu Agent lo instale (recomendado)
 
@@ -348,7 +353,7 @@ Instala BotOffice en este equipo (una app de escritorio con una oficina 3D para 
    Si todavía no hay instalador en esa página, detente y avísame. No lo busques en ningún otro sitio.
 2. Tras descargarlo, comprueba el archivo con SHA256.txt de la misma página. Si no coincide, borra el archivo y avísame.
 3. Instala: en macOS, copia BotOffice.app a Aplicaciones; en Windows, ejecuta setup.exe con las opciones por defecto.
-4. Abre BotOffice. Si macOS dice que está dañado y no se puede abrir: solo si la suma de verificación del paso 2 coincidió, ejecuta `xattr -cr /Applications/BotOffice.app` para quitar la marca de cuarentena de la descarga. Aplícalo solo a BotOffice; no desactives la seguridad del sistema. Si dice que no puede verificar al desarrollador o Windows SmartScreen lo bloquea, dime dónde hacer clic y déjame confirmarlo a mí.
+4. Abre BotOffice. Desde la v2.3.1 la app de Mac está notarizada por Apple y se abre directamente; si el sistema aún la bloquea, dime el mensaje exacto y lo confirmaré yo. No desactives la seguridad del sistema. Si Windows SmartScreen la bloquea, dime dónde hacer clic y lo confirmaré yo.
 5. Pregúntame antes de activar el inicio automático o abrir el acceso a otros dispositivos.
 6. Cuando termines, dime el siguiente paso: engranaje arriba a la derecha → Ajustes → Oficina → Importar.
 ```
@@ -359,7 +364,7 @@ Instala BotOffice en este equipo (una app de escritorio con una oficina 3D para 
 
 1. Abre [Releases](https://github.com/PandoraReads/botoffice/releases/latest) y descarga `BotOffice-<versión>-mac-arm64.dmg` (Apple Silicon: M1/M2/M3/M4) o `BotOffice-<versión>-mac-x64.dmg` (Intel). ¿No sabes cuál? Haz clic en  → Acerca de este Mac y mira «Chip».
 2. Haz doble clic en el `.dmg` y arrastra **BotOffice** a Aplicaciones.
-3. Primera vez: en Aplicaciones, haz **clic derecho** en BotOffice → Abrir → Abrir. Si macOS sigue sin abrirlo, ve a Ajustes del Sistema → Privacidad y seguridad y pulsa «Abrir igualmente» abajo. Después, basta con hacer doble clic. **Si dice que la app está dañada, sigue el aviso ⚠️ de arriba.**
+3. Haz doble clic en BotOffice para abrirla. Desde la v2.3.1 la app de Mac está firmada y notarizada por Apple, así que no aparece el aviso de «dañada» ni de «desarrollador no identificado».
 
 **Windows (Windows 10 o posterior)**
 
@@ -384,11 +389,12 @@ Instala BotOffice en este equipo (una app de escritorio con una oficina 3D para 
 
 ## Preguntas frecuentes
 
-<details open><summary><b>⚠️ Mi Mac dice que BotOffice está dañado y no se puede abrir</b></summary><p><b>👍 Lo más fácil: deja que tu Agent lo instale.</b> Envía el prompt de la Opción 1 a tu propio Agent (Grok Bot, Hermes, Claude Code o Codex). Comprueba el paquete con <code>SHA256.txt</code> y solo entonces quita la marca de cuarentena de macOS.<br><b>¿Lo instalas tú?</b> El archivo no está roto; macOS bloquea una app que aún no tiene firma de Apple. Arrastra BotOffice a Aplicaciones, abre Terminal, pega <code>xattr -cr /Applications/BotOffice.app</code> y pulsa Intro. Luego haz clic derecho en BotOffice → Abrir y pulsa Abrir. ¿Sigue sin abrir? Descárgala de nuevo y compruébala con <code>SHA256.txt</code> en la página de Releases.</p></details>
+<details><summary><b>Mac dice que BotOffice está dañada y no se puede abrir. ¿Qué hago?</b></summary><p>Desde la v2.3.1 la app de Mac está firmada y notarizada por Apple: descarga la última versión y ábrela con doble clic. ¿Sigues en una versión anterior? El archivo no está roto; macOS bloquea la versión antigua sin firmar. Actualiza en Ajustes → Acerca de → Buscar actualizaciones. Si prefieres no actualizar todavía, arrastra BotOffice a Aplicaciones, ejecuta <code>xattr -cr /Applications/BotOffice.app</code> en la Terminal y luego clic derecho → Abrir.</p></details>
 <details><summary><b>¿Necesito saber programar?</b></summary><p>No. Instalar, importar y organizar son unos pocos clics en la app.</p></details>
 <details><summary><b>¿BotOffice es gratis?</b></summary><p>La app es gratis y el estilo <b>Oficina</b> es tuyo para siempre. Los temas, las ampliaciones y las ventajas de membresía son de pago; consulta los <a href="https://botoffice.ai/pricing">planes</a>.</p></details>
 <details><summary><b>¿Qué empleados de IA admite?</b></summary><p>Grok Bot, OpenAI Codex, Claude Code, Zhipu ZCode, Tencent WorkBuddy, Hermes Agent y Qoder. Codex, Claude Code, ZCode, WorkBuddy y Qoder crean un empleado por carpeta de proyecto; Grok Bot muestra además chats de grupo y cuota, y Hermes su tablero de tareas integrado y el uso de tokens. Empleados de distintas fuentes pueden compartir oficina. Los chats normales y Cowork de la app de escritorio de Claude, y el QBot de Qoder, están en la nube y no se pueden leer. Además, Codex, Claude Code, Cursor CLI, GitHub Copilot CLI y otras 6 herramientas se pueden crear directamente en BotOffice como empleados CLI.</p></details>
 <details><summary><b>¿En qué se diferencian los empleados CLI de los importados?</b></summary><p>Los importados son conversaciones que ya empezaste en cada herramienta; BotOffice lee los registros que dejan en tu ordenador. Los empleados CLI los creas en BotOffice: eliges una herramienta de línea de comandos (Codex, Claude Code, Cursor CLI, GitHub Copilot CLI y otras 6) y una carpeta de trabajo, y cuando les encargas algo BotOffice abre esa herramienta en tu ordenador. El avance, las respuestas y el botón para detener están en el panel de chat, y una misma herramienta puede dar vida a varios empleados con papeles distintos. <a href="#cli">Sobre los empleados CLI →</a></p></details>
+<details><summary><b>¿Puedo ver dentro de BotOffice las presentaciones y documentos que hacen mis empleados?</b></summary><p>Sí. Los archivos que un empleado crea o modifica aparecen en el chat como una lista de entregas, y PPT, Word, Excel, páginas web, audio, vídeo y código se previsualizan ahí mismo; el Markdown se puede editar directamente. Haz clic en la estantería de la oficina para abrir la Biblioteca, que reúne el trabajo de todos los empleados con filtros y búsqueda, y puedes añadir tus propias carpetas (por ejemplo, una bóveda de Obsidian). <a href="#library">Ver la vista previa y la Biblioteca →</a></p></details>
 <details><summary><b>¿Un empleado CLI puede estropear mis archivos?</b></summary><p>Al crearlo eliges un permiso, y por defecto es solo lectura: lee archivos, busca información y responde, pero no cambia nada. «Editar la carpeta de trabajo» solo puede leer, escribir y ejecutar comandos dentro de la carpeta que elegiste; «Acceso total» hay que confirmarlo dos veces en este ordenador. Puedes cambiar el permiso en Ajustes cuando quieras y detener cualquier tarea mientras se ejecuta.</p></details>
 <details><summary><b>He cambiado de ordenador. ¿Sigo teniendo mis temas?</b></summary><p>Sí. Los temas van con tu cuenta; inicia sesión en el nuevo ordenador y se descargarán de nuevo.</p></details>
 <details><summary><b>¿El buzón no responde o dice que la carta no llegó?</b></summary><p>Pulsa el ⚙ de la esquina superior derecha de la tarjeta del buzón y comprueba que aparece <b>Set up</b> en verde. Si la tarjeta dice que la clave caducó, pide a tu Líder la URL y la clave más recientes y vuelve a introducirlas; si dice que no puede conectar, revisa tu red y pulsa <b>Retry</b>.</p></details>
@@ -427,4 +433,4 @@ BotOffice es software de código cerrado y descarga gratuita. Este repositorio s
   <sub>© Chengdu Duoyuan Culture Communication Co., Ltd.</sub>
 </p>
 
-<sub>Última actualización: 2026-12-02 · v2.2.2</sub>
+<sub>Última actualización: 2026-12-03 · v2.3.1</sub>

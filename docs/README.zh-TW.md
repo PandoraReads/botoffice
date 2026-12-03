@@ -20,7 +20,7 @@
   <sub>示範：Claude Code → Codex → Grok Bot 在同一個群裡接力，最後一棒停下來等你審核（示範資料）</sub>
 </p>
 
-> 🆕 **最近更新 · v2.2.2**：🧑‍💻 **CLI 員工擴到 10 家**——新加 Cursor CLI、GitHub Copilot CLI、OpenCode、Qwen Code、Kimi Code、MiniMax Code，Gemini CLI 換成它的接班人 Antigravity CLI，每家員工都戴自己的頭飾；⚙️ 系統設定改版，在平面圖上把員工拖進房間。v2.2 起能在 BotOffice 裡直接新建 CLI 員工，還有對話面板和便利貼置頂。[查看全部更新 →](https://github.com/PandoraReads/botoffice/releases)
+> 🆕 **最近更新 · v2.3.1**：🍎 **Mac 版通過了蘋果簽章和公證**，下載後雙擊就能打開，不再提示「已損毀」；🧭 第一次進辦公室有**新手導覽**，一步步認識每個按鈕和角落；📦 v2.3 起員工做的 PPT、文件、網頁、音訊都能在 BotOffice 裡直接預覽，點書架進**資料庫**，Markdown 能直接編輯、附小紅書預覽。[查看全部更新 →](https://github.com/PandoraReads/botoffice/releases)
 >
 > **支援 7 種 AI 員工來源**：<picture><source media="(prefers-color-scheme: dark)" srcset="logos/grok-on-dark.svg"><img src="logos/grok.svg" height="16" alt=""></picture> **Grok Bot** · <img src="logos/codex.svg" height="16" alt=""> **OpenAI Codex** · <img src="logos/claude.svg" height="16" alt=""> **Claude Code** · <img src="logos/zcode.svg" height="16" alt=""> **智譜 ZCode** · 🐱 **騰訊 WorkBuddy** · <img src="logos/hermes.png" height="16" alt=""> **Hermes Agent** · 🧭 **Qoder**。另有 10 家命令列可以直接新建成 [CLI 員工](#cli)。
 > 裝了哪個就接哪個，不同來源的員工可以坐在同一間辦公室，狀態、訊息、任務看板一屏看完。[看看都支援什麼 →](#agents)
@@ -99,6 +99,17 @@ Grok Bot 官方下架了群聊，BotOffice 把群聊搬進了自己家：在「�
 </p>
 
 > 使用前，在這台電腦上裝好對應的命令列並登入一次。ZCode 用的是 ZCode 桌面版內建的命令列，第一次派活時點「🔑 登入 ZCode 命令列」，在瀏覽器裡授權一下就好（不影響桌面版的登入）。
+
+<a id="library"></a>
+## 📚 成果預覽與資料庫：員工做的東西，不用切出去看
+
+員工新建或改了檔案，對話裡會出一張**交付清單**：哪些是新建的、哪些改過、改了多少行，點開就能看，不用再去資料夾裡翻。
+
+- **什麼都能預覽**：PPT、Word、Excel、網頁（可切手機寬度、看原始碼）、音訊（波形、倍速，同名字幕跟著走）、影片、圖片、PDF、CSV、程式碼（可以只看改動）
+- **Markdown 直接寫**：閱讀、編輯、原始碼三種模式，自動儲存；認得 Obsidian 的標註區塊、[[雙向連結]]、嵌入、任務清單和標籤；**小紅書預覽**照手機樣子排版，標題、內文字數超了會標出來
+- **點書架進資料庫**：所有員工做過的東西收在一處，書架上標著新增數量。依類型、員工、來源、資料夾、時間篩選，有「今天新增」「還沒看過」「最近改過」「收藏」；網格、清單、時間軸三種看法；搜尋能搜到 Word、PPT、Excel 裡面的文字
+- **自己的資料夾也能放進來**：例如 Obsidian 倉庫，寫好的文案在 BotOffice 裡就能看、能改
+- **看完接著派活**：一鍵轉給另一位員工，或者多選後打包匯出、收藏、加標籤
 
 <a id="agents"></a>
 ## 🤝 支援的 Agent：Grok Bot、Claude Code、Codex、ZCode、WorkBuddy、Hermes、Qoder
@@ -324,14 +335,8 @@ BotOffice 在你本機執行，**讀取**你電腦上 Grok Bot、Codex、Claude 
 
 **安裝前**：這台電腦上至少裝好一個 AI 員工的來源：Grok Bot、OpenAI Codex、Claude Code、智譜 ZCode、騰訊 WorkBuddy、Hermes Agent 或 Qoder（裝幾個都行），並且用它聊過至少一次。BotOffice 不需要另外裝 Node.js 或任何開發工具。
 
-> [!WARNING]
-> **Mac 開啟時提示「“BotOffice”已損毀，無法打開」？**
->
-> **推薦用下面的「方式一」讓 Agent 幫你裝**：它會先核對 SHA256 校驗值，對得上才替你處理這個提示，裝好直接能打開。自己裝遇到了也不用慌：檔案沒壞，是 macOS 攔下了還沒做 Apple 簽名的 App。把 BotOffice 拖進「應用程式」後，打開「終端機」，貼上下面這行按 Enter，再在「應用程式」裡**右鍵 BotOffice → 打開**：
->
-> ```bash
-> xattr -cr /Applications/BotOffice.app
-> ```
+> [!TIP]
+> **Mac 版已通過蘋果簽章和公證（v2.3.1 起）**：下載後雙擊就能打開，不會再提示「已損毀，無法打開」或「無法驗證開發者」，也不用在終端機裡輸入指令。
 
 ### 方式一：讓你的 Agent 幫你裝（推薦）
 
@@ -346,7 +351,7 @@ BotOffice 在你本機執行，**讀取**你電腦上 Grok Bot、Codex、Claude 
    如果頁面上還沒有安裝包，就停下來告訴我，不要去別的地方找。
 2. 下載後，用同一頁的 SHA256.txt 核對校驗值；對不上就刪掉檔案並告訴我。
 3. 安裝：macOS 把 BotOffice.app 拷進「應用程式」；Windows 執行 setup.exe，按預設選項裝完。
-4. 開啟 BotOffice。macOS 提示「已損毀，無法打開」時：只有第 2 步校驗值對得上，才執行 `xattr -cr /Applications/BotOffice.app` 移除下載隔離標記；只處理 BotOffice，不要關掉系統整體的安全設定。如果提示「無法驗證開發者」或 Windows SmartScreen 攔截，告訴我該點哪裡，由我自己確認。
+4. 打開 BotOffice。v2.3.1 起 Mac 版已通過蘋果公證，可以直接打開；如果仍然被系統攔下，告訴我提示的原文，由我自己確認，不要關掉系統的安全設定。Windows 如果被 SmartScreen 攔截，告訴我該點哪裡，由我自己確認。
 5. 開機自啟、對外開放訪問這類設定，先問我再動。
 6. 裝好後告訴我下一步：在辦公室右上角齒輪 → 設定 → 辦公室 → 一鍵匯入。
 ```
@@ -357,7 +362,7 @@ BotOffice 在你本機執行，**讀取**你電腦上 Grok Bot、Codex、Claude 
 
 1. 開啟 [Releases](https://github.com/PandoraReads/botoffice/releases/latest)，下載 `BotOffice-<版本>-mac-arm64.dmg`（Apple 晶片：M1 / M2 / M3 / M4）或 `BotOffice-<版本>-mac-x64.dmg`（Intel 晶片）。不確定是哪種？點螢幕左上角  → 關於本機，看「晶片」那一行。
 2. 雙擊 `.dmg`，把 **BotOffice** 拖進「應用程式」資料夾。
-3. 第一次開啟：在「應用程式」裡**右鍵** BotOffice → 開啟 → 再點「開啟」。如果提示無法開啟，去「系統設定 → 隱私與安全性」，在頁面下方點「仍要開啟」。之後雙擊就能直接開啟。 **如果提示「已損毀，無法打開」，按上面 ⚠️ 的方法處理。**
+3. 雙擊打開 BotOffice 就行。v2.3.1 起 Mac 版已通過蘋果簽章和公證，不會再提示「已損毀」或「無法驗證開發者」。
 
 **Windows（Windows 10 及以上）**
 
@@ -382,11 +387,12 @@ BotOffice 在你本機執行，**讀取**你電腦上 Grok Bot、Codex、Claude 
 
 ## 常見問題
 
-<details open><summary><b>⚠️ Mac 開啟時提示「已損毀，無法打開」怎麼辦？</b></summary><p><b>👍 推薦讓 Agent 幫你裝</b>：把上面「方式一」的提示詞發給你自己的 Agent（Grok Bot、Hermes、Claude Code、Codex 都行），它會先用 <code>SHA256.txt</code> 核對安裝包，對得上才替你移除 macOS 的下載隔離標記。<br><b>自己裝遇到了？</b>不是檔案壞了，是 macOS 攔下了還沒做 Apple 簽名的 App。先把 BotOffice 拖進「應用程式」，打開「終端機」，貼上 <code>xattr -cr /Applications/BotOffice.app</code> 按 Enter；再在「應用程式」裡右鍵 BotOffice → 打開，點「打開」。還不行就重新下載一次，用 Releases 頁面的 <code>SHA256.txt</code> 核對檔案是否完整。</p></details>
+<details><summary><b>Mac 打開時提示「已損毀，無法打開」怎麼辦？</b></summary><p>v2.3.1 起 Mac 版已通過蘋果簽章和公證，下載最新版雙擊就能打開。還在用更早的版本遇到這個提示：檔案沒壞，是 macOS 攔下了沒簽章的舊版。在「設定 → 關於 → 檢查更新」裡升級到最新版即可；暫時不想升級，就把 BotOffice 拖進「應用程式」後在終端機執行 <code>xattr -cr /Applications/BotOffice.app</code>，再按右鍵 → 打開。</p></details>
 <details><summary><b>需要會寫程式碼嗎？</b></summary><p>不需要。安裝、匯入、佈置都在介面裡點幾下完成。</p></details>
 <details><summary><b>BotOffice 收費嗎？</b></summary><p>本體免費，預設裝修「辦公室」永久可用。付費的是裝修主題、擴容和會員權益，詳見 <a href="https://botoffice.ai/pricing">會員方案</a>。</p></details>
 <details><summary><b>支援哪些 AI 員工？</b></summary><p>Grok Bot、OpenAI Codex、Claude Code、智譜 ZCode、騰訊 WorkBuddy、Hermes Agent、Qoder。Codex、Claude Code、ZCode、WorkBuddy、Qoder 按專案資料夾分員工；Grok Bot 還能看群聊和額度，Hermes 還能看內建的任務看板和 token 用量。不同來源的員工可以坐在同一間辦公室。Claude 桌面版裡的一般聊天和 Cowork、Qoder 的 QBot 都在雲端，讀不到。另外，Codex、Claude Code、Cursor CLI、GitHub Copilot CLI 等 10 家命令列還能在 BotOffice 裡直接新建成 CLI 員工。</p></details>
 <details><summary><b>CLI 員工和匯入的員工有什麼不同？</b></summary><p>匯入的員工是你已經在各家工具裡開好的對話，BotOffice 讀它們留在電腦上的紀錄。CLI 員工是你在 BotOffice 裡新建的：選好命令列（Codex、Claude Code、Cursor CLI、GitHub Copilot CLI 等 10 家）和工作資料夾，派活後 BotOffice 在本機啟動這個命令列去做，進度、回覆和停止都在對話面板裡。同一個工具可以開好幾位不同角色的員工。 <a href="#cli">看 CLI 員工 →</a></p></details>
+<details><summary><b>員工做出來的 PPT、文件能在 BotOffice 裡看嗎？</b></summary><p>能。員工新建或改過的檔案會在對話裡列成一張交付清單，PPT、Word、Excel、網頁、音訊、影片、程式碼都能直接預覽，Markdown 還能直接編輯。點辦公室裡的書架進資料庫，所有員工的成果都在那裡，可以篩選、搜尋，也能把你自己的資料夾（例如 Obsidian 倉庫）加進來。 <a href="#library">看成果預覽與資料庫 →</a></p></details>
 <details><summary><b>CLI 員工會亂改我的檔案嗎？</b></summary><p>新建時要選權限，預設是「唯讀」：只讀檔案、查資料、回答問題，不改任何東西。「可改工作資料夾」只能在你選的那個資料夾裡讀寫和跑指令；「完全放開」要在這台電腦上二次確認才能打開。權限之後隨時能在設定裡改，正在做的活也能隨時停止。</p></details>
 <details><summary><b>換電腦了，買過的裝修還在嗎？</b></summary><p>在。裝修跟著賬號走，在新電腦上登入同一個賬號就會自動重新下載。</p></details>
 <details><summary><b>郵筒點了沒反應 / 顯示沒送出去？</b></summary><p>先點郵筒右上角的 ⚙，看是不是綠色「已設定」。如果卡片裡提示金鑰失效，讓總管把最新的 Webhook 網址和金鑰發給你，重新填一次；如果提示連不上，檢查網路後點「重試」。</p></details>
@@ -425,4 +431,4 @@ BotOffice 是免費下載的閉源軟體。本倉庫只發布安裝包、更新�
   <sub>© 成都哆元文化传播有限公司</sub>
 </p>
 
-<sub>最後更新：2026-12-02 · v2.2.2</sub>
+<sub>最後更新：2026-12-03 · v2.3.1</sub>

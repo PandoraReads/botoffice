@@ -20,7 +20,7 @@
   <sub>デモ：Claude Code → Codex → Grok Bot が同じグループでリレーし、最後のバトンはあなたの確認待ち（デモデータ）</sub>
 </p>
 
-> 🆕 **最新アップデート · v2.2.2**：🧑‍💻 **CLI 社員が 10 種類に**——Cursor CLI、GitHub Copilot CLI、OpenCode、Qwen Code、Kimi Code、MiniMax Code を追加し、Gemini CLI は後継の Antigravity CLI に置き換えました。社員はツールごとに専用の帽子をかぶります。⚙️ 設定画面を一新し、間取り図の上で社員を部屋へドラッグできます。v2.2 からは BotOffice の中で CLI 社員を直接作成でき、会話パネルや付箋のピン留めもあります。[すべてのリリース →](https://github.com/PandoraReads/botoffice/releases)
+> 🆕 **最新アップデート · v2.3.1**：🍎 **Mac 版が Apple の署名と公証を取得**し、ダウンロード後ダブルクリックで開けるようになりました。「壊れている」の警告はもう出ません。🧭 初めてオフィスを開くと**ガイドツアー**がボタンや場所を一つずつ案内します。📦 v2.3 からは社員が作った PPT・文書・Web ページ・音声を BotOffice の中でプレビューでき、本棚から**資料庫**へ。Markdown の編集や小紅書（RED）プレビューもあります。[すべてのリリース →](https://github.com/PandoraReads/botoffice/releases)
 >
 > **対応する AI 社員は 7 種類**：<picture><source media="(prefers-color-scheme: dark)" srcset="logos/grok-on-dark.svg"><img src="logos/grok.svg" height="16" alt=""></picture> **Grok Bot** · <img src="logos/codex.svg" height="16" alt=""> **OpenAI Codex** · <img src="logos/claude.svg" height="16" alt=""> **Claude Code** · <img src="logos/zcode.svg" height="16" alt=""> **Zhipu ZCode** · 🐱 **Tencent WorkBuddy** · <img src="logos/hermes.png" height="16" alt=""> **Hermes Agent** · 🧭 **Qoder**。さらに 10 種類のコマンドラインから [CLI 社員](#cli)を直接作成できます。
 > 使っているものをつなぐだけ。違うツールの社員も同じオフィスに座れて、状態・メッセージ・タスクボードがひとつの画面で見られます。[対応内容を見る →](#agents)
@@ -101,6 +101,17 @@ Grok Bot のグループチャットが終了したので、BotOffice がグル�
 </p>
 
 > 使う前に、対応するコマンドラインをこの PC にインストールして一度ログインしておいてください。ZCode は ZCode デスクトップ版に同梱のコマンドラインを使います。初めて仕事を頼むときに「🔑 ZCode コマンドラインにログイン」を押し、ブラウザで許可すれば完了です（デスクトップ版のログインには影響しません）。
+
+<a id="library"></a>
+## 📚 成果プレビューと資料庫：社員の仕事を、オフィスから出ずに確認
+
+社員がファイルを新規作成・編集すると、会話に**納品リスト**が出ます。新規か変更か、何行変わったかが分かり、クリックひとつでプレビュー。フォルダを探し回る必要はもうありません。
+
+- **ほぼ何でもプレビュー**：PPT、Word、Excel、Web ページ（スマホ幅表示・ソース表示）、音声（波形・再生速度、同名の字幕が連動）、動画、画像、PDF、CSV、コード（変更部分だけの表示も）
+- **Markdown をその場で書く**：閲覧・編集・ソースの 3 モード、自動保存。Obsidian のコールアウト、[[内部リンク]]、埋め込み、タスクリスト、タグに対応。**小紅書（RED）プレビュー**はスマホの見た目でレイアウトし、タイトルや本文の文字数オーバーを知らせます
+- **本棚から資料庫へ**：社員が作ったものを一か所に集め、本棚には新着数のバッジ。種類・社員・ソース・フォルダ・日付で絞り込み、「今日の新着」「未確認」「最近の変更」「お気に入り」も。グリッド・リスト・タイムラインの 3 表示。検索は Word・PPT・Excel の中の文字まで届きます
+- **自分のフォルダも追加**：たとえば Obsidian の保管庫を入れれば、下書きを BotOffice の中で読んで直せます
+- **そのまま次の仕事へ**：ワンクリックで別の社員に渡したり、複数選んでまとめてエクスポート・お気に入り・タグ付け
 
 <a id="agents"></a>
 ## 🤝 対応エージェント：Grok Bot、Claude Code、Codex、ZCode、WorkBuddy、Hermes、Qoder
@@ -326,14 +337,8 @@ BotOffice はあなたのパソコン上で動き、Grok Bot・Codex・Claude Co
 
 **インストール前に**：このパソコンに AI 社員の出どころを少なくとも一つ入れてください。Grok Bot・OpenAI Codex・Claude Code・Zhipu ZCode・Tencent WorkBuddy・Hermes Agent・Qoder のどれでも（いくつでも）OK で、一度は会話しておいてください。Node.js などの開発ツールは不要です。
 
-> [!WARNING]
-> **Mac で「“BotOffice”は壊れているため開けません」と表示される？**
->
-> **おすすめは下の「方法 1」で Agent に任せること**：SHA256 チェックサムを確認してから対処してくれるので、そのまま開けます。自分で入れてこの表示が出た場合は：ファイルは壊れていません。まだ Apple の署名がないアプリを macOS が止めています。BotOffice を「アプリケーション」に入れたあと「ターミナル」を開き、次の 1 行を貼り付けて Return を押し、「アプリケーション」で **BotOffice を右クリック → 開く** を選んでください：
->
-> ```bash
-> xattr -cr /Applications/BotOffice.app
-> ```
+> [!TIP]
+> **Mac 版は Apple の署名と公証を取得済み（v2.3.1 から）**：ダブルクリックで開けます。「壊れているため開けません」「開発元を確認できません」は表示されず、ターミナルでのコマンドも不要です。
 
 ### 方法 1：Agent にインストールしてもらう（おすすめ）
 
@@ -348,7 +353,7 @@ BotOffice はあなたのパソコン上で動き、Grok Bot・Codex・Claude Co
    ページにまだインストーラーがなければ、そこで止めて私に教えてください。ほかの場所で探さないでください。
 2. ダウンロード後、同じページの SHA256.txt でチェックサムを確認し、一致しなければファイルを削除して教えてください。
 3. インストール：macOS は BotOffice.app を「アプリケーション」にコピー、Windows は setup.exe を既定の設定で実行。
-4. BotOffice を開いてください。macOS で「壊れているため開けません」と出たら、手順 2 のチェックサムが一致した場合に限り `xattr -cr /Applications/BotOffice.app` を実行してダウンロードの隔離フラグを外してください。対象は BotOffice だけにして、システム全体のセキュリティ設定は切らないでください。「開発元を検証できません」や Windows の SmartScreen の警告が出たら、どこを押せばいいか教えてください。確認は私がします。
+4. BotOffice を開いてください。v2.3.1 から Mac 版は Apple の公証済みなのでそのまま開けます。それでもシステムに止められたら、表示されたメッセージをそのまま教えてください。確認は私が自分で行います。システムのセキュリティ設定は無効にしないでください。Windows の SmartScreen に止められたら、どこをクリックすればよいか教えてください。
 5. ログイン時の自動起動や外部からのアクセス許可は、設定する前に私に確認してください。
 6. 終わったら次の手順を教えてください：右上の歯車 → 設定 → オフィス → 取り込み。
 ```
@@ -359,7 +364,7 @@ BotOffice はあなたのパソコン上で動き、Grok Bot・Codex・Claude Co
 
 1. [Releases](https://github.com/PandoraReads/botoffice/releases/latest) を開き、`BotOffice-<バージョン>-mac-arm64.dmg`（Apple シリコン：M1/M2/M3/M4）または `BotOffice-<バージョン>-mac-x64.dmg`（Intel）をダウンロード。どちらかわからない場合は、 → この Mac について の「チップ」を確認してください。
 2. `.dmg` をダブルクリックし、**BotOffice** を「アプリケーション」フォルダへドラッグ。
-3. 初回起動：「アプリケーション」で BotOffice を**右クリック** → 開く → 開く。それでも開けない場合は、システム設定 → プライバシーとセキュリティ の下にある「このまま開く」をクリック。次回からはダブルクリックで開けます。 **「壊れているため開けません」と出たら、上の ⚠️ の方法で解決できます。**
+3. BotOffice をダブルクリックして開くだけです。v2.3.1 から Mac 版は Apple の署名と公証を取得しているので、「壊れている」「開発元を確認できません」は表示されません。
 
 **Windows（Windows 10 以降）**
 
@@ -384,11 +389,12 @@ BotOffice はあなたのパソコン上で動き、Grok Bot・Codex・Claude Co
 
 ## よくある質問
 
-<details open><summary><b>⚠️ Mac で「壊れているため開けません」と出たら？</b></summary><p><b>👍 おすすめは Agent に任せること</b>：上の「方法 1」のプロンプトを自分の Agent（Grok Bot・Hermes・Claude Code・Codex）に送れば、<code>SHA256.txt</code> で確認してから macOS のダウンロード隔離フラグを外してくれます。<br><b>自分で入れた場合は？</b>ファイルは壊れていません。まだ Apple の署名がないアプリを macOS が止めています。BotOffice を「アプリケーション」に入れ、「ターミナル」で <code>xattr -cr /Applications/BotOffice.app</code> を実行してから、BotOffice を右クリック → 開く → 「開く」を押してください。それでも開けないときは、もう一度ダウンロードして Releases ページの <code>SHA256.txt</code> で確認してください。</p></details>
+<details><summary><b>Mac で「壊れているため開けません」と出たら？</b></summary><p>v2.3.1 から Mac 版は Apple の署名と公証を取得しています。最新版をダウンロードすればダブルクリックで開けます。古いバージョンでこの表示が出た場合、ファイルは壊れていません。署名のない旧版を macOS が止めているだけです。「設定 → 情報 → アップデートを確認」で最新版に更新してください。すぐに更新しない場合は、BotOffice を「アプリケーション」に入れてからターミナルで <code>xattr -cr /Applications/BotOffice.app</code> を実行し、右クリック → 開く。</p></details>
 <details><summary><b>プログラミングは必要？</b></summary><p>いいえ。インストールも取り込みも配置も、画面上で数回クリックするだけです。</p></details>
 <details><summary><b>BotOffice は無料？</b></summary><p>本体は無料で、標準の「オフィス」はずっと使えます。有料なのはテーマ、増築、会員特典です。<a href="https://botoffice.ai/pricing">会員プラン</a>をご覧ください。</p></details>
 <details><summary><b>どの AI 社員に対応していますか？</b></summary><p>Grok Bot・OpenAI Codex・Claude Code・Zhipu ZCode・Tencent WorkBuddy・Hermes Agent・Qoder です。Codex・Claude Code・ZCode・WorkBuddy・Qoder はプロジェクトフォルダごとに一人の社員になります。Grok Bot はグループチャットと利用枠も、Hermes は内蔵のタスクボードと token 使用量も見られます。違う出どころの社員も同じオフィスに座れます。Claude デスクトップアプリの通常のチャットと Cowork、Qoder の QBot はクラウドにあるため読み取れません。さらに Codex、Claude Code、Cursor CLI、GitHub Copilot CLI など 10 種類のコマンドラインは BotOffice の中で CLI 社員として直接作成できます。</p></details>
 <details><summary><b>CLI 社員と取り込んだ社員は何が違うの？</b></summary><p>取り込んだ社員は、各ツールですでに始めている会話です。BotOffice は PC に残った記録を読み取ります。CLI 社員は BotOffice の中で作成する社員で、コマンドライン（Codex、Claude Code、Cursor CLI、GitHub Copilot CLI など 10 種類）と作業フォルダを選んでおくと、仕事を頼んだときに BotOffice がそのツールを PC 上で起動します。進み具合、返事、停止ボタンはすべて会話パネルにあり、同じツールで役割の違う社員を何人でも作れます。 <a href="#cli">CLI 社員について →</a></p></details>
+<details><summary><b>社員が作ったスライドや文書を BotOffice の中で見られますか？</b></summary><p>見られます。社員が新規作成・編集したファイルは会話に納品リストとして並び、PPT、Word、Excel、Web ページ、音声、動画、コードはその場でプレビューでき、Markdown は直接編集もできます。オフィスの本棚をクリックすると資料庫が開き、全社員の成果を絞り込み・検索できます。自分のフォルダ（Obsidian の保管庫など）も追加できます。 <a href="#library">成果プレビューと資料庫を見る →</a></p></details>
 <details><summary><b>CLI 社員がファイルを勝手に書き換えない？</b></summary><p>作成時に権限を選び、既定は「読み取り専用」です。ファイルを読む・調べる・質問に答えるだけで、何も変更しません。「作業フォルダの編集」は選んだフォルダの中でしか読み書きやコマンド実行ができず、「フルアクセス」はこの PC 上で 2 回確認しないとオンにできません。権限はあとから設定でいつでも変えられ、作業中の仕事もいつでも止められます。</p></details>
 <details><summary><b>PC を買い替えたら、購入したテーマは？</b></summary><p>大丈夫です。テーマはアカウントに紐づいているので、新しい PC で同じアカウントにログインすれば再ダウンロードされます。</p></details>
 <details><summary><b>ポストを押しても反応がない／届かなかったと表示される</b></summary><p>まずポストのカード右上の ⚙ を押し、緑の「Set up」になっているか確認してください。キーの失効と表示されたら、リーダーに最新の Webhook URL とキーを送ってもらい入れ直します。つながらないと表示されたら、ネットワークを確認して「Retry」を押してください。</p></details>
@@ -427,4 +433,4 @@ BotOffice は無料でダウンロードできるクローズドソースのソ�
   <sub>© 成都哆元文化传播有限公司</sub>
 </p>
 
-<sub>最終更新：2026-12-02 · v2.2.2</sub>
+<sub>最終更新：2026-12-03 · v2.3.1</sub>
