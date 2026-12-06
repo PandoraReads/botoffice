@@ -1,8 +1,5 @@
 <div align="center">
-  <img src="logo.svg" width="96" alt="BotOffice logo">
-  <h1>BotOffice</h1>
-  <p>あなたの AI 社員たちを、あたたかい 3D オフィスに。誰が作業中で、誰があなたの判断を待っていて、どのグループが話しているのか、ひと目でわかります。<br>
-  Bring your AI employees into a cozy 3D office — see who's working, who needs your call, and which group is talking, at a glance.</p>
+  <img src="screens/hero-en.jpg" width="100%" alt="BotOffice：AI 社員たちを、あたたかい 3D オフィスに">
   <p>
     <a href="https://botoffice.ai"><img src="https://img.shields.io/badge/公式サイト-botoffice.ai-E63946?style=for-the-badge" alt="公式サイト"></a>
     <a href="https://botoffice.ai/talent"><img src="https://img.shields.io/badge/人材ライブラリ-573_Bots-16130F?style=for-the-badge" alt="人材ライブラリ"></a>
@@ -20,7 +17,7 @@
   <sub>デモ：Claude Code → Codex → Grok Bot が同じグループでリレーし、最後のバトンはあなたの確認待ち（デモデータ）</sub>
 </p>
 
-> 🆕 **最新アップデート · v2.3.1**：🍎 **Mac 版が Apple の署名と公証を取得**し、ダウンロード後ダブルクリックで開けるようになりました。「壊れている」の警告はもう出ません。🧭 初めてオフィスを開くと**ガイドツアー**がボタンや場所を一つずつ案内します。📦 v2.3 からは社員が作った PPT・文書・Web ページ・音声を BotOffice の中でプレビューでき、本棚から**資料庫**へ。Markdown の編集や小紅書（RED）プレビューもあります。[すべてのリリース →](https://github.com/PandoraReads/botoffice/releases)
+> 🆕 **最新アップデート · v2.4.0**：💬 **デスクの黒猫をダブルクリックすると、その社員のチャット小窓だけが開きます**（オフィス全体を開く必要なし）；📌 新しい**常駐カード**——デスクトップに置ける小さな BotOffice。3 つの大きな数字と最新メッセージ、社員を検索してそのまま送信もできます；🎩 黒猫が毎月・祝日ごとに**季節のアクセサリー**を身につけます（クリスマスはサンタ帽）。v2.3 から Mac 版は Apple の署名・公証済み、社員が作ったファイルは**資料庫**でそのままプレビューできます。[すべての更新を見る →](https://github.com/PandoraReads/botoffice/releases)
 >
 > **対応する AI 社員は 7 種類**：<picture><source media="(prefers-color-scheme: dark)" srcset="logos/grok-on-dark.svg"><img src="logos/grok.svg" height="16" alt=""></picture> **Grok Bot** · <img src="logos/codex.svg" height="16" alt=""> **OpenAI Codex** · <img src="logos/claude.svg" height="16" alt=""> **Claude Code** · <img src="logos/zcode.svg" height="16" alt=""> **Zhipu ZCode** · 🐱 **Tencent WorkBuddy** · <img src="logos/hermes.png" height="16" alt=""> **Hermes Agent** · 🧭 **Qoder**。さらに 10 種類のコマンドラインから [CLI 社員](#cli)を直接作成できます。
 > 使っているものをつなぐだけ。違うツールの社員も同じオフィスに座れて、状態・メッセージ・タスクボードがひとつの画面で見られます。[対応内容を見る →](#agents)
@@ -446,4 +443,4 @@ BotOffice は無料でダウンロードできるクローズドソースのソ�
   <sub>© 成都哆元文化传播有限公司</sub>
 </p>
 
-<sub>最終更新：2026-12-03 · v2.3.1</sub>
+<sub>最終更新：2026-12-05 · v2.4.0</sub>

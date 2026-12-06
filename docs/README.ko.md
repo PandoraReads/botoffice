@@ -1,8 +1,5 @@
 <div align="center">
-  <img src="logo.svg" width="96" alt="BotOffice logo">
-  <h1>BotOffice</h1>
-  <p>당신의 AI 직원들을 아늑한 3D 사무실로. 누가 일하는지, 누가 당신의 결정을 기다리는지, 어느 그룹이 대화 중인지 한눈에 보입니다.<br>
-  Bring your AI employees into a cozy 3D office — see who's working, who needs your call, and which group is talking, at a glance.</p>
+  <img src="screens/hero-en.jpg" width="100%" alt="BotOffice: AI 직원들을 아늑한 3D 사무실로">
   <p>
     <a href="https://botoffice.ai"><img src="https://img.shields.io/badge/공식_사이트-botoffice.ai-E63946?style=for-the-badge" alt="공식 사이트"></a>
     <a href="https://botoffice.ai/talent"><img src="https://img.shields.io/badge/인재풀-573_Bots-16130F?style=for-the-badge" alt="인재풀"></a>
@@ -20,7 +17,7 @@
   <sub>데모: Claude Code → Codex → Grok Bot이 한 그룹에서 릴레이하고, 마지막 순서는 당신의 검토를 기다립니다(데모 데이터)</sub>
 </p>
 
-> 🆕 **최근 업데이트 · v2.3.1**: 🍎 **Mac 버전이 Apple 서명과 공증을 받았어요**. 내려받은 뒤 더블클릭하면 바로 열리고, '손상되었습니다' 경고는 더 이상 나오지 않아요. 🧭 사무실을 처음 열면 **가이드 투어**가 버튼과 공간을 하나씩 안내해요. 📦 v2.3부터 직원이 만든 PPT, 문서, 웹 페이지, 오디오를 BotOffice 안에서 바로 미리 볼 수 있고, 책장을 누르면 **자료실**이 열려요. Markdown 편집과 샤오훙수(RED) 미리보기도 있어요. [모든 릴리스 →](https://github.com/PandoraReads/botoffice/releases)
+> 🆕 **최근 업데이트 · v2.4.0**: 💬 **데스크 고양이를 더블클릭하면 그 직원의 대화 창만 바로 열립니다** — 사무실 전체를 열 필요가 없어요; 📌 새로운 **상주 카드**: 바탕화면에 두는 작은 BotOffice. 큰 숫자 세 개와 최신 메시지, 직원을 검색해 바로 메시지도 보낼 수 있습니다; 🎩 고양이가 매달, 명절마다 **계절 액세서리**를 바꿔 씁니다(크리스마스엔 산타 모자). v2.3부터 Mac 버전은 Apple 서명·공증을 마쳤고, 직원이 만든 파일은 **자료실**에서 바로 미리 볼 수 있습니다. [전체 업데이트 보기 →](https://github.com/PandoraReads/botoffice/releases)
 >
 > **7종류의 AI 직원 지원**: <picture><source media="(prefers-color-scheme: dark)" srcset="logos/grok-on-dark.svg"><img src="logos/grok.svg" height="16" alt=""></picture> **Grok Bot** · <img src="logos/codex.svg" height="16" alt=""> **OpenAI Codex** · <img src="logos/claude.svg" height="16" alt=""> **Claude Code** · <img src="logos/zcode.svg" height="16" alt=""> **Zhipu ZCode** · 🐱 **Tencent WorkBuddy** · <img src="logos/hermes.png" height="16" alt=""> **Hermes Agent** · 🧭 **Qoder**. 여기에 10가지 명령줄 도구로 [CLI 직원](#cli)을 바로 만들 수도 있어요.
 > 쓰는 것만 연결하면 됩니다. 출처가 다른 직원도 한 사무실에 앉고, 상태·메시지·작업 보드를 한 화면에서 봅니다. [지원 내용 보기 →](#agents)
@@ -446,4 +443,4 @@ BotOffice는 무료로 내려받을 수 있는 비공개 소스 소프트웨어�
   <sub>© 成都哆元文化传播有限公司</sub>
 </p>
 
-<sub>마지막 업데이트: 2026-12-03 · v2.3.1</sub>
+<sub>마지막 업데이트: 2026-12-05 · v2.4.0</sub>

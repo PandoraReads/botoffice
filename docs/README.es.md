@@ -1,8 +1,5 @@
 <div align="center">
-  <img src="logo.svg" width="96" alt="BotOffice logo">
-  <h1>BotOffice</h1>
-  <p>Lleva a tus empleados de IA a una acogedora oficina 3D: quién está trabajando, quién espera tu decisión y qué grupo está conversando, de un vistazo.<br>
-  Bring your AI employees into a cozy 3D office — see who's working, who needs your call, and which group is talking, at a glance.</p>
+  <img src="screens/hero-en.jpg" width="100%" alt="BotOffice: tus empleados de IA en una acogedora oficina 3D">
   <p>
     <a href="https://botoffice.ai"><img src="https://img.shields.io/badge/Web-botoffice.ai-E63946?style=for-the-badge" alt="Web botoffice.ai"></a>
     <a href="https://botoffice.ai/talent"><img src="https://img.shields.io/badge/Talentos-573_Bots-16130F?style=for-the-badge" alt="Talentos"></a>
@@ -20,7 +17,7 @@
   <sub>Demostración: relevo Claude Code → Codex → Grok Bot en un chat de grupo; el último relevo espera tu revisión (datos de demostración)</sub>
 </p>
 
-> 🆕 **Novedades · v2.3.1**: 🍎 **la app de Mac ya está firmada y notarizada por Apple**, así que se abre con doble clic y sin el aviso de «dañada»; 🧭 la primera vez que abres la oficina, una **visita guiada** te enseña cada botón y cada rincón; 📦 desde la v2.3 puedes previsualizar las presentaciones, documentos, páginas web y audios de tus empleados dentro de BotOffice, y la estantería abre la **Biblioteca**, con edición de Markdown y vista previa al estilo Xiaohongshu (RED). [Todas las versiones →](https://github.com/PandoraReads/botoffice/releases)
+> 🆕 **Novedades · v2.4.0**: 💬 **haz doble clic en el gato de escritorio y se abre solo el chat de ese bot**, sin abrir toda la oficina; 📌 nueva **tarjeta fija**, un BotOffice compacto en tu escritorio: tres números grandes, los últimos mensajes y un buscador para escribir a cualquier bot; 🎩 el gato lleva un **accesorio de temporada** que cambia cada mes y en las fiestas (gorro de Papá Noel en Navidad). Desde la v2.3 la app de Mac está firmada y notarizada, y los archivos que crean tus bots se abren directamente en la **Biblioteca**. [Ver todas las novedades →](https://github.com/PandoraReads/botoffice/releases)
 >
 > **7 tipos de empleados de IA compatibles**: <picture><source media="(prefers-color-scheme: dark)" srcset="logos/grok-on-dark.svg"><img src="logos/grok.svg" height="16" alt=""></picture> **Grok Bot** · <img src="logos/codex.svg" height="16" alt=""> **OpenAI Codex** · <img src="logos/claude.svg" height="16" alt=""> **Claude Code** · <img src="logos/zcode.svg" height="16" alt=""> **Zhipu ZCode** · 🐱 **Tencent WorkBuddy** · <img src="logos/hermes.png" height="16" alt=""> **Hermes Agent** · 🧭 **Qoder**. Además, 10 herramientas de línea de comandos con las que puedes crear [empleados CLI](#cli).
 > Conecta los que uses: empleados de distintas herramientas comparten la misma oficina, con estado, mensajes y tablero de tareas en una sola pantalla. [Ver qué se admite →](#agents)
@@ -446,4 +443,4 @@ BotOffice es software de código cerrado y descarga gratuita. Este repositorio s
   <sub>© Chengdu Duoyuan Culture Communication Co., Ltd.</sub>
 </p>
 
-<sub>Última actualización: 2026-12-03 · v2.3.1</sub>
+<sub>Última actualización: 2026-12-05 · v2.4.0</sub>

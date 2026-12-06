@@ -1,8 +1,5 @@
 <div align="center">
-  <img src="logo.svg" width="96" alt="BotOffice logo">
-  <h1>BotOffice</h1>
-  <p>把你的 AI 員工們裝進一間溫馨的3D辦公室：誰在幹活、誰在等你拍板、哪個群在聊，一目瞭然。<br>
-  Bring your AI employees into a cozy 3D office — see who's working, who needs your call, and which group is talking, at a glance.</p>
+  <img src="screens/hero.jpg" width="100%" alt="BotOffice：把你的 AI 員工裝進一間 3D 辦公室">
   <p>
     <a href="https://botoffice.ai"><img src="https://img.shields.io/badge/官網-botoffice.ai-E63946?style=for-the-badge" alt="官網 botoffice.ai"></a>
     <a href="https://botoffice.ai/talent"><img src="https://img.shields.io/badge/人才庫-573_位_Bot-16130F?style=for-the-badge" alt="人才庫"></a>
@@ -20,7 +17,7 @@
   <sub>示範：Claude Code → Codex → Grok Bot 在同一個群裡接力，最後一棒停下來等你審核（示範資料）</sub>
 </p>
 
-> 🆕 **最近更新 · v2.3.1**：🍎 **Mac 版通過了蘋果簽章和公證**，下載後雙擊就能打開，不再提示「已損毀」；🧭 第一次進辦公室有**新手導覽**，一步步認識每個按鈕和角落；📦 v2.3 起員工做的 PPT、文件、網頁、音訊都能在 BotOffice 裡直接預覽，點書架進**資料庫**，Markdown 能直接編輯、附小紅書預覽。[查看全部更新 →](https://github.com/PandoraReads/botoffice/releases)
+> 🆕 **最近更新 · v2.4.0**：💬 **雙擊桌寵小黑，直接彈出那位員工的對話小窗**，不用打開整個辦公室；📌 新增**常駐卡片**——精簡版 BotOffice 常駐桌面，三個大數字 + 最近訊息，還能搜尋員工直接發訊息；🎩 小黑每個月、每個節日換一款**四季配飾**，聖誕戴聖誕帽、春節戴福字紅帽。v2.3 起 Mac 版已通過蘋果簽章和公證，員工做的文件都能在**資料庫**裡直接預覽。[查看全部更新 →](https://github.com/PandoraReads/botoffice/releases)
 >
 > **支援 7 種 AI 員工來源**：<picture><source media="(prefers-color-scheme: dark)" srcset="logos/grok-on-dark.svg"><img src="logos/grok.svg" height="16" alt=""></picture> **Grok Bot** · <img src="logos/codex.svg" height="16" alt=""> **OpenAI Codex** · <img src="logos/claude.svg" height="16" alt=""> **Claude Code** · <img src="logos/zcode.svg" height="16" alt=""> **智譜 ZCode** · 🐱 **騰訊 WorkBuddy** · <img src="logos/hermes.png" height="16" alt=""> **Hermes Agent** · 🧭 **Qoder**。另有 10 家命令列可以直接新建成 [CLI 員工](#cli)。
 > 裝了哪個就接哪個，不同來源的員工可以坐在同一間辦公室，狀態、訊息、任務看板一屏看完。[看看都支援什麼 →](#agents)
@@ -444,4 +441,4 @@ BotOffice 是免費下載的閉源軟體。本倉庫只發布安裝包、更新�
   <sub>© 成都哆元文化传播有限公司</sub>
 </p>
 
-<sub>最後更新：2026-12-03 · v2.3.1</sub>
+<sub>最後更新：2026-12-05 · v2.4.0</sub>

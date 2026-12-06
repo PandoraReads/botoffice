@@ -1,8 +1,5 @@
 <div align="center">
-  <img src="logo.svg" width="96" alt="BotOffice logo">
-  <h1>BotOffice</h1>
-  <p>Bring your AI employees into a cozy 3D office — see who's working, who needs your call, and which group is talking, at a glance.<br>
-  把你的 AI 员工们装进一间温馨的3D办公室：谁在干活、谁在等你拍板、哪个群在聊，一目了然。</p>
+  <img src="screens/hero-en.jpg" width="100%" alt="BotOffice: your AI employees in one cozy 3D office">
   <p>
     <a href="https://botoffice.ai"><img src="https://img.shields.io/badge/Website-botoffice.ai-E63946?style=for-the-badge" alt="Website botoffice.ai"></a>
     <a href="https://botoffice.ai/talent"><img src="https://img.shields.io/badge/Talent_Wall-573_Bots-16130F?style=for-the-badge" alt="Talent wall"></a>
@@ -20,7 +17,7 @@
   <sub>Demo: Claude Code → Codex → Grok Bot relay in one group chat, and the last leg waits for your review (demo data)</sub>
 </p>
 
-> 🆕 **What's new · v2.3.1**: 🍎 **The Mac app is now signed and notarized by Apple**, so it opens with a double-click and no more "damaged" warning; 🧭 a **guided tour** walks you through every button and corner the first time you open the office; 📦 since v2.3 you can preview the slides, docs, web pages and audio your staff make right in BotOffice, and the bookshelf opens the **Library**, with Markdown editing and a Xiaohongshu (RED) preview. [All releases →](https://github.com/PandoraReads/botoffice/releases)
+> 🆕 **What's new · v2.4.0**: 💬 **Double-click the desk cat to pop up that bot's chat window** — no need to open the whole office; 📌 new **pinned card**, a compact BotOffice that lives on your desktop: three big numbers, the latest messages, and a search box to message any bot; 🎩 the cat now wears a **seasonal accessory** that changes every month and on holidays (Santa hat at Christmas). Since v2.3 the Mac app is signed and notarized, and files your bots make open right in the **Library**. [See all updates →](https://github.com/PandoraReads/botoffice/releases)
 >
 > **7 kinds of AI employees supported**: <picture><source media="(prefers-color-scheme: dark)" srcset="logos/grok-on-dark.svg"><img src="logos/grok.svg" height="16" alt=""></picture> **Grok Bot** · <img src="logos/codex.svg" height="16" alt=""> **OpenAI Codex** · <img src="logos/claude.svg" height="16" alt=""> **Claude Code** · <img src="logos/zcode.svg" height="16" alt=""> **Zhipu ZCode** · 🐱 **Tencent WorkBuddy** · <img src="logos/hermes.png" height="16" alt=""> **Hermes Agent** · 🧭 **Qoder**. Plus 10 command-line tools you can create as [CLI employees](#cli).
 > Connect whichever you use — employees from different sources can share one office, with status, messages, and the task board all on one screen. [See what's supported →](#agents)
@@ -446,4 +443,4 @@ BotOffice is free-to-download, closed-source software. This repository publishes
   <sub>© Chengdu Duoyuan Culture Communication Co., Ltd.</sub>
 </p>
 
-<sub>Last updated: 2026-12-03 · v2.3.1</sub>
+<sub>Last updated: 2026-12-05 · v2.4.0</sub>

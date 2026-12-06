@@ -1,8 +1,5 @@
 <div align="center">
-  <img src="docs/logo.svg" width="96" alt="BotOffice logo">
-  <h1>BotOffice</h1>
-  <p>把你的 AI 员工们装进一间温馨的3D办公室：谁在干活、谁在等你拍板、哪个群在聊，一目了然。<br>
-  Bring your AI employees into a cozy 3D office — see who's working, who needs your call, and which group is talking, at a glance.</p>
+  <img src="docs/screens/hero.jpg" width="100%" alt="BotOffice：把你的 AI 员工装进一间 3D 办公室">
   <p>
     <a href="https://botoffice.ai"><img src="https://img.shields.io/badge/官网-botoffice.ai-E63946?style=for-the-badge" alt="官网 botoffice.ai"></a>
     <a href="https://botoffice.ai/talent"><img src="https://img.shields.io/badge/人才库-573_位_Bot-16130F?style=for-the-badge" alt="人才库"></a>
@@ -20,7 +17,7 @@
   <sub>演示：Claude Code → Codex → Grok Bot 在同一个群里接力，最后一棒停下来等你审核（演示数据）</sub>
 </p>
 
-> 🆕 **最近更新 · v2.3.1**：🍎 **Mac 版通过了苹果签名和公证**，下载后双击就能打开，不再提示「已损坏」；🧭 第一次进办公室有**新手引导**，一步步认识每个按钮和角落；📦 v2.3 起员工做的 PPT、文档、网页、音频都能在 BotOffice 里直接预览，点书架进**资料库**，Markdown 能直接编辑、带小红书预览。[查看全部更新 →](https://github.com/PandoraReads/botoffice/releases)
+> 🆕 **最近更新 · v2.4.0**：💬 **双击桌宠小黑，直接弹出那位员工的对话小窗**，不用打开整个办公室；📌 新增**常驻卡片**——精简版 BotOffice 常驻桌面，三个大数字 + 最近消息，还能搜员工直接发消息；🎩 小黑每个月、每个节日换一款**四季配饰**，圣诞戴圣诞帽、春节戴福字红帽。v2.3 起 Mac 版已通过苹果签名和公证，员工做的文档都能在**资料库**里直接预览。[查看全部更新 →](https://github.com/PandoraReads/botoffice/releases)
 >
 > **支持 7 种 AI 员工来源**：<picture><source media="(prefers-color-scheme: dark)" srcset="docs/logos/grok-on-dark.svg"><img src="docs/logos/grok.svg" height="16" alt=""></picture> **Grok Bot** · <img src="docs/logos/codex.svg" height="16" alt=""> **OpenAI Codex** · <img src="docs/logos/claude.svg" height="16" alt=""> **Claude Code** · <img src="docs/logos/zcode.svg" height="16" alt=""> **智谱 ZCode** · 🐱 **腾讯 WorkBuddy** · <img src="docs/logos/hermes.png" height="16" alt=""> **Hermes Agent** · 🧭 **Qoder**。另有 10 家命令行可以直接新建成 [CLI 员工](#cli)。
 > 装了哪个就接哪个，不同来源的员工可以坐在同一间办公室，状态、消息、任务看板一屏看完。[看看都支持什么 →](#agents)
@@ -444,4 +441,4 @@ BotOffice 是免费下载的闭源软件。本仓库只发布安装包、更新�
   <sub>© 成都哆元文化传播有限公司</sub>
 </p>
 
-<sub>最后更新：2026-12-03 · v2.3.1</sub>
+<sub>最后更新：2026-12-05 · v2.4.0</sub>
