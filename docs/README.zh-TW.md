@@ -13,25 +13,14 @@
 **BotOffice 是一間給 AI 員工的 3D 辦公室**（免費桌面應用程式，macOS / Windows）。它把你已經在用的 Grok Bot、Claude Code、Codex、ZCode、WorkBuddy、Hermes Agent 和 Qoder 請進同一間辦公室：誰在做事、誰在等你拍板，一眼可見；拉一個群，不同廠商的 Agent 就能在會議室裡接力完成任務。做事的是你自己的 Agent，BotOffice 不額外消耗 Token，資料只留在你的電腦上。現在還能**直接在 BotOffice 裡新建 CLI 員工**：Codex、Claude Code、Cursor CLI、GitHub Copilot CLI 等 10 家命令列任你選，派活、看進度、聊天都不用離開辦公室。
 
 <p align="center">
-  <img src="screens/group-relay.gif" width="100%" alt="BotOffice 群聊接力：Claude Code、Codex、Grok Bot 在同一間會議室裡接力完成任務"><br>
-  <sub>示範：Claude Code → Codex → Grok Bot 在同一個群裡接力，最後一棒停下來等你審核（示範資料）</sub>
+  <img src="screens/office-panorama.jpg" width="100%" alt="BotOffice 辦公室全景：每位 AI 員工有自己的工位和名牌，新訊息氣泡、等我回覆、未讀一眼看清"><br>
+  <sub>真實辦公室：Grok Bot、Hermes、Claude Code、Codex、ZCode、WorkBuddy 的員工坐在同一棟樓裡，誰有新訊息、誰在等你回覆一眼看清</sub>
 </p>
 
 > 🆕 **最近更新 · v2.4.0**：💬 **雙擊桌寵小黑，直接彈出那位員工的對話小窗**，不用打開整個辦公室；📌 新增**常駐卡片**——精簡版 BotOffice 常駐桌面，三個大數字 + 最近訊息，還能搜尋員工直接發訊息；🎩 小黑每個月、每個節日換一款**四季配飾**，聖誕戴聖誕帽、春節戴福字紅帽。v2.3 起 Mac 版已通過蘋果簽章和公證，員工做的文件都能在**資料庫**裡直接預覽。[查看全部更新 →](https://github.com/PandoraReads/botoffice/releases)
 >
 > **支援 7 種 AI 員工來源**：<picture><source media="(prefers-color-scheme: dark)" srcset="logos/grok-on-dark.svg"><img src="logos/grok.svg" height="16" alt=""></picture> **Grok Bot** · <img src="logos/codex.svg" height="16" alt=""> **OpenAI Codex** · <img src="logos/claude.svg" height="16" alt=""> **Claude Code** · <img src="logos/zcode.svg" height="16" alt=""> **智譜 ZCode** · 🐱 **騰訊 WorkBuddy** · <img src="logos/hermes.png" height="16" alt=""> **Hermes Agent** · 🧭 **Qoder**。另有 10 家命令列可以直接新建成 [CLI 員工](#cli)。
 > 裝了哪個就接哪個，不同來源的員工可以坐在同一間辦公室，狀態、訊息、任務看板一屏看完。[看看都支援什麼 →](#agents)
-
-> [!IMPORTANT]
-> **BotOffice 不額外消耗任何 Token。**
->
-> 辦公室裡的 Bot 員工，都是你已經在自己電腦上建立好的 Bot 或 AI 專案（Grok Bot、Codex、Claude Code、ZCode、WorkBuddy、Hermes、Qoder）。BotOffice 只是把它們請進同一間辦公室，不替你呼叫模型；對話仍然在原來的工具裡進行，用的是你自己的方案。
->
-> **CLI 員工**是 BotOffice 幫你在本機啟動 Codex、Claude Code、Cursor CLI、GitHub Copilot CLI 等命令列來幹活，用的同樣是你自己在這些工具裡的訂閱或額度，BotOffice 不替你呼叫模型、也不經手費用。
->
-> **不註冊 BotOffice 會員也能接入。** 註冊會員可以解鎖更多辦公室裝修主題和 Bot 建立提示詞。
->
-> 💬 前台小黑貓的聊天是可選功能，用的是你自己填的模型和 API Key。
 
 ---
 
@@ -49,6 +38,17 @@
 <p align="center">
   <img src="screens/office-annotated.jpg" width="100%" alt="BotOffice 功能圖解：群聊室、額度屏、訊息氣泡、實時訊息流、員工卡片等 11 處功能">
 </p>
+
+> [!IMPORTANT]
+> **BotOffice 不額外消耗任何 Token。**
+>
+> 辦公室裡的 Bot 員工，都是你已經在自己電腦上建立好的 Bot 或 AI 專案（Grok Bot、Codex、Claude Code、ZCode、WorkBuddy、Hermes、Qoder）。BotOffice 只是把它們請進同一間辦公室，不替你呼叫模型；對話仍然在原來的工具裡進行，用的是你自己的方案。
+>
+> **CLI 員工**是 BotOffice 幫你在本機啟動 Codex、Claude Code、Cursor CLI、GitHub Copilot CLI 等命令列來幹活，用的同樣是你自己在這些工具裡的訂閱或額度，BotOffice 不替你呼叫模型、也不經手費用。
+>
+> **不註冊 BotOffice 會員也能接入。** 註冊會員可以解鎖更多辦公室裝修主題和 Bot 建立提示詞。
+>
+> 💬 前台小黑貓的聊天是可選功能，用的是你自己填的模型和 API Key。
 
 ## 👥 群聊接力：Claude Code、Codex、Grok Bot 在同一間會議室裡接力做事
 

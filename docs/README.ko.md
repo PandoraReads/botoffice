@@ -13,25 +13,14 @@
 **BotOffice는 AI 직원을 위한 3D 사무실입니다**(무료 데스크톱 앱, macOS / Windows). 이미 쓰고 있는 Grok Bot, Claude Code, Codex, ZCode, WorkBuddy, Hermes Agent, Qoder를 한 사무실에 모아, 누가 일하고 있고 누가 당신을 기다리는지 한눈에 보여 줍니다. 그룹을 만들면 서로 다른 회사의 AI 에이전트가 회의실에서 릴레이로 일을 끝냅니다. 일하는 건 당신의 에이전트이고, BotOffice는 토큰을 추가로 쓰지 않으며 데이터는 당신의 컴퓨터에만 남습니다. 이제 **BotOffice 안에서 CLI 직원을 바로 만들 수도** 있어요. Codex, Claude Code, Cursor CLI, GitHub Copilot CLI 등 10가지 명령줄 도구 중에서 고르면 일을 맡기고 진행 상황을 보고 대화하는 것까지 사무실을 떠나지 않고 할 수 있어요.
 
 <p align="center">
-  <img src="screens/group-relay-en.gif" width="100%" alt="BotOffice 그룹 릴레이: Claude Code, Codex, Grok Bot이 한 회의실에서 일을 이어받는 모습"><br>
-  <sub>데모: Claude Code → Codex → Grok Bot이 한 그룹에서 릴레이하고, 마지막 순서는 당신의 검토를 기다립니다(데모 데이터)</sub>
+  <img src="screens/office-panorama.jpg" width="100%" alt="BotOffice 사무실 전경: AI 직원마다 자리와 이름표가 있고, 새 메시지 말풍선·답장 대기·안 읽음을 한눈에"><br>
+  <sub>실제 사무실: Grok Bot, Hermes, Claude Code, Codex, ZCode, WorkBuddy 직원들이 한 건물에 — 누가 새 소식이 있고 누가 당신의 답장을 기다리는지 한눈에 보입니다</sub>
 </p>
 
 > 🆕 **최근 업데이트 · v2.4.0**: 💬 **데스크 고양이를 더블클릭하면 그 직원의 대화 창만 바로 열립니다** — 사무실 전체를 열 필요가 없어요; 📌 새로운 **상주 카드**: 바탕화면에 두는 작은 BotOffice. 큰 숫자 세 개와 최신 메시지, 직원을 검색해 바로 메시지도 보낼 수 있습니다; 🎩 고양이가 매달, 명절마다 **계절 액세서리**를 바꿔 씁니다(크리스마스엔 산타 모자). v2.3부터 Mac 버전은 Apple 서명·공증을 마쳤고, 직원이 만든 파일은 **자료실**에서 바로 미리 볼 수 있습니다. [전체 업데이트 보기 →](https://github.com/PandoraReads/botoffice/releases)
 >
 > **7종류의 AI 직원 지원**: <picture><source media="(prefers-color-scheme: dark)" srcset="logos/grok-on-dark.svg"><img src="logos/grok.svg" height="16" alt=""></picture> **Grok Bot** · <img src="logos/codex.svg" height="16" alt=""> **OpenAI Codex** · <img src="logos/claude.svg" height="16" alt=""> **Claude Code** · <img src="logos/zcode.svg" height="16" alt=""> **Zhipu ZCode** · 🐱 **Tencent WorkBuddy** · <img src="logos/hermes.png" height="16" alt=""> **Hermes Agent** · 🧭 **Qoder**. 여기에 10가지 명령줄 도구로 [CLI 직원](#cli)을 바로 만들 수도 있어요.
 > 쓰는 것만 연결하면 됩니다. 출처가 다른 직원도 한 사무실에 앉고, 상태·메시지·작업 보드를 한 화면에서 봅니다. [지원 내용 보기 →](#agents)
-
-> [!IMPORTANT]
-> **BotOffice는 Token을 추가로 전혀 쓰지 않습니다.**
->
-> 사무실의 Bot 직원은 여러분이 이미 자기 컴퓨터에서 만든 Bot이나 AI 프로젝트(Grok Bot, Codex, Claude Code, ZCode, WorkBuddy, Hermes, Qoder)입니다. BotOffice는 이들을 한 사무실로 모아 줄 뿐, 대신 모델을 호출하지 않습니다. 대화는 원래 도구에서, 여러분의 요금제로 이루어집니다.
->
-> **CLI 직원**은 BotOffice가 여러분의 컴퓨터에서 Codex, Claude Code, Cursor CLI, GitHub Copilot CLI 같은 명령줄 도구를 실행해 일을 시키는 방식이에요. 쓰이는 것은 여러분이 그 도구에서 이용 중인 구독이나 사용량이고, BotOffice가 대신 모델을 호출하거나 요금을 다루지 않아요.
->
-> **BotOffice 회원 가입 없이도 연결할 수 있습니다.** 회원이 되면 더 많은 사무실 테마와 Bot 생성 프롬프트를 쓸 수 있습니다.
->
-> <sub>프런트의 검은 고양이 「샤오헤이」와의 채팅은 선택 기능이며, 여러분이 직접 넣은 모델과 API Key를 씁니다.</sub>
 
 <sub>스크린샷은 중국어 화면입니다.</sub>
 
@@ -51,6 +40,17 @@ AI 직원은 계속 늘어납니다. Grok Bot은 글과 이미지를, Codex와 C
 <p align="center">
   <img src="screens/office-annotated-en.jpg" width="100%" alt="BotOffice 기능 설명도: 그룹 채팅방, 사용량 전광판, 메시지 말풍선, 실시간 피드, 직원 카드 등">
 </p>
+
+> [!IMPORTANT]
+> **BotOffice는 Token을 추가로 전혀 쓰지 않습니다.**
+>
+> 사무실의 Bot 직원은 여러분이 이미 자기 컴퓨터에서 만든 Bot이나 AI 프로젝트(Grok Bot, Codex, Claude Code, ZCode, WorkBuddy, Hermes, Qoder)입니다. BotOffice는 이들을 한 사무실로 모아 줄 뿐, 대신 모델을 호출하지 않습니다. 대화는 원래 도구에서, 여러분의 요금제로 이루어집니다.
+>
+> **CLI 직원**은 BotOffice가 여러분의 컴퓨터에서 Codex, Claude Code, Cursor CLI, GitHub Copilot CLI 같은 명령줄 도구를 실행해 일을 시키는 방식이에요. 쓰이는 것은 여러분이 그 도구에서 이용 중인 구독이나 사용량이고, BotOffice가 대신 모델을 호출하거나 요금을 다루지 않아요.
+>
+> **BotOffice 회원 가입 없이도 연결할 수 있습니다.** 회원이 되면 더 많은 사무실 테마와 Bot 생성 프롬프트를 쓸 수 있습니다.
+>
+> <sub>프런트의 검은 고양이 「샤오헤이」와의 채팅은 선택 기능이며, 여러분이 직접 넣은 모델과 API Key를 씁니다.</sub>
 
 ## 👥 그룹 릴레이: Claude Code, Codex, Grok Bot이 한 회의실에서 일을 이어받아요
 

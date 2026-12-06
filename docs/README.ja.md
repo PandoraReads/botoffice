@@ -13,25 +13,14 @@
 **BotOffice は AI 社員のための 3D オフィスです**（無料のデスクトップアプリ、macOS / Windows）。すでに使っている Grok Bot、Claude Code、Codex、ZCode、WorkBuddy、Hermes Agent、Qoder をひとつのオフィスに集め、誰が作業中で誰があなたの返事を待っているかがひと目でわかります。グループを作れば、メーカーの違う AI エージェントが会議室でバトンをつないで仕事を仕上げます。働くのはあなた自身のエージェントで、BotOffice は追加のトークンを使わず、データはあなたの PC の中だけに残ります。さらに **BotOffice の中で CLI 社員を直接作成**できるようになりました。Codex、Claude Code、Cursor CLI、GitHub Copilot CLI など 10 種類のコマンドラインから選び、仕事の依頼も進み具合の確認も会話も、オフィスを離れずに済みます。
 
 <p align="center">
-  <img src="screens/group-relay-en.gif" width="100%" alt="BotOffice のグループリレー：Claude Code、Codex、Grok Bot が同じ会議室でバトンをつなぐ"><br>
-  <sub>デモ：Claude Code → Codex → Grok Bot が同じグループでリレーし、最後のバトンはあなたの確認待ち（デモデータ）</sub>
+  <img src="screens/office-panorama.jpg" width="100%" alt="BotOffice のオフィス全景：AI 社員それぞれにデスクと名札があり、新着メッセージ・返信待ち・未読がひと目でわかる"><br>
+  <sub>実際のオフィス：Grok Bot、Hermes、Claude Code、Codex、ZCode、WorkBuddy の社員が同じ建物に。誰に新着があり、誰があなたの返信を待っているかがひと目でわかります</sub>
 </p>
 
 > 🆕 **最新アップデート · v2.4.0**：💬 **デスクの黒猫をダブルクリックすると、その社員のチャット小窓だけが開きます**（オフィス全体を開く必要なし）；📌 新しい**常駐カード**——デスクトップに置ける小さな BotOffice。3 つの大きな数字と最新メッセージ、社員を検索してそのまま送信もできます；🎩 黒猫が毎月・祝日ごとに**季節のアクセサリー**を身につけます（クリスマスはサンタ帽）。v2.3 から Mac 版は Apple の署名・公証済み、社員が作ったファイルは**資料庫**でそのままプレビューできます。[すべての更新を見る →](https://github.com/PandoraReads/botoffice/releases)
 >
 > **対応する AI 社員は 7 種類**：<picture><source media="(prefers-color-scheme: dark)" srcset="logos/grok-on-dark.svg"><img src="logos/grok.svg" height="16" alt=""></picture> **Grok Bot** · <img src="logos/codex.svg" height="16" alt=""> **OpenAI Codex** · <img src="logos/claude.svg" height="16" alt=""> **Claude Code** · <img src="logos/zcode.svg" height="16" alt=""> **Zhipu ZCode** · 🐱 **Tencent WorkBuddy** · <img src="logos/hermes.png" height="16" alt=""> **Hermes Agent** · 🧭 **Qoder**。さらに 10 種類のコマンドラインから [CLI 社員](#cli)を直接作成できます。
 > 使っているものをつなぐだけ。違うツールの社員も同じオフィスに座れて、状態・メッセージ・タスクボードがひとつの画面で見られます。[対応内容を見る →](#agents)
-
-> [!IMPORTANT]
-> **BotOffice が Token を余分に消費することは一切ありません。**
->
-> オフィスにいる Bot 社員は、あなたが自分のパソコンですでに作った Bot や AI プロジェクト（Grok Bot・Codex・Claude Code・ZCode・WorkBuddy・Hermes・Qoder）です。BotOffice はそれらを同じオフィスに招き入れるだけで、代わりにモデルを呼び出すことはありません。会話はこれまでどおり元のツールで、あなた自身のプランで行われます。
->
-> **CLI 社員**は、BotOffice があなたの PC で Codex、Claude Code、Cursor CLI、GitHub Copilot CLI などのコマンドラインを起動して働かせる仕組みです。使うのはあなた自身がそのツールで契約しているプランや利用枠で、BotOffice がモデルを呼び出したり料金を扱ったりすることはありません。
->
-> **BotOffice の会員登録をしなくても接続できます。** 会員になると、オフィスのテーマと Bot 作成プロンプトがさらに増えます。
->
-> 💬 受付の黒猫「小黒」とのチャットは任意の機能で、あなた自身のモデルと API Key を使います。
 
 <sub>スクリーンショットは中国語版の画面です。</sub>
 
@@ -51,6 +40,17 @@ AI 社員はどんどん増えていく。Grok Bot は原稿と画像、Codex �
 <p align="center">
   <img src="screens/office-annotated-en.jpg" width="100%" alt="BotOffice 機能図解：グループルーム、クォータ表示、メッセージ吹き出し、ライブフィード、社員カードなど">
 </p>
+
+> [!IMPORTANT]
+> **BotOffice が Token を余分に消費することは一切ありません。**
+>
+> オフィスにいる Bot 社員は、あなたが自分のパソコンですでに作った Bot や AI プロジェクト（Grok Bot・Codex・Claude Code・ZCode・WorkBuddy・Hermes・Qoder）です。BotOffice はそれらを同じオフィスに招き入れるだけで、代わりにモデルを呼び出すことはありません。会話はこれまでどおり元のツールで、あなた自身のプランで行われます。
+>
+> **CLI 社員**は、BotOffice があなたの PC で Codex、Claude Code、Cursor CLI、GitHub Copilot CLI などのコマンドラインを起動して働かせる仕組みです。使うのはあなた自身がそのツールで契約しているプランや利用枠で、BotOffice がモデルを呼び出したり料金を扱ったりすることはありません。
+>
+> **BotOffice の会員登録をしなくても接続できます。** 会員になると、オフィスのテーマと Bot 作成プロンプトがさらに増えます。
+>
+> 💬 受付の黒猫「小黒」とのチャットは任意の機能で、あなた自身のモデルと API Key を使います。
 
 ## 👥 グループリレー：Claude Code、Codex、Grok Bot が同じ会議室でバトンをつなぐ
 

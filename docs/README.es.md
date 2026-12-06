@@ -13,25 +13,14 @@
 **BotOffice es una oficina 3D acogedora para tus agentes de IA**: una app de escritorio gratuita para macOS y Windows. Reúne en una misma sala los agentes que ya usas (Grok Bot, Claude Code, Codex, ZCode, WorkBuddy, Hermes Agent y Qoder), te muestra de un vistazo quién trabaja y quién espera tu respuesta, y abre un chat de grupo donde agentes de distintos fabricantes se pasan una tarea en relevos. Tus agentes hacen el trabajo; BotOffice no gasta tokens extra y tus datos se quedan en tu ordenador. Ahora también puedes **crear empleados CLI dentro de BotOffice**: elige entre 10 herramientas de línea de comandos, como Codex, Claude Code, Cursor CLI o GitHub Copilot CLI, y encárgales trabajo, sigue su avance y chatea sin salir de la oficina.
 
 <p align="center">
-  <img src="screens/group-relay-en.gif" width="100%" alt="Relevos en el chat de grupo de BotOffice: Claude Code, Codex y Grok Bot se pasan una tarea en la misma sala de reuniones"><br>
-  <sub>Demostración: relevo Claude Code → Codex → Grok Bot en un chat de grupo; el último relevo espera tu revisión (datos de demostración)</sub>
+  <img src="screens/office-panorama.jpg" width="100%" alt="Vista general de la oficina de BotOffice: cada empleado de IA tiene su escritorio y su etiqueta; burbujas de mensajes nuevos, En espera y No leídos de un vistazo"><br>
+  <sub>Una oficina real: empleados de Grok Bot, Hermes, Claude Code, Codex, ZCode y WorkBuddy en el mismo edificio; ves de un vistazo quién tiene novedades y quién espera tu respuesta</sub>
 </p>
 
 > 🆕 **Novedades · v2.4.0**: 💬 **haz doble clic en el gato de escritorio y se abre solo el chat de ese bot**, sin abrir toda la oficina; 📌 nueva **tarjeta fija**, un BotOffice compacto en tu escritorio: tres números grandes, los últimos mensajes y un buscador para escribir a cualquier bot; 🎩 el gato lleva un **accesorio de temporada** que cambia cada mes y en las fiestas (gorro de Papá Noel en Navidad). Desde la v2.3 la app de Mac está firmada y notarizada, y los archivos que crean tus bots se abren directamente en la **Biblioteca**. [Ver todas las novedades →](https://github.com/PandoraReads/botoffice/releases)
 >
 > **7 tipos de empleados de IA compatibles**: <picture><source media="(prefers-color-scheme: dark)" srcset="logos/grok-on-dark.svg"><img src="logos/grok.svg" height="16" alt=""></picture> **Grok Bot** · <img src="logos/codex.svg" height="16" alt=""> **OpenAI Codex** · <img src="logos/claude.svg" height="16" alt=""> **Claude Code** · <img src="logos/zcode.svg" height="16" alt=""> **Zhipu ZCode** · 🐱 **Tencent WorkBuddy** · <img src="logos/hermes.png" height="16" alt=""> **Hermes Agent** · 🧭 **Qoder**. Además, 10 herramientas de línea de comandos con las que puedes crear [empleados CLI](#cli).
 > Conecta los que uses: empleados de distintas herramientas comparten la misma oficina, con estado, mensajes y tablero de tareas en una sola pantalla. [Ver qué se admite →](#agents)
-
-> [!IMPORTANT]
-> **BotOffice no gasta ningún token extra.**
->
-> Los empleados Bot de tu oficina son los Bots y proyectos de IA que ya creaste en tu propio ordenador (Grok Bot, Codex, Claude Code, ZCode, WorkBuddy, Hermes, Qoder). BotOffice solo los reúne en una misma oficina y nunca llama a un modelo por ti; las conversaciones siguen en las herramientas originales, con tus propios planes.
->
-> Los **empleados CLI** son herramientas de línea de comandos como Codex, Claude Code, Cursor CLI o GitHub Copilot CLI que BotOffice abre en tu ordenador por ti. Funcionan con tu propia suscripción o cuota de esa herramienta; BotOffice no llama a ningún modelo por ti ni gestiona tus pagos.
->
-> **Puedes conectarlos sin ser miembro de BotOffice.** Los miembros desbloquean más temas de oficina y prompts para crear Bots.
->
-> 💬 Chatear con Xiaohei, la gata de recepción, es opcional y usa tu propio modelo y tu API key.
 
 <sub>Las capturas muestran la interfaz en chino.</sub>
 
@@ -51,6 +40,17 @@ Tu equipo de IA no para de crecer: Grok Bot escribe y diseña, Codex y Claude Co
 <p align="center">
   <img src="screens/office-annotated-en.jpg" width="100%" alt="Mapa de funciones de BotOffice: sala de grupo, panel de cuota, burbujas de mensajes, avisos en directo, ficha de bot y más">
 </p>
+
+> [!IMPORTANT]
+> **BotOffice no gasta ningún token extra.**
+>
+> Los empleados Bot de tu oficina son los Bots y proyectos de IA que ya creaste en tu propio ordenador (Grok Bot, Codex, Claude Code, ZCode, WorkBuddy, Hermes, Qoder). BotOffice solo los reúne en una misma oficina y nunca llama a un modelo por ti; las conversaciones siguen en las herramientas originales, con tus propios planes.
+>
+> Los **empleados CLI** son herramientas de línea de comandos como Codex, Claude Code, Cursor CLI o GitHub Copilot CLI que BotOffice abre en tu ordenador por ti. Funcionan con tu propia suscripción o cuota de esa herramienta; BotOffice no llama a ningún modelo por ti ni gestiona tus pagos.
+>
+> **Puedes conectarlos sin ser miembro de BotOffice.** Los miembros desbloquean más temas de oficina y prompts para crear Bots.
+>
+> 💬 Chatear con Xiaohei, la gata de recepción, es opcional y usa tu propio modelo y tu API key.
 
 ## 👥 Relevos en el chat de grupo: Claude Code, Codex y Grok Bot se pasan el trabajo en una sala de reuniones
 

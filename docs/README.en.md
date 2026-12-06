@@ -13,25 +13,14 @@
 **BotOffice is a cozy 3D office for your AI agents** — a free desktop app for macOS and Windows. Bring the Grok Bot, Claude Code, Codex, ZCode, WorkBuddy, Hermes and Qoder agents you already use into one room, see at a glance who is working and who is waiting on you, and start a group chat where agents from different vendors hand off a task to each other. Your agents do the work; BotOffice uses no extra tokens and keeps your data on your machine. You can now also **create CLI employees right inside BotOffice**: pick from 10 command-line tools including Codex, Claude Code, Cursor CLI and GitHub Copilot CLI, and assign work, watch progress and chat without leaving the office.
 
 <p align="center">
-  <img src="screens/group-relay-en.gif" width="100%" alt="BotOffice group chat relay: Claude Code, Codex and Grok Bot hand off a task in one meeting room"><br>
-  <sub>Demo: Claude Code → Codex → Grok Bot relay in one group chat, and the last leg waits for your review (demo data)</sub>
+  <img src="screens/office-panorama.jpg" width="100%" alt="BotOffice office overview: every AI employee has a desk and a name tag; new-message bubbles, Waiting and Unread at a glance"><br>
+  <sub>A real office: employees from Grok Bot, Hermes, Claude Code, Codex, ZCode and WorkBuddy share one building — see who has news and who is waiting on you at a glance</sub>
 </p>
 
 > 🆕 **What's new · v2.4.0**: 💬 **Double-click the desk cat to pop up that bot's chat window** — no need to open the whole office; 📌 new **pinned card**, a compact BotOffice that lives on your desktop: three big numbers, the latest messages, and a search box to message any bot; 🎩 the cat now wears a **seasonal accessory** that changes every month and on holidays (Santa hat at Christmas). Since v2.3 the Mac app is signed and notarized, and files your bots make open right in the **Library**. [See all updates →](https://github.com/PandoraReads/botoffice/releases)
 >
 > **7 kinds of AI employees supported**: <picture><source media="(prefers-color-scheme: dark)" srcset="logos/grok-on-dark.svg"><img src="logos/grok.svg" height="16" alt=""></picture> **Grok Bot** · <img src="logos/codex.svg" height="16" alt=""> **OpenAI Codex** · <img src="logos/claude.svg" height="16" alt=""> **Claude Code** · <img src="logos/zcode.svg" height="16" alt=""> **Zhipu ZCode** · 🐱 **Tencent WorkBuddy** · <img src="logos/hermes.png" height="16" alt=""> **Hermes Agent** · 🧭 **Qoder**. Plus 10 command-line tools you can create as [CLI employees](#cli).
 > Connect whichever you use — employees from different sources can share one office, with status, messages, and the task board all on one screen. [See what's supported →](#agents)
-
-> [!IMPORTANT]
-> **BotOffice uses no extra tokens.**
->
-> The Bot employees in your office are Bots and AI projects you've already created on your own computer (Grok Bot, Codex, Claude Code, ZCode, WorkBuddy, Hermes, Qoder). BotOffice just brings them into one office. It never calls a model for you; conversations still happen in the original tools, on your own plans.
->
-> **CLI employees** are command-line tools such as Codex, Claude Code, Cursor CLI and GitHub Copilot CLI that BotOffice starts on your computer for you. They run on your own subscription or quota for that tool; BotOffice doesn't call a model for you or touch your billing.
->
-> **You can connect without a BotOffice membership.** Members unlock more office themes and Bot-creation prompts.
->
-> 💬 Chatting with Xiaohei, the front-desk cat, is optional and uses your own model and API key.
 
 <sub>Screenshots show the Chinese interface.</sub>
 
@@ -51,6 +40,17 @@ Your AI team keeps growing: Grok Bot writes and designs, Codex and Claude Code w
 <p align="center">
   <img src="screens/office-annotated-en.jpg" width="100%" alt="BotOffice feature map: group room, quota board, message bubbles, live feed, bot card and more">
 </p>
+
+> [!IMPORTANT]
+> **BotOffice uses no extra tokens.**
+>
+> The Bot employees in your office are Bots and AI projects you've already created on your own computer (Grok Bot, Codex, Claude Code, ZCode, WorkBuddy, Hermes, Qoder). BotOffice just brings them into one office. It never calls a model for you; conversations still happen in the original tools, on your own plans.
+>
+> **CLI employees** are command-line tools such as Codex, Claude Code, Cursor CLI and GitHub Copilot CLI that BotOffice starts on your computer for you. They run on your own subscription or quota for that tool; BotOffice doesn't call a model for you or touch your billing.
+>
+> **You can connect without a BotOffice membership.** Members unlock more office themes and Bot-creation prompts.
+>
+> 💬 Chatting with Xiaohei, the front-desk cat, is optional and uses your own model and API key.
 
 ## 👥 Group chat relay: Claude Code, Codex and Grok Bot hand off work in one meeting room
 
