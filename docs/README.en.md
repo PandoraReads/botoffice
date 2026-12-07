@@ -1,5 +1,8 @@
 <div align="center">
-  <img src="screens/hero-en.jpg" width="100%" alt="BotOffice: your AI employees in one cozy 3D office">
+  <img src="logo.svg" width="96" alt="BotOffice logo">
+  <h1>BotOffice</h1>
+  <p>Bring your AI employees into a cozy 3D office — see who's working, who needs your call, and which group is talking, at a glance.<br>
+  把你的 AI 员工们装进一间温馨的3D办公室：谁在干活、谁在等你拍板、哪个群在聊，一目了然。</p>
   <p>
     <a href="https://botoffice.ai"><img src="https://img.shields.io/badge/Website-botoffice.ai-E63946?style=for-the-badge" alt="Website botoffice.ai"></a>
     <a href="https://botoffice.ai/talent"><img src="https://img.shields.io/badge/Talent_Wall-573_Bots-16130F?style=for-the-badge" alt="Talent wall"></a>

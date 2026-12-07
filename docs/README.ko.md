@@ -1,5 +1,8 @@
 <div align="center">
-  <img src="screens/hero-en.jpg" width="100%" alt="BotOffice: AI 직원들을 아늑한 3D 사무실로">
+  <img src="logo.svg" width="96" alt="BotOffice logo">
+  <h1>BotOffice</h1>
+  <p>당신의 AI 직원들을 아늑한 3D 사무실로. 누가 일하는지, 누가 당신의 결정을 기다리는지, 어느 그룹이 대화 중인지 한눈에 보입니다.<br>
+  Bring your AI employees into a cozy 3D office — see who's working, who needs your call, and which group is talking, at a glance.</p>
   <p>
     <a href="https://botoffice.ai"><img src="https://img.shields.io/badge/공식_사이트-botoffice.ai-E63946?style=for-the-badge" alt="공식 사이트"></a>
     <a href="https://botoffice.ai/talent"><img src="https://img.shields.io/badge/인재풀-573_Bots-16130F?style=for-the-badge" alt="인재풀"></a>
