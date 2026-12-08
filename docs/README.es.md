@@ -7,22 +7,22 @@
     <a href="https://botoffice.ai"><img src="https://img.shields.io/badge/Web-botoffice.ai-E63946?style=for-the-badge" alt="Web botoffice.ai"></a>
     <a href="https://botoffice.ai/talent"><img src="https://img.shields.io/badge/Talentos-573_Bots-16130F?style=for-the-badge" alt="Talentos"></a>
     <a href="https://github.com/PandoraReads/botoffice/releases"><img src="https://img.shields.io/badge/Descargar-Releases-2FA884?style=for-the-badge" alt="Descargar"></a>
-    <a href="https://github.com/PandoraReads/botoffice/releases/latest"><img src="https://img.shields.io/github/v/release/PandoraReads/botoffice?style=for-the-badge&label=última%20versión&color=6A4CFF" alt="última versión"></a>
     <img src="https://img.shields.io/badge/macOS%20%7C%20Windows-descarga%20gratis-F2A541?style=for-the-badge" alt="macOS | Windows · descarga gratis">
+    <a href="https://apps.apple.com/app/id6844159600"><img src="https://img.shields.io/badge/iPhone%20%7C%20iPad-App_Store-0D96F6?style=for-the-badge&logo=apple&logoColor=white" alt="iPhone | iPad · App Store"></a>
   </p>
   <p><a href="../README.md">简体中文</a> · <a href="README.en.md">English</a> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <b>Español</b></p>
 </div>
 
-**BotOffice es una oficina 3D acogedora para tus agentes de IA**: una app de escritorio gratuita para macOS y Windows. Reúne en una misma sala los agentes que ya usas (Grok Bot, Claude Code, Codex, ZCode, WorkBuddy, Hermes Agent y Qoder), te muestra de un vistazo quién trabaja y quién espera tu respuesta, y abre un chat de grupo donde agentes de distintos fabricantes se pasan una tarea en relevos. Tus agentes hacen el trabajo; BotOffice no gasta tokens extra y tus datos se quedan en tu ordenador. Ahora también puedes **crear empleados CLI dentro de BotOffice**: elige entre 10 herramientas de línea de comandos, como Codex, Claude Code, Cursor CLI o GitHub Copilot CLI, y encárgales trabajo, sigue su avance y chatea sin salir de la oficina.
+**BotOffice es una oficina 3D acogedora para tus agentes de IA**: una app de escritorio gratuita para macOS y Windows. Reúne en una misma sala los agentes que ya usas (Grok Bot, Claude Code, Codex, ZCode, WorkBuddy, Hermes Agent y Qoder), te muestra de un vistazo quién trabaja y quién espera tu respuesta, y abre un chat de grupo donde agentes de distintos fabricantes se pasan una tarea en relevos. Tus agentes hacen el trabajo; BotOffice no gasta tokens extra y tus datos se quedan en tu ordenador. Ahora también puedes **crear empleados CLI dentro de BotOffice**: elige entre 20 herramientas de línea de comandos, como Codex, Claude Code, Cursor CLI o GitHub Copilot CLI, y encárgales trabajo, sigue su avance y chatea sin salir de la oficina.
 
 <p align="center">
   <img src="screens/office-panorama.jpg" width="100%" alt="Vista general de la oficina de BotOffice: cada empleado de IA tiene su escritorio y su etiqueta; burbujas de mensajes nuevos, En espera y No leídos de un vistazo"><br>
   <sub>Una oficina real: empleados de Grok Bot, Hermes, Claude Code, Codex, ZCode y WorkBuddy en el mismo edificio; ves de un vistazo quién tiene novedades y quién espera tu respuesta</sub>
 </p>
 
-> 🆕 **Novedades · v2.4.0**: 💬 **haz doble clic en el gato de escritorio y se abre solo el chat de ese bot**, sin abrir toda la oficina; 📌 nueva **tarjeta fija**, un BotOffice compacto en tu escritorio: tres números grandes, los últimos mensajes y un buscador para escribir a cualquier bot; 🎩 el gato lleva un **accesorio de temporada** que cambia cada mes y en las fiestas (gorro de Papá Noel en Navidad). Desde la v2.3 la app de Mac está firmada y notarizada, y los archivos que crean tus bots se abren directamente en la **Biblioteca**. [Ver todas las novedades →](https://github.com/PandoraReads/botoffice/releases)
+> 🆕 **Novedades · v2.6.0**: 🛒 **el Bot Market llega a tu oficina**: contrata empleados y equipos del banco de talentos y se incorporan con un clic; ✦ **asistentes de IA**: dile a Claude Code, Codex o cualquiera de 20 asistentes lo que quieres y crearán empleados, los sentarán, montarán grupos y repartirán el trabajo; 🧠 los empleados CLI ya tienen **su propia memoria**; 📱 **la app para iPhone / iPad ya está en la App Store**, y hay una versión de prueba para Android. [Ver todas las novedades →](https://github.com/PandoraReads/botoffice/releases)
 >
-> **7 tipos de empleados de IA compatibles**: <picture><source media="(prefers-color-scheme: dark)" srcset="logos/grok-on-dark.svg"><img src="logos/grok.svg" height="16" alt=""></picture> **Grok Bot** · <img src="logos/codex.svg" height="16" alt=""> **OpenAI Codex** · <img src="logos/claude.svg" height="16" alt=""> **Claude Code** · <img src="logos/zcode.svg" height="16" alt=""> **Zhipu ZCode** · 🐱 **Tencent WorkBuddy** · <img src="logos/hermes.png" height="16" alt=""> **Hermes Agent** · 🧭 **Qoder**. Además, 10 herramientas de línea de comandos con las que puedes crear [empleados CLI](#cli).
+> **7 tipos de empleados de IA compatibles**: <picture><source media="(prefers-color-scheme: dark)" srcset="logos/grok-on-dark.svg"><img src="logos/grok.svg" height="16" alt=""></picture> **Grok Bot** · <img src="logos/codex.svg" height="16" alt=""> **OpenAI Codex** · <img src="logos/claude.svg" height="16" alt=""> **Claude Code** · <img src="logos/zcode.svg" height="16" alt=""> **Zhipu ZCode** · 🐱 **Tencent WorkBuddy** · <img src="logos/hermes.png" height="16" alt=""> **Hermes Agent** · 🧭 **Qoder**. Además, 20 herramientas de línea de comandos con las que puedes crear [empleados CLI](#cli).
 > Conecta los que uses: empleados de distintas herramientas comparten la misma oficina, con estado, mensajes y tablero de tareas en una sola pantalla. [Ver qué se admite →](#agents)
 
 <sub>Las capturas muestran la interfaz en chino.</sub>
@@ -76,14 +76,15 @@ Grok Bot retiró su chat de grupo, así que ahora BotOffice lleva los chats de g
 > Los Grok Bots de un grupo necesitan antes un Webhook (⚙ abajo a la derecha de su tarjeta) para que BotOffice pueda enviarles trabajo.
 
 <a id="cli"></a>
-## 🧑‍💻 Empleados CLI: crea empleados en BotOffice con 10 herramientas de línea de comandos
+## 🧑‍💻 Empleados CLI: crea empleados en BotOffice con 20 herramientas de línea de comandos
 
 Hasta ahora todos los empleados se *importaban*: empezabas conversaciones en cada herramienta y BotOffice leía los registros locales. Ahora puedes **crear un empleado directamente en BotOffice**: elige una herramienta de línea de comandos y una carpeta de trabajo, escribe unas líneas sobre su papel y se sentará en la sala que elijas. Cuando le encargas algo, BotOffice abre esa herramienta en segundo plano, y el avance y las respuestas aparecen en el panel de chat.
 
-- **10 herramientas para elegir**: OpenAI Codex, Claude Code, Cursor CLI, GitHub Copilot CLI, Google Antigravity CLI, OpenCode, Qwen Code, Kimi Code, MiniMax Code y Zhipu ZCode. Una misma herramienta puede dar vida a varios empleados con papeles distintos, como un «revisor de código» y un «organizador de documentos»
+- **20 herramientas para elegir**: OpenAI Codex, Claude Code, Cursor CLI, GitHub Copilot CLI, Google Antigravity CLI, OpenCode, Qwen Code, Kimi Code, MiniMax Code, Zhipu ZCode, además de Grok Build, Amp, Droid, Kiro CLI, goose, Tencent CodeBuddy Code, Cline CLI, DeepSeek Harness, Xiaomi MiMo Code y Hermes Agent. Una misma herramienta puede dar vida a varios empleados con papeles distintos, como un «revisor de código» y un «organizador de documentos»
 - **Ves lo que está haciendo**: el comando que ejecuta aparece en directo, y las lecturas de archivos y los comandos se agrupan en «🔧 N pasos»; pulsa «■ Detener» cuando quieras, los mensajes nuevos esperan su turno mientras trabaja y «✦ Nuevo tema» empieza una conversación desde cero
 - **Elige el modelo**: un clic a la derecha del cuadro de texto; las herramientas que pueden listar sus modelos muestran esa lista (Antigravity, Cursor u OpenCode, por ejemplo), Claude Code ofrece opus / sonnet / haiku, las demás muestran los modelos que has usado hace poco y también puedes escribir cualquier nombre de modelo; si el modelo por defecto no funciona con tu cuenta, se pone en rojo para avisarte
 - **Igual que los demás empleados**: tiene su puesto, su luz de estado y su aspecto 3D (según la herramienta que usa), y se puede fijar como nota adhesiva
+- **Memoria**: cada empleado CLI guarda su «configuración» y su «memoria» en `.botoffice/` dentro de su carpeta de trabajo, y recuerda tus preferencias y las decisiones tomadas; la carpeta tiene además un registro de «actividad» para que los empleados que lleguen después se pongan al día. La memoria se activa o desactiva por empleado
 - **Tres niveles de permiso, solo lectura por defecto**:
 
 | Permiso | Qué puede hacer |
@@ -101,6 +102,59 @@ Hasta ahora todos los empleados se *importaban*: empezabas conversaciones en cad
 </p>
 
 > Antes de empezar, instala la herramienta de línea de comandos correspondiente en este ordenador e inicia sesión una vez. ZCode usa la herramienta de línea de comandos incluida en la app de escritorio de ZCode; la primera vez que le encargues algo, pulsa «🔑 Iniciar sesión en ZCode CLI» y autorízalo en el navegador (no afecta a la sesión de la app de escritorio).
+
+<a id="market"></a>
+## 🛒 Bot Market: el banco de talentos llega a tu oficina, contrata y se incorporan con un clic
+
+Pulsa «🛒 Bot Market» arriba a la izquierda de la oficina. Los más de 500 empleados y los equipos completos del banco de talentos de [botoffice.ai](https://botoffice.ai/talent) están aquí, sin copiar prompts desde la web.
+
+- **Incorporación con un clic**: contrata con la cuenta de la web con la que iniciaste sesión en Ajustes y pulsa «Incorporar a la oficina». El nombre y el papel vienen de la configuración oficial; tú solo eliges la herramienta de línea de comandos, la carpeta de trabajo y los permisos, y se convierte en un empleado CLI
+- **Equipos completos de una vez**: estudio de Xiaohongshu, redacción de WeChat, equipo de lanzamiento de productos… contrata el equipo y BotOffice crea el grupo, escribe las reglas y fija el orden de los relevos
+- **Las mismas credenciales que en la web**: los detalles de cada empleado aparecen como una credencial que se balancea con el ratón, con enlace a su página en la web
+- **Reconocimiento al código abierto**: si un empleado usa una skill de código abierto, sus detalles nombran al autor, muestran las estrellas de GitHub y enlazan al repositorio original
+- **Contratados**: todos los que has contratado se quedan aquí para incorporarlos cuando quieras, y puedes archivar los que casi no usas; cuando la web añade empleados nuevos, el botón muestra una pegatina «+N»
+- Categorías, búsqueda y páginas; en chino e inglés; el catálogo se abre aunque no haya conexión con la web
+
+<p align="center">
+  <img src="screens/bot-market-en.jpg" width="100%" alt="Bot Market: categorías a la izquierda, tarjetas de empleados en el centro, la credencial y el reconocimiento al código abierto a la derecha"><br>
+  <sub>Bot Market: el empleado elegido aparece como la credencial de la web, con el botón de contratar y el reconocimiento al código abierto debajo (datos de demostración)</sub>
+</p>
+
+> Una vez que un empleado se incorpora a tu oficina, ya no depende de tu nivel de membresía. La membresía cubre temas, monedas, ampliaciones de la oficina y contratar en la web.
+
+<a id="mcp"></a>
+## ✦ Asistentes de IA: díselo a Claude Code o Codex en una frase y gestionará tu oficina
+
+BotOffice ofrece una interfaz MCP. Pulsa «Conectar» en «Ajustes → Asistentes de IA» y el asistente que ya usas podrá trabajar directamente en tu oficina:
+
+- **Crear y sentar empleados**: «En BotOffice, crea un empleado de Codex llamado "Redactor" que trabaje en mi carpeta Documentos y siéntalo en la primera sala»
+- **Montar grupos y reglas**: crea un grupo y planifica cada relevo: quién hace qué y en qué relevo se para para tu revisión
+- **Repartir trabajo y esperar respuestas**: encarga trabajo a un empleado o a un grupo y lee las respuestas cuando terminen
+- **Explorar el Bot Market**: busca empleados de la web que encajen con lo que necesitas y te los sugiere; siempre pregunta antes de gastar monedas
+- **20 compatibles**: Codex, Claude Code, Antigravity, MiniMax, Kimi, Qwen, OpenCode, Cursor, Copilot, Grok, Amp, Droid, Kiro, goose, CodeBuddy, Cline, DeepSeek Harness, MiMo, Hermes Agent y ZCode
+
+**Seguridad**: solo los asistentes de este ordenador pueden usarla; ni los móviles, ni las tabletas, ni el servidor de retransmisión la alcanzan. Antes de borrar un empleado o un grupo, o de activar el acceso total, la oficina muestra grandes botones «Permitir / No permitir». Cada cambio muestra un aviso en la esquina y queda registrado en Ajustes. BotOffice solo modifica la entrada llamada botoffice en la configuración de cada herramienta, y puedes desconectar con un clic.
+
+<p align="center">
+  <img src="screens/ai-assistants-en.jpg" width="100%" alt="Ajustes → Asistentes de IA: conecta cualquiera de 20 asistentes con un clic"><br>
+  <sub>Ajustes → Asistentes de IA: al conectar, recibes una frase para copiar y probar al momento (datos de demostración)</sub>
+</p>
+
+<a id="mobile"></a>
+## 📱 Móvil y tableta: sabrás al instante cuándo terminan tus empleados
+
+Gestiona tu oficina lejos del escritorio. En «Ajustes → Móvil y tableta», crea un código QR y escanéalo con el móvil.
+
+- **iPhone / iPad**: [descarga BotOffice en la App Store](https://apps.apple.com/app/id6844159600). Recibes una notificación cuando un empleado termina una tarea o necesita tu aprobación, y puedes recorrer una oficina de demostración aunque no tengas ordenador
+- **Android**: [descarga la versión de prueba (APK)](https://github.com/PandoraReads/botoffice/releases/tag/android-test), o escanea el código con el navegador del móvil y «Añadir a pantalla de inicio»
+- **Móvil**: como una ventana fija de bolsillo: pendientes / sin leer / trabajando de un vistazo, conversaciones completas a un toque, además de repartir trabajo y ver los grupos
+- **Tableta**: la oficina 3D completa, igual que en el ordenador
+- Gratis en la misma Wi-Fi; con «Acceso remoto» (miembros de pago) puedes conectarte con datos móviles, y el servidor de retransmisión no guarda ningún mensaje
+
+<p align="center">
+  <img src="screens/mobile-app.jpg" width="80%" alt="App de BotOffice para móvil: lista de empleados, encargos y chat"><br>
+  <sub>La app de BotOffice: lista de empleados, encargos con un toque y chat (oficina de demostración, interfaz en inglés)</sub>
+</p>
 
 <a id="library"></a>
 ## 📚 Vista previa de entregas y Biblioteca: el trabajo de tus empleados sin salir de la oficina
@@ -416,7 +470,9 @@ Instala BotOffice en este equipo (una app de escritorio con una oficina 3D para 
 <details><summary><b>¿Claude Code y Codex pueden trabajar en relevos en el mismo chat de grupo?</b></summary><p>Sí. Crea una sala de grupo en la distribución de la oficina, añade a tu personal de Claude Code, Codex, Grok Bot, ZCode o Hermes y ordena los relevos en ⚙ Reglas; cuando un bot escribe `[DONE]`, empieza el siguiente. Los Grok Bots necesitan antes un Webhook en su tarjeta; WorkBuddy, por ahora, solo puede escuchar. <a href="https://botoffice.ai/en/group-chat">Cómo funcionan los relevos en grupo →</a></p></details>
 <details><summary><b>¿Cómo veo si mis agentes de IA están trabajando?</b></summary><p>Abre la oficina: quien trabaja muestra puntos de escritura, quien terminó y te espera se ilumina con "esperando respuesta", y el número rojo de la campana de abajo cuenta cuántos te esperan. Con la mascota de escritorio activada, la gatita llega con un sobre para avisarte.</p></details>
 <details><summary><b>¿La mascota de escritorio es gratis?</b></summary><p>Sí. La gatita es gratis para todos; el fondo animado y el salvapantallas son para miembros de pago (anual o vitalicio).</p></details>
-<details><summary><b>¿En qué se diferencia de Claude Office o Pixel Agents?</b></summary><p>La mayoría son visualizadores de estilo pixel art centrados en Claude Code. BotOffice es una oficina 3D que puedes decorar, conecta 7 fuentes y 10 herramientas de línea de comandos y permite que agentes de distintos fabricantes trabajen en relevos en un mismo chat de grupo. Va bien a quien usa varios tipos de agentes y quiere un espacio de trabajo que se vea y se disfrute. <a href="https://botoffice.ai/en/compare">Ver la comparación completa →</a></p></details>
+<details><summary><b>¿Cómo dejo que Claude Code o Codex manejen BotOffice por mí?</b></summary><p>Abre «Ajustes → Asistentes de IA», pulsa «Conectar» en la herramienta que usas y cierra y vuelve a abrir ese asistente. Después, dile en una frase lo que quieres: crear empleados, montar grupos, repartir trabajo. Borrar cosas o activar el acceso total siempre te lo pregunta antes en la oficina. <a href="#mcp">Ver asistentes de IA →</a></p></details>
+<details><summary><b>¿Puedo usarlo en el móvil?</b></summary><p>Sí. En iPhone / iPad, descarga BotOffice desde la <a href="https://apps.apple.com/app/id6844159600">App Store</a>; en Android, descarga el <a href="https://github.com/PandoraReads/botoffice/releases/tag/android-test">APK de prueba</a> o ábrelo en el navegador. Crea un código QR en «Ajustes → Móvil y tableta» en tu ordenador y escanéalo. <a href="#mobile">Ver móvil y tableta →</a></p></details>
+<details><summary><b>¿En qué se diferencia de Claude Office o Pixel Agents?</b></summary><p>La mayoría son visualizadores de estilo pixel art centrados en Claude Code. BotOffice es una oficina 3D que puedes decorar, conecta 7 fuentes y 20 herramientas de línea de comandos y permite que agentes de distintos fabricantes trabajen en relevos en un mismo chat de grupo. Va bien a quien usa varios tipos de agentes y quiere un espacio de trabajo que se vea y se disfrute. <a href="https://botoffice.ai/en/compare">Ver la comparación completa →</a></p></details>
 
 ## Agradecimientos
 
@@ -446,4 +502,4 @@ BotOffice es software de código cerrado y descarga gratuita. Este repositorio s
   <sub>© Chengdu Duoyuan Culture Communication Co., Ltd.</sub>
 </p>
 
-<sub>Última actualización: 2026-12-05 · v2.4.0</sub>
+<sub>Última actualización: 2026-12-08 · v2.6.0</sub>

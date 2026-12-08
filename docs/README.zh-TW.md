@@ -7,22 +7,22 @@
     <a href="https://botoffice.ai"><img src="https://img.shields.io/badge/官網-botoffice.ai-E63946?style=for-the-badge" alt="官網 botoffice.ai"></a>
     <a href="https://botoffice.ai/talent"><img src="https://img.shields.io/badge/人才庫-573_位_Bot-16130F?style=for-the-badge" alt="人才庫"></a>
     <a href="https://github.com/PandoraReads/botoffice/releases"><img src="https://img.shields.io/badge/下載-Releases-2FA884?style=for-the-badge" alt="下載"></a>
-    <a href="https://github.com/PandoraReads/botoffice/releases/latest"><img src="https://img.shields.io/github/v/release/PandoraReads/botoffice?style=for-the-badge&label=最新版本&color=6A4CFF" alt="最新版本"></a>
     <img src="https://img.shields.io/badge/macOS%20%7C%20Windows-免費下載-F2A541?style=for-the-badge" alt="macOS | Windows · 免費下載">
+    <a href="https://apps.apple.com/app/id6844159600"><img src="https://img.shields.io/badge/iPhone%20%7C%20iPad-App_Store-0D96F6?style=for-the-badge&logo=apple&logoColor=white" alt="iPhone | iPad · App Store"></a>
   </p>
   <p><a href="../README.md">简体中文</a> · <a href="README.en.md">English</a> · <b>繁體中文</b> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.es.md">Español</a></p>
 </div>
 
-**BotOffice 是一間給 AI 員工的 3D 辦公室**（免費桌面應用程式，macOS / Windows）。它把你已經在用的 Grok Bot、Claude Code、Codex、ZCode、WorkBuddy、Hermes Agent 和 Qoder 請進同一間辦公室：誰在做事、誰在等你拍板，一眼可見；拉一個群，不同廠商的 Agent 就能在會議室裡接力完成任務。做事的是你自己的 Agent，BotOffice 不額外消耗 Token，資料只留在你的電腦上。現在還能**直接在 BotOffice 裡新建 CLI 員工**：Codex、Claude Code、Cursor CLI、GitHub Copilot CLI 等 10 家命令列任你選，派活、看進度、聊天都不用離開辦公室。
+**BotOffice 是一間給 AI 員工的 3D 辦公室**（免費桌面應用程式，macOS / Windows）。它把你已經在用的 Grok Bot、Claude Code、Codex、ZCode、WorkBuddy、Hermes Agent 和 Qoder 請進同一間辦公室：誰在做事、誰在等你拍板，一眼可見；拉一個群，不同廠商的 Agent 就能在會議室裡接力完成任務。做事的是你自己的 Agent，BotOffice 不額外消耗 Token，資料只留在你的電腦上。現在還能**直接在 BotOffice 裡新建 CLI 員工**：Codex、Claude Code、Cursor CLI、GitHub Copilot CLI 等 20 家命令列任你選，派活、看進度、聊天都不用離開辦公室。
 
 <p align="center">
   <img src="screens/office-panorama.jpg" width="100%" alt="BotOffice 辦公室全景：每位 AI 員工有自己的工位和名牌，新訊息氣泡、等我回覆、未讀一眼看清"><br>
   <sub>真實辦公室：Grok Bot、Hermes、Claude Code、Codex、ZCode、WorkBuddy 的員工坐在同一棟樓裡，誰有新訊息、誰在等你回覆一眼看清</sub>
 </p>
 
-> 🆕 **最近更新 · v2.4.0**：💬 **雙擊桌寵小黑，直接彈出那位員工的對話小窗**，不用打開整個辦公室；📌 新增**常駐卡片**——精簡版 BotOffice 常駐桌面，三個大數字 + 最近訊息，還能搜尋員工直接發訊息；🎩 小黑每個月、每個節日換一款**四季配飾**，聖誕戴聖誕帽、春節戴福字紅帽。v2.3 起 Mac 版已通過蘋果簽章和公證，員工做的文件都能在**資料庫**裡直接預覽。[查看全部更新 →](https://github.com/PandoraReads/botoffice/releases)
+> 🆕 **最近更新 · v2.6.0**：🛒 **Bot 市場搬進辦公室**——官網人才庫的員工和群聊組合，雇用後一鍵入職；✦ **AI 助手接入**——在 Claude Code、Codex 等 20 家 AI 助手裡說一句話，就能建員工、排座位、建群、派活；🧠 CLI 員工有了**自己的記憶**；📱 **iPhone / iPad App 已上架 App Store**，Android 也有測試版。[查看全部更新 →](https://github.com/PandoraReads/botoffice/releases)
 >
-> **支援 7 種 AI 員工來源**：<picture><source media="(prefers-color-scheme: dark)" srcset="logos/grok-on-dark.svg"><img src="logos/grok.svg" height="16" alt=""></picture> **Grok Bot** · <img src="logos/codex.svg" height="16" alt=""> **OpenAI Codex** · <img src="logos/claude.svg" height="16" alt=""> **Claude Code** · <img src="logos/zcode.svg" height="16" alt=""> **智譜 ZCode** · 🐱 **騰訊 WorkBuddy** · <img src="logos/hermes.png" height="16" alt=""> **Hermes Agent** · 🧭 **Qoder**。另有 10 家命令列可以直接新建成 [CLI 員工](#cli)。
+> **支援 7 種 AI 員工來源**：<picture><source media="(prefers-color-scheme: dark)" srcset="logos/grok-on-dark.svg"><img src="logos/grok.svg" height="16" alt=""></picture> **Grok Bot** · <img src="logos/codex.svg" height="16" alt=""> **OpenAI Codex** · <img src="logos/claude.svg" height="16" alt=""> **Claude Code** · <img src="logos/zcode.svg" height="16" alt=""> **智譜 ZCode** · 🐱 **騰訊 WorkBuddy** · <img src="logos/hermes.png" height="16" alt=""> **Hermes Agent** · 🧭 **Qoder**。另有 20 家命令列可以直接新建成 [CLI 員工](#cli)。
 > 裝了哪個就接哪個，不同來源的員工可以坐在同一間辦公室，狀態、訊息、任務看板一屏看完。[看看都支援什麼 →](#agents)
 
 ---
@@ -74,14 +74,15 @@ Grok Bot 官方下架了群聊，BotOffice 把群聊搬進了自己家：在「�
 > 群裡的 Grok Bot 要先在工位卡右下角 ⚙ 設好 Webhook，BotOffice 才能派工給它。
 
 <a id="cli"></a>
-## 🧑‍💻 CLI 員工：在 BotOffice 裡直接新建員工，10 家命令列可選
+## 🧑‍💻 CLI 員工：在 BotOffice 裡直接新建員工，20 家命令列可選
 
 以前辦公室裡的員工都是「匯入」的：你先在各家工具裡開好對話，BotOffice 讀本機紀錄。現在可以**直接在 BotOffice 裡新建一位員工**：選一個命令列、一個工作資料夾，寫幾句角色說明，它就坐進你選的房間。派活後 BotOffice 在背景啟動對應的命令列幹活，進度和回覆都在對話面板裡。
 
-- **10 家可選**：OpenAI Codex、Claude Code、Cursor CLI、GitHub Copilot CLI、Google Antigravity CLI、OpenCode、通義 Qwen Code、Kimi Code、MiniMax Code、智譜 ZCode。同一個工具可以開好幾位不同角色的員工，比如「程式碼審查員」「文件整理員」
+- **20 家可選**：OpenAI Codex、Claude Code、Cursor CLI、GitHub Copilot CLI、Google Antigravity CLI、OpenCode、通義 Qwen Code、Kimi Code、MiniMax Code、智譜 ZCode，以及 Grok Build、Amp、Droid、Kiro CLI、goose、騰訊 CodeBuddy Code、Cline CLI、DeepSeek Harness、小米 MiMo Code、Hermes Agent。同一個工具可以開好幾位不同角色的員工，比如「程式碼審查員」「文件整理員」
 - **看得見它在做什麼**：正在跑的指令即時顯示，讀檔、跑指令收成「🔧 做了 N 步」；隨時「■ 停止」，手上有活時新訊息自動排隊，「✦ 開新話題」開一段新對話
 - **模型自己選**：輸入框右側點一下就能換模型；能列出模型的命令列直接列（比如 Antigravity、Cursor、OpenCode 讀它自己的模型清單），Claude Code 可選 opus / sonnet / haiku，其餘列出你最近用過的，也能自己輸入；預設模型用不了時會標紅提醒
 - **和其他員工一樣**：有工位、狀態燈和 3D 造型（跟著它用的命令列走），能置頂成便利貼
+- **有記憶**：每位 CLI 員工在工作資料夾的 `.botoffice/` 裡有自己的「設定」和「記憶」，記住你的偏好和定下的決定；同一個資料夾還有一份「動態」，後來進這個資料夾的員工也能接上前情。每位員工都能單獨開關
 - **三級權限，新建時預設唯讀**：
 
 | 權限 | 能做什麼 |
@@ -99,6 +100,59 @@ Grok Bot 官方下架了群聊，BotOffice 把群聊搬進了自己家：在「�
 </p>
 
 > 使用前，在這台電腦上裝好對應的命令列並登入一次。ZCode 用的是 ZCode 桌面版內建的命令列，第一次派活時點「🔑 登入 ZCode 命令列」，在瀏覽器裡授權一下就好（不影響桌面版的登入）。
+
+<a id="market"></a>
+## 🛒 Bot 市場：官網人才庫搬進辦公室，雇用後一鍵入職
+
+點辦公室左上角的「🛒 Bot 市場」，[botoffice.ai](https://botoffice.ai/talent) 人才庫裡的 500 多位員工和整組的群聊組合都在這裡，不用再去官網複製提示詞。
+
+- **一鍵入職**：用設定裡登入的官網帳號雇用，點「入職到辦公室」，名字和角色說明按官網的設定填好，你只要選命令列、工作資料夾和權限，它就成了一位 CLI 員工
+- **群聊組合整組入職**：小紅書圖文部、公眾號編輯部、電商上新組……一次雇齊，自動建好群、寫好群規和接力順序
+- **官網同款工牌**：每位員工的詳情是一張會跟著滑鼠輕輕晃的工牌；能一鍵跳到官網詳情頁
+- **向開源致謝**：員工用到的開源技能，詳情裡寫明原作者、GitHub 星星數和原倉庫連結
+- **已雇用**：雇過的員工和組合都在這裡，隨時再入職，不常用的可以封存；官網一上新，按鈕上會貼出「+N」
+- 分類、搜尋、分頁；中英文介面都支援；連不上官網時照樣能看員工名冊
+
+<p align="center">
+  <img src="screens/bot-market.jpg" width="100%" alt="Bot 市場：左邊分類，中間員工卡片，右邊是官網同款工牌和開源技能致謝"><br>
+  <sub>Bot 市場：選中的員工以官網同款工牌展示，下面是雇用按鈕和開源技能致謝（示範資料）</sub>
+</p>
+
+> 員工一旦入職到你的辦公室，就不再受會員等級限制。會員權益管的是裝修主題、金幣、辦公室擴容和雇用官網員工。
+
+<a id="mcp"></a>
+## ✦ AI 助手接入：在 Claude Code、Codex 裡說一句話，讓它幫你管辦公室
+
+BotOffice 提供了一個 MCP 介面。在「設定 → AI 助手接入」裡點一下「一鍵接入」，你平時用的 AI 助手就能直接操作辦公室：
+
+- **建員工、排座位**：「幫我在 BotOffice 裡新建一個叫『寫手』的 Codex 員工，工作資料夾用我的『文稿』，放進第一個房間」
+- **建群、寫群規**：拉一個群，排好接力的每一棒，誰做什麼、哪一棒停下來等你審核
+- **派活、等回覆**：給員工或群派活，等它們做完再把回覆讀回來
+- **逛 Bot 市場**：按你的需求找合適的官網員工，推薦給你雇用；花金幣之前一定先問你
+- **支援 20 家**：Codex、Claude Code、Antigravity、MiniMax、Kimi、Qwen、OpenCode、Cursor、Copilot、Grok、Amp、Droid、Kiro、goose、CodeBuddy、Cline、DeepSeek Harness、MiMo、Hermes Agent、ZCode
+
+**安全**：只認這台電腦上的 AI 助手，手機、平板和中轉伺服器都碰不到這個介面；刪員工、刪群、開「完全放開」權限前，辦公室裡會彈出大按鈕讓你點「允許 / 不允許」；AI 助手每改一次，右下角都會提示，設定裡有完整紀錄；只改各家設定裡名為 botoffice 的那一條，隨時一鍵斷開。
+
+<p align="center">
+  <img src="screens/ai-assistants.jpg" width="100%" alt="設定 → AI 助手接入：20 家 AI 助手一鍵接入"><br>
+  <sub>設定 → AI 助手接入：接好後會給一句可以直接複製去問的話（示範資料）</sub>
+</p>
+
+<a id="mobile"></a>
+## 📱 手機 / 平板：員工做完事，手機馬上知道
+
+不在電腦前也能管辦公室。在「設定 → 手機 / 平板」裡點「產生連線 QR 碼」，用手機掃一下就連上了。
+
+- **iPhone / iPad**：[在 App Store 下載 BotOffice](https://apps.apple.com/app/id6844159600)。員工做完事、或有操作等你核准時，手機會收到通知；沒有電腦也能先逛逛示範辦公室
+- **Android**：[下載測試版安裝檔（APK）](https://github.com/PandoraReads/botoffice/releases/tag/android-test)，或直接用手機瀏覽器掃碼開啟，再「加到主畫面」
+- **手機**：像口袋裡的常駐小窗——等我回覆 / 未讀 / 在做事一眼看清，點開就是完整對話，能派活、看群聊
+- **平板**：全螢幕 3D 辦公室，和電腦上一樣點員工、開對話、看群聊室
+- 同一個 Wi-Fi 下免費；開了「離家也能用」（付費會員），在外面用行動網路也能連回電腦，中轉不保存任何訊息
+
+<p align="center">
+  <img src="screens/mobile-app.jpg" width="80%" alt="BotOffice 手機 App：員工列表、一鍵派活、對話"><br>
+  <sub>BotOffice App：員工列表、一鍵派活、對話（英文介面，示範辦公室）</sub>
+</p>
 
 <a id="library"></a>
 ## 📚 成果預覽與資料庫：員工做的東西，不用切出去看
@@ -140,7 +194,7 @@ BotOffice 只**讀取你電腦上**這些 AI 工具的本機紀錄，不用改�
 - **自動偵測，也能手動指定**：系統設定裡能看到每一家有沒有連上；裝在非預設位置的，點「手動選擇資料夾」指給 BotOffice 就行
 - **狀態燈**：在幹活的員工頭頂冒「正在輸入」的小點點，幹完等你看的亮「等你回覆」
 - **員工卡片**：最新回覆、正在跑的命令或在改的檔案、這個專案最近的幾段對話，一張卡片看完
-- **還能直接新建**：Codex、Claude Code、ZCode、Cursor CLI、GitHub Copilot CLI 等 10 家命令列也能在 BotOffice 裡新建成 CLI 員工，由 BotOffice 幫你啟動命令列幹活，[看這裡 →](#cli)
+- **還能直接新建**：Codex、Claude Code、ZCode、Cursor CLI、GitHub Copilot CLI 等 20 家命令列也能在 BotOffice 裡新建成 CLI 員工，由 BotOffice 幫你啟動命令列幹活，[看這裡 →](#cli)
 
 <p align="center">
   <img src="screens/agents.jpg" width="100%" alt="各家員工的造型：Codex 墨綠終端小帽、Claude Code 學士帽、ZCode 頭頂墨鏡、WorkBuddy 貓耳毛線帽、Hermes 翅膀信使帽">
@@ -402,8 +456,8 @@ BotOffice 在你本機執行，**讀取**你電腦上 Grok Bot、Codex、Claude 
 <details><summary><b>Mac 打開時提示「已損毀，無法打開」怎麼辦？</b></summary><p>v2.3.1 起 Mac 版已通過蘋果簽章和公證，下載最新版雙擊就能打開。還在用更早的版本遇到這個提示：檔案沒壞，是 macOS 攔下了沒簽章的舊版。在「設定 → 關於 → 檢查更新」裡升級到最新版即可；暫時不想升級，就把 BotOffice 拖進「應用程式」後在終端機執行 <code>xattr -cr /Applications/BotOffice.app</code>，再按右鍵 → 打開。</p></details>
 <details><summary><b>需要會寫程式碼嗎？</b></summary><p>不需要。安裝、匯入、佈置都在介面裡點幾下完成。</p></details>
 <details><summary><b>BotOffice 收費嗎？</b></summary><p>本體免費，預設裝修「辦公室」永久可用。付費的是裝修主題、擴容和會員權益，詳見 <a href="https://botoffice.ai/pricing">會員方案</a>。</p></details>
-<details><summary><b>支援哪些 AI 員工？</b></summary><p>Grok Bot、OpenAI Codex、Claude Code、智譜 ZCode、騰訊 WorkBuddy、Hermes Agent、Qoder。Codex、Claude Code、ZCode、WorkBuddy、Qoder 按專案資料夾分員工；Grok Bot 還能看群聊和額度，Hermes 還能看內建的任務看板和 token 用量。不同來源的員工可以坐在同一間辦公室。Claude 桌面版裡的一般聊天和 Cowork、Qoder 的 QBot 都在雲端，讀不到。另外，Codex、Claude Code、Cursor CLI、GitHub Copilot CLI 等 10 家命令列還能在 BotOffice 裡直接新建成 CLI 員工。</p></details>
-<details><summary><b>CLI 員工和匯入的員工有什麼不同？</b></summary><p>匯入的員工是你已經在各家工具裡開好的對話，BotOffice 讀它們留在電腦上的紀錄。CLI 員工是你在 BotOffice 裡新建的：選好命令列（Codex、Claude Code、Cursor CLI、GitHub Copilot CLI 等 10 家）和工作資料夾，派活後 BotOffice 在本機啟動這個命令列去做，進度、回覆和停止都在對話面板裡。同一個工具可以開好幾位不同角色的員工。 <a href="#cli">看 CLI 員工 →</a></p></details>
+<details><summary><b>支援哪些 AI 員工？</b></summary><p>Grok Bot、OpenAI Codex、Claude Code、智譜 ZCode、騰訊 WorkBuddy、Hermes Agent、Qoder。Codex、Claude Code、ZCode、WorkBuddy、Qoder 按專案資料夾分員工；Grok Bot 還能看群聊和額度，Hermes 還能看內建的任務看板和 token 用量。不同來源的員工可以坐在同一間辦公室。Claude 桌面版裡的一般聊天和 Cowork、Qoder 的 QBot 都在雲端，讀不到。另外，Codex、Claude Code、Cursor CLI、GitHub Copilot CLI 等 20 家命令列還能在 BotOffice 裡直接新建成 CLI 員工。</p></details>
+<details><summary><b>CLI 員工和匯入的員工有什麼不同？</b></summary><p>匯入的員工是你已經在各家工具裡開好的對話，BotOffice 讀它們留在電腦上的紀錄。CLI 員工是你在 BotOffice 裡新建的：選好命令列（Codex、Claude Code、Cursor CLI、GitHub Copilot CLI 等 20 家）和工作資料夾，派活後 BotOffice 在本機啟動這個命令列去做，進度、回覆和停止都在對話面板裡。同一個工具可以開好幾位不同角色的員工。 <a href="#cli">看 CLI 員工 →</a></p></details>
 <details><summary><b>員工做出來的 PPT、文件能在 BotOffice 裡看嗎？</b></summary><p>能。員工新建或改過的檔案會在對話裡列成一張交付清單，PPT、Word、Excel、網頁、音訊、影片、程式碼都能直接預覽，Markdown 還能直接編輯。點辦公室裡的書架進資料庫，所有員工的成果都在那裡，可以篩選、搜尋，也能把你自己的資料夾（例如 Obsidian 倉庫）加進來。 <a href="#library">看成果預覽與資料庫 →</a></p></details>
 <details><summary><b>CLI 員工會亂改我的檔案嗎？</b></summary><p>新建時要選權限，預設是「唯讀」：只讀檔案、查資料、回答問題，不改任何東西。「可改工作資料夾」只能在你選的那個資料夾裡讀寫和跑指令；「完全放開」要在這台電腦上二次確認才能打開。權限之後隨時能在設定裡改，正在做的活也能隨時停止。</p></details>
 <details><summary><b>換電腦了，買過的裝修還在嗎？</b></summary><p>在。裝修跟著賬號走，在新電腦上登入同一個賬號就會自動重新下載。</p></details>
@@ -414,7 +468,9 @@ BotOffice 在你本機執行，**讀取**你電腦上 Grok Bot、Codex、Claude 
 <details><summary><b>Claude Code 和 Codex 能在同一個群裡接力嗎？</b></summary><p>能。在「辦公室布置」裡建一個群聊房間，把 Claude Code、Codex、Grok Bot、ZCode、Hermes 的員工拉進來，在「⚙ 群規」裡排好每一棒，一棒寫完「【完成】」就自動交給下一棒。Grok Bot 要先在工位卡設好 Webhook；WorkBuddy 暫時只能旁聽。 <a href="https://botoffice.ai/group-chat">看群聊接力的完整介紹 →</a></p></details>
 <details><summary><b>怎麼一眼看出我的 AI Agent 有沒有在做事？</b></summary><p>打開辦公室就行：在做事的員工頭頂冒「正在輸入」的小點點，做完等你看的亮「等你回覆」，底部鈴鐺上的紅色數字是在等你回話的人數。開著桌寵小黑的話，它會抱著信封跑來報信。</p></details>
 <details><summary><b>桌寵免費嗎？</b></summary><p>免費。桌寵小黑所有人都能用；動態桌布和螢幕保護程式是付費會員（年度 / 終身）權益。</p></details>
-<details><summary><b>和 Claude Office、Pixel Agents 這類工具有什麼不同？</b></summary><p>它們大多是像素風、以 Claude Code 為主的視覺化。BotOffice 是一間可以裝修的 3D 辦公室，同時接 7 種來源和 10 家命令列，還能把不同廠商的 Agent 拉進同一個群接力做事；適合同時用好幾種 Agent、想要一個看得見又有陪伴感的工作台的人。 <a href="https://botoffice.ai/compare">看詳細對比 →</a></p></details>
+<details><summary><b>怎麼讓 Claude Code、Codex 幫我操作 BotOffice？</b></summary><p>打開「設定 → AI 助手接入」，在你用的那一家點「一鍵接入」，然後把那個 AI 助手完全退出再重開。之後直接用一句話告訴它要做什麼，例如新建員工、建群、派活。刪除和開「完全放開」權限這些操作，辦公室裡會先彈窗問你。 <a href="#mcp">看 AI 助手接入 →</a></p></details>
+<details><summary><b>手機上能用嗎？</b></summary><p>能。iPhone / iPad 在 <a href="https://apps.apple.com/app/id6844159600">App Store</a> 下載 BotOffice；Android 可以下載<a href="https://github.com/PandoraReads/botoffice/releases/tag/android-test">測試版 APK</a>，或用瀏覽器掃碼開啟。在電腦上的「設定 → 手機 / 平板」產生 QR 碼，掃一下就連上。 <a href="#mobile">看手機 / 平板 →</a></p></details>
+<details><summary><b>和 Claude Office、Pixel Agents 這類工具有什麼不同？</b></summary><p>它們大多是像素風、以 Claude Code 為主的視覺化。BotOffice 是一間可以裝修的 3D 辦公室，同時接 7 種來源和 20 家命令列，還能把不同廠商的 Agent 拉進同一個群接力做事；適合同時用好幾種 Agent、想要一個看得見又有陪伴感的工作台的人。 <a href="https://botoffice.ai/compare">看詳細對比 →</a></p></details>
 
 ## 致謝
 
@@ -444,4 +500,4 @@ BotOffice 是免費下載的閉源軟體。本倉庫只發布安裝包、更新�
   <sub>© 成都哆元文化传播有限公司</sub>
 </p>
 
-<sub>最後更新：2026-12-05 · v2.4.0</sub>
+<sub>最後更新：2026-12-08 · v2.6.0</sub>
