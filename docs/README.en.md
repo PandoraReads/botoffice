@@ -8,7 +8,7 @@
     <a href="https://botoffice.ai/talent"><img src="https://img.shields.io/badge/Talent_Wall-573_Bots-16130F?style=for-the-badge" alt="Talent wall"></a>
     <a href="https://github.com/PandoraReads/botoffice/releases"><img src="https://img.shields.io/badge/Download-Releases-2FA884?style=for-the-badge" alt="Download"></a>
     <img src="https://img.shields.io/badge/macOS%20%7C%20Windows-free%20download-F2A541?style=for-the-badge" alt="macOS | Windows · free download">
-    <a href="https://apps.apple.com/us/app/id6844159600"><img src="https://img.shields.io/badge/iPhone%20%7C%20iPad-US_App_Store-0D96F6?style=for-the-badge&logo=apple&logoColor=white" alt="iPhone | iPad · US App Store"></a>
+    <a href="https://apps.apple.com/app/id6844159600"><img src="https://img.shields.io/badge/iPhone%20%7C%20iPad-App_Store-0D96F6?style=for-the-badge&logo=apple&logoColor=white" alt="iPhone | iPad · App Store"></a>
   </p>
   <p><a href="../README.md">简体中文</a> · <b>English</b> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.es.md">Español</a></p>
 </div>
@@ -20,7 +20,7 @@
   <sub>A real office: employees from Grok Bot, Hermes, Claude Code, Codex, ZCode and WorkBuddy share one building — see who has news and who is waiting on you at a glance</sub>
 </p>
 
-> 🆕 **What's new · v2.6.0**: 🛒 **The Bot Market moves into your office** — hire employees and team combos from the talent pool and they join in one click; ✦ **AI assistants** — tell Claude Code, Codex or any of 20 AI assistants what you want, and they create employees, seat them, set up groups and hand out work; 🧠 CLI employees now have **their own memory**; 📱 **the iPhone / iPad app is on the US App Store**, with a test build for Android. [See all updates →](https://github.com/PandoraReads/botoffice/releases)
+> 🆕 **What's new · v2.6.0**: 🛒 **The Bot Market moves into your office** — hire employees and team combos from the talent pool and they join in one click; ✦ **AI assistants** — tell Claude Code, Codex or any of 20 AI assistants what you want, and they create employees, seat them, set up groups and hand out work; 🧠 CLI employees now have **their own memory**; 📱 **the iPhone / iPad app is on the App Store**, with a test build for Android. [See all updates →](https://github.com/PandoraReads/botoffice/releases)
 >
 > **7 kinds of AI employees supported**: <picture><source media="(prefers-color-scheme: dark)" srcset="logos/grok-on-dark.svg"><img src="logos/grok.svg" height="16" alt=""></picture> **Grok Bot** · <img src="logos/codex.svg" height="16" alt=""> **OpenAI Codex** · <img src="logos/claude.svg" height="16" alt=""> **Claude Code** · <img src="logos/zcode.svg" height="16" alt=""> **Zhipu ZCode** · 🐱 **Tencent WorkBuddy** · <img src="logos/hermes.png" height="16" alt=""> **Hermes Agent** · 🧭 **Qoder**. Plus 20 command-line tools you can create as [CLI employees](#cli).
 > Connect whichever you use — employees from different sources can share one office, with status, messages, and the task board all on one screen. [See what's supported →](#agents)
@@ -145,7 +145,7 @@ BotOffice offers an MCP interface. Click "Connect" in "Settings → AI assistant
 
 Run your office away from your desk. In "Settings → Phone & tablet", create a QR code and scan it with your phone.
 
-- **iPhone / iPad**: [download BotOffice on the App Store (US only for now)](https://apps.apple.com/us/app/id6844159600). You get a notification when an employee finishes a task or needs your approval, and you can tour a demo office even without a computer
+- **iPhone / iPad**: [download BotOffice on the App Store](https://apps.apple.com/app/id6844159600). You get a notification when an employee finishes a task or needs your approval, and you can tour a demo office even without a computer
 - **Android**: [download the test build (APK)](https://github.com/PandoraReads/botoffice/releases/tag/android-test), or scan the code with your phone's browser and "Add to Home Screen"
 - **Phone**: like a pocket-sized pinned window — waiting / unread / working at a glance, full conversations a tap away, plus dispatching and group chats
 - **Tablet**: the full 3D office, just like on your computer
@@ -471,7 +471,7 @@ Please install BotOffice (a 3D office desktop app for AI employees: Grok Bot, Co
 <details><summary><b>How can I see whether my AI agents are working?</b></summary><p>Just open the office: bots that are working show typing dots, bots waiting on you light up "awaiting reply", and the red number on the bell at the bottom counts who is waiting. With the desk pet on, the cat hops over with an envelope to tell you.</p></details>
 <details><summary><b>Is the desk pet free?</b></summary><p>Yes. The desk pet cat is free for everyone; live wallpaper and screensaver are for paid members (annual or lifetime).</p></details>
 <details><summary><b>How do I let Claude Code or Codex work BotOffice for me?</b></summary><p>Open "Settings → AI assistants", click "Connect" on the tool you use, then fully quit and reopen that assistant. After that, just tell it what to do in a sentence — create employees, set up groups, hand out work. Deleting things and turning on Full access always ask you in the office first. <a href="#mcp">See AI assistants →</a></p></details>
-<details><summary><b>Can I use it on my phone?</b></summary><p>Yes. On iPhone / iPad, download BotOffice from the <a href="https://apps.apple.com/us/app/id6844159600">App Store</a> (US only for now); on Android, download the <a href="https://github.com/PandoraReads/botoffice/releases/tag/android-test">test APK</a> or open it in your browser. Create a QR code in "Settings → Phone & tablet" on your computer and scan it. <a href="#mobile">See Phone & tablet →</a></p></details>
+<details><summary><b>Can I use it on my phone?</b></summary><p>Yes. On iPhone / iPad, download BotOffice from the <a href="https://apps.apple.com/app/id6844159600">App Store</a>; on Android, download the <a href="https://github.com/PandoraReads/botoffice/releases/tag/android-test">test APK</a> or open it in your browser. Create a QR code in "Settings → Phone & tablet" on your computer and scan it. <a href="#mobile">See Phone & tablet →</a></p></details>
 <details><summary><b>How is it different from Claude Office or Pixel Agents?</b></summary><p>Those are mostly pixel-art visualizers built around Claude Code. BotOffice is a 3D office you can decorate, connects 7 sources plus 20 command-line tools, and lets agents from different vendors hand off work in one group chat. It suits people who juggle several kinds of agents and want a workspace they can see and enjoy. <a href="https://botoffice.ai/en/compare">See the full comparison →</a></p></details>
 
 ## Acknowledgements
