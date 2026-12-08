@@ -8,7 +8,7 @@
     <a href="https://botoffice.ai/talent"><img src="https://img.shields.io/badge/人才库-573_位_Bot-16130F?style=for-the-badge" alt="人才库"></a>
     <a href="https://github.com/PandoraReads/botoffice/releases"><img src="https://img.shields.io/badge/下载-Releases-2FA884?style=for-the-badge" alt="下载"></a>
     <img src="https://img.shields.io/badge/macOS%20%7C%20Windows-免费下载-F2A541?style=for-the-badge" alt="macOS | Windows · 免费下载">
-    <a href="https://apps.apple.com/app/id6844159600"><img src="https://img.shields.io/badge/iPhone%20%7C%20iPad-App_Store-0D96F6?style=for-the-badge&logo=apple&logoColor=white" alt="iPhone | iPad · App Store"></a>
+    <a href="https://apps.apple.com/us/app/id6844159600"><img src="https://img.shields.io/badge/iPhone%20%7C%20iPad-US_App_Store-0D96F6?style=for-the-badge&logo=apple&logoColor=white" alt="iPhone | iPad · US App Store"></a>
   </p>
   <p><b>简体中文</b> · <a href="docs/README.en.md">English</a> · <a href="docs/README.zh-TW.md">繁體中文</a> · <a href="docs/README.ja.md">日本語</a> · <a href="docs/README.ko.md">한국어</a> · <a href="docs/README.es.md">Español</a></p>
 </div>
@@ -20,7 +20,7 @@
   <sub>真实办公室：Grok Bot、Hermes、Claude Code、Codex、ZCode、WorkBuddy 的员工坐在同一栋楼里，谁有新消息、谁在等你回复一眼看清</sub>
 </p>
 
-> 🆕 **最近更新 · v2.6.0**：🛒 **Bot 市场搬进办公室**——官网人才库的员工和群聊组合，雇佣后一键入职；✦ **AI 助手接入**——在 Claude Code、Codex 等 20 家 AI 助手里说一句话，就能建员工、排座位、建群、派活；🧠 CLI 员工有了**自己的记忆**；📱 **iPhone / iPad App 已上架 App Store**，安卓也有测试版。[查看全部更新 →](https://github.com/PandoraReads/botoffice/releases)
+> 🆕 **最近更新 · v2.6.0**：🛒 **Bot 市场搬进办公室**——官网人才库的员工和群聊组合，雇佣后一键入职；✦ **AI 助手接入**——在 Claude Code、Codex 等 20 家 AI 助手里说一句话，就能建员工、排座位、建群、派活；🧠 CLI 员工有了**自己的记忆**；📱 **iPhone / iPad App 已上架美区 App Store**，安卓也有测试版。[查看全部更新 →](https://github.com/PandoraReads/botoffice/releases)
 >
 > **支持 7 种 AI 员工来源**：<picture><source media="(prefers-color-scheme: dark)" srcset="docs/logos/grok-on-dark.svg"><img src="docs/logos/grok.svg" height="16" alt=""></picture> **Grok Bot** · <img src="docs/logos/codex.svg" height="16" alt=""> **OpenAI Codex** · <img src="docs/logos/claude.svg" height="16" alt=""> **Claude Code** · <img src="docs/logos/zcode.svg" height="16" alt=""> **智谱 ZCode** · 🐱 **腾讯 WorkBuddy** · <img src="docs/logos/hermes.png" height="16" alt=""> **Hermes Agent** · 🧭 **Qoder**。另有 20 家命令行可以直接新建成 [CLI 员工](#cli)。
 > 装了哪个就接哪个，不同来源的员工可以坐在同一间办公室，状态、消息、任务看板一屏看完。[看看都支持什么 →](#agents)
@@ -143,7 +143,7 @@ BotOffice 提供了一个 MCP 接口。在「设置 → AI 助手接入」里点
 
 不在电脑前也能管办公室。在「设置 → 手机 / 平板」里点「生成连接二维码」，用手机扫一下就连上了。
 
-- **iPhone / iPad**：[在 App Store 下载 BotOffice](https://apps.apple.com/app/id6844159600)。员工干完活、或者有操作等你批准时，手机会收到通知；没有电脑也能先逛逛演示办公室
+- **iPhone / iPad**：[在 App Store 下载 BotOffice（目前仅美区）](https://apps.apple.com/us/app/id6844159600)。员工干完活、或者有操作等你批准时，手机会收到通知；没有电脑也能先逛逛演示办公室
 - **安卓**：[下载测试版安装包（APK）](https://github.com/PandoraReads/botoffice/releases/tag/android-test)，或者直接用手机浏览器扫码打开，再「添加到主屏幕」
 - **手机**：像口袋里的常驻小窗——等我回复 / 未读 / 在干活一眼看清，点开就是完整对话，能派活、看群聊
 - **平板**：全屏 3D 办公室，和电脑上一样点员工、开对话、看群聊室
@@ -469,7 +469,7 @@ BotOffice 在你本机运行，**读取**你电脑上 Grok Bot、Codex、Claude 
 <details><summary><b>怎么一眼看出我的 AI Agent 在不在干活？</b></summary><p>打开办公室就行：在干活的员工头顶冒「正在输入」的小点点，干完等你看的亮「等你回复」，底部铃铛上的红色数字是在等你回话的人数。开着桌宠小黑的话，它会抱着信封跑来报信。</p></details>
 <details><summary><b>桌宠免费吗？</b></summary><p>免费。桌宠小黑所有人都能用；动态壁纸和屏保是付费会员（年度 / 终身）权益。</p></details>
 <details><summary><b>怎么让 Claude Code、Codex 帮我操作 BotOffice？</b></summary><p>打开「设置 → AI 助手接入」，在你用的那一家上点「一键接入」，然后把那个 AI 助手完全退出再重开。之后直接用一句话告诉它要做什么，比如新建员工、建群、派活。删除和开「完全放开」权限这些操作，办公室里会先弹窗问你。 <a href="#mcp">看 AI 助手接入 →</a></p></details>
-<details><summary><b>手机上能用吗？</b></summary><p>能。iPhone / iPad 在 <a href="https://apps.apple.com/app/id6844159600">App Store</a> 下载 BotOffice；安卓可以下载<a href="https://github.com/PandoraReads/botoffice/releases/tag/android-test">测试版 APK</a>，或者用浏览器扫码打开。在电脑上的「设置 → 手机 / 平板」生成二维码，扫一下就连上。 <a href="#mobile">看手机 / 平板 →</a></p></details>
+<details><summary><b>手机上能用吗？</b></summary><p>能。iPhone / iPad 在 <a href="https://apps.apple.com/us/app/id6844159600">App Store</a> 下载 BotOffice（目前仅美区）；安卓可以下载<a href="https://github.com/PandoraReads/botoffice/releases/tag/android-test">测试版 APK</a>，或者用浏览器扫码打开。在电脑上的「设置 → 手机 / 平板」生成二维码，扫一下就连上。 <a href="#mobile">看手机 / 平板 →</a></p></details>
 <details><summary><b>和 Claude Office、Pixel Agents 这类工具有什么不同？</b></summary><p>它们大多是像素风、以 Claude Code 为主的可视化。BotOffice 是一间可以装修的 3D 办公室，同时接 7 种来源和 20 家命令行，还能把不同厂家的 Agent 拉进同一个群接力干活；适合同时用好几种 Agent、想要一个看得见又有陪伴感的工作台的人。 <a href="https://botoffice.ai/compare">看详细对比 →</a></p></details>
 
 ## 致谢

@@ -8,7 +8,7 @@
     <a href="https://botoffice.ai/talent"><img src="https://img.shields.io/badge/인재풀-573_Bots-16130F?style=for-the-badge" alt="인재풀"></a>
     <a href="https://github.com/PandoraReads/botoffice/releases"><img src="https://img.shields.io/badge/다운로드-Releases-2FA884?style=for-the-badge" alt="다운로드"></a>
     <img src="https://img.shields.io/badge/macOS%20%7C%20Windows-무료%20다운로드-F2A541?style=for-the-badge" alt="macOS | Windows · 무료 다운로드">
-    <a href="https://apps.apple.com/app/id6844159600"><img src="https://img.shields.io/badge/iPhone%20%7C%20iPad-App_Store-0D96F6?style=for-the-badge&logo=apple&logoColor=white" alt="iPhone | iPad · App Store"></a>
+    <a href="https://apps.apple.com/us/app/id6844159600"><img src="https://img.shields.io/badge/iPhone%20%7C%20iPad-US_App_Store-0D96F6?style=for-the-badge&logo=apple&logoColor=white" alt="iPhone | iPad · US App Store"></a>
   </p>
   <p><a href="../README.md">简体中文</a> · <a href="README.en.md">English</a> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.ja.md">日本語</a> · <b>한국어</b> · <a href="README.es.md">Español</a></p>
 </div>
@@ -20,7 +20,7 @@
   <sub>실제 사무실: Grok Bot, Hermes, Claude Code, Codex, ZCode, WorkBuddy 직원들이 한 건물에 — 누가 새 소식이 있고 누가 당신의 답장을 기다리는지 한눈에 보입니다</sub>
 </p>
 
-> 🆕 **최근 업데이트 · v2.6.0**: 🛒 **Bot 마켓이 사무실 안으로**: 공식 사이트 인재풀의 직원과 그룹 조합을 고용하면 클릭 한 번으로 입사; ✦ **AI 어시스턴트 연결**: Claude Code, Codex 등 20가지 AI 어시스턴트에 한마디만 하면 직원 만들기, 자리 배치, 그룹 만들기, 업무 맡기기까지; 🧠 CLI 직원에게 **자기만의 기억**이 생겼어요; 📱 **iPhone / iPad 앱이 App Store에 출시**되었고, Android 테스트 버전도 있어요. [전체 업데이트 보기 →](https://github.com/PandoraReads/botoffice/releases)
+> 🆕 **최근 업데이트 · v2.6.0**: 🛒 **Bot 마켓이 사무실 안으로**: 공식 사이트 인재풀의 직원과 그룹 조합을 고용하면 클릭 한 번으로 입사; ✦ **AI 어시스턴트 연결**: Claude Code, Codex 등 20가지 AI 어시스턴트에 한마디만 하면 직원 만들기, 자리 배치, 그룹 만들기, 업무 맡기기까지; 🧠 CLI 직원에게 **자기만의 기억**이 생겼어요; 📱 **iPhone / iPad 앱이 미국 App Store에 출시**되었고, Android 테스트 버전도 있어요. [전체 업데이트 보기 →](https://github.com/PandoraReads/botoffice/releases)
 >
 > **7종류의 AI 직원 지원**: <picture><source media="(prefers-color-scheme: dark)" srcset="logos/grok-on-dark.svg"><img src="logos/grok.svg" height="16" alt=""></picture> **Grok Bot** · <img src="logos/codex.svg" height="16" alt=""> **OpenAI Codex** · <img src="logos/claude.svg" height="16" alt=""> **Claude Code** · <img src="logos/zcode.svg" height="16" alt=""> **Zhipu ZCode** · 🐱 **Tencent WorkBuddy** · <img src="logos/hermes.png" height="16" alt=""> **Hermes Agent** · 🧭 **Qoder**. 여기에 20가지 명령줄 도구로 [CLI 직원](#cli)을 바로 만들 수도 있어요.
 > 쓰는 것만 연결하면 됩니다. 출처가 다른 직원도 한 사무실에 앉고, 상태·메시지·작업 보드를 한 화면에서 봅니다. [지원 내용 보기 →](#agents)
@@ -145,7 +145,7 @@ BotOffice는 MCP 인터페이스를 제공해요. 「설정 → AI 어시스턴�
 
 책상을 떠나도 사무실을 관리할 수 있어요. 「설정 → 휴대폰 / 태블릿」에서 연결용 QR 코드를 만들고 휴대폰으로 스캔하면 끝.
 
-- **iPhone / iPad**: [App Store에서 BotOffice 다운로드](https://apps.apple.com/app/id6844159600). 직원이 작업을 끝내거나 내 승인이 필요한 작업이 있으면 알림이 와요. 컴퓨터가 없어도 데모 사무실을 먼저 둘러볼 수 있어요
+- **iPhone / iPad**: [App Store에서 BotOffice 다운로드(현재 미국만)](https://apps.apple.com/us/app/id6844159600). 직원이 작업을 끝내거나 내 승인이 필요한 작업이 있으면 알림이 와요. 컴퓨터가 없어도 데모 사무실을 먼저 둘러볼 수 있어요
 - **Android**: [테스트 버전(APK) 다운로드](https://github.com/PandoraReads/botoffice/releases/tag/android-test), 또는 휴대폰 브라우저로 QR 코드를 스캔하고 「홈 화면에 추가」
 - **휴대폰**: 주머니 속 상주 창처럼, 답장 대기 / 안 읽음 / 일하는 중을 한눈에 보고, 누르면 대화 전체. 업무 맡기기와 그룹 채팅도 돼요
 - **태블릿**: 전체 화면 3D 사무실을 컴퓨터와 똑같이
@@ -471,7 +471,7 @@ BotOffice는 당신의 컴퓨터에서 실행되며, Grok Bot·Codex·Claude Cod
 <details><summary><b>AI 에이전트가 일하고 있는지 한눈에 볼 수 있나요?</b></summary><p>사무실을 열기만 하면 돼요. 일하는 직원 머리 위에는 입력 중 점이, 일을 마치고 당신을 기다리는 직원에게는 '답장 대기'가 켜지고, 아래 종 아이콘의 빨간 숫자는 기다리는 직원 수입니다. 데스크톱 펫을 켜 두면 샤오헤이가 봉투를 안고 알려 줘요.</p></details>
 <details><summary><b>데스크톱 펫은 무료인가요?</b></summary><p>무료예요. 샤오헤이는 누구나 쓸 수 있고, 움직이는 배경화면과 화면 보호기는 유료 회원(연간 / 평생) 전용입니다.</p></details>
 <details><summary><b>Claude Code나 Codex가 BotOffice를 대신 다루게 하려면?</b></summary><p>「설정 → AI 어시스턴트 연결」을 열고 쓰는 도구에서 「원클릭 연결」을 누른 다음, 그 AI 어시스턴트를 완전히 종료했다가 다시 여세요. 그다음엔 하고 싶은 일을 한마디로 말하면 돼요(직원 만들기, 그룹 만들기, 업무 맡기기 등). 삭제나 「전체 허용」 권한은 항상 사무실에서 먼저 물어봐요. <a href="#mcp">AI 어시스턴트 연결 보기 →</a></p></details>
-<details><summary><b>휴대폰에서도 쓸 수 있나요?</b></summary><p>네. iPhone / iPad는 <a href="https://apps.apple.com/app/id6844159600">App Store</a>에서 BotOffice를 다운로드하고, Android는 <a href="https://github.com/PandoraReads/botoffice/releases/tag/android-test">테스트 APK</a>를 받거나 브라우저로 열면 돼요. 컴퓨터의 「설정 → 휴대폰 / 태블릿」에서 QR 코드를 만들어 스캔하면 연결돼요. <a href="#mobile">휴대폰 / 태블릿 보기 →</a></p></details>
+<details><summary><b>휴대폰에서도 쓸 수 있나요?</b></summary><p>네. iPhone / iPad는 <a href="https://apps.apple.com/us/app/id6844159600">App Store</a>에서 BotOffice를 다운로드(현재 미국만)하고, Android는 <a href="https://github.com/PandoraReads/botoffice/releases/tag/android-test">테스트 APK</a>를 받거나 브라우저로 열면 돼요. 컴퓨터의 「설정 → 휴대폰 / 태블릿」에서 QR 코드를 만들어 스캔하면 연결돼요. <a href="#mobile">휴대폰 / 태블릿 보기 →</a></p></details>
 <details><summary><b>Claude Office나 Pixel Agents와 무엇이 다른가요?</b></summary><p>그런 도구는 대부분 픽셀 아트 스타일로 Claude Code를 중심으로 한 시각화예요. BotOffice는 꾸밀 수 있는 3D 사무실로 7가지 출처와 20가지 명령줄 도구를 연결하고, 서로 다른 회사의 에이전트를 한 그룹에서 릴레이시킬 수 있어요. 여러 종류의 에이전트를 함께 쓰면서, 눈에 보이고 정이 가는 작업 공간을 원하는 사람에게 맞습니다. <a href="https://botoffice.ai/en/compare">자세한 비교 보기 →</a></p></details>
 
 ## 감사의 말
